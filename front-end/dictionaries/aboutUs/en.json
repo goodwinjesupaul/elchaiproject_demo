@@ -1,0 +1,88 @@
+{
+  "aboutUs": {
+    "poster": {
+      "bgPoster": "/en/images/posterBottomLine.svg",
+      "contentPoster": "The Universe Eye - Digital Marketplace",
+      "contentPoster2": "Unlock the Future of Asset Ownership",
+      "contentPoster3": "Experience real-world assets in the digital realm. Trade, explore, and invest in tokenized real estate, luxury items, and infrastructure—powered by blockchain and the Metaverse."
+    },
+    "whoWeAre": {
+      "title": "Who We Are",
+      "mainTitle": "Digitizing Reality, One Asset at a Time",
+      "content": "The Universe Eye Digital Marketplace is a visionary platform based in Abu Dhabi, built to bridge the physical and digital economies. We enable the tokenization and exchange of high-value real-world assets using NFT technology—secure, transparent, and globally accessible. This is the next evolution of ownership, powered by blockchain, immersive technology, and next-gen commerce. ",
+      "buttonText": "learn More",
+      "image": ""
+    },
+    "ourEdge": {
+      "title": "Our Edge",
+      "mainTitle": "The Universe Eye Advantage",
+      "service": [
+        {
+          "id": 1,
+          "title": "Abu Dhabi-based with global ambitions"
+        },
+        {
+          "id": 2,
+          "title": "AI Data Center"
+        },
+        {
+          "id": 3,
+          "title": "AI Data Center"
+        }
+      ]
+    },
+    "ourVision": {
+      "title": "Who We Are",
+      "mainTitle": "Digitizing Reality, One Asset at a Time",
+      "content": "The Universe Eye Digital Marketplace is a visionary platform based in Abu Dhabi, built to bridge the physical and digital economies. We enable the tokenization and exchange of high-value real-world assets using NFT technology—secure, transparent, and globally accessible. This is the next evolution of ownership, powered by blockchain, immersive technology, and next-gen commerce. ",
+      "buttonText": "learn More",
+      "image": "",
+      "buttonText1": "Enter the Metaverse",
+      "buttonText2": "Contact Our Team"
+    },
+    "companyLogo": {
+      "logos": [
+        "/en/companyLogo1.svg",
+        "/en/companyLogo1.svg",
+        "/en/companyLogo1.svg",
+        "/en/companyLogo1.svg",
+        "/en/companyLogo1.svg"
+      ]
+    },
+    "ourValues": {
+      "title": "Our Edge",
+      "mainTitle": "The Universe Eye Advantage",
+      "service": [
+        {
+          "id": 1,
+          "title": "Abu Dhabi-based with global ambitions"
+        },
+        {
+          "id": 2,
+          "title": "AI Data Center"
+        },
+        {
+          "id": 3,
+          "title": "AI Data Center"
+        }
+      ]
+    },
+
+    "readyToExplore": {
+      "mainTitle": "Ready to Explore the Future of Ownership?",
+      "content": "Step into the Universe Eye—where digital meets tangible, and possibilities are limitless.",
+      "buttonText1": "Enter the Metaverse",
+      "buttonText2": "Contact Our Team",
+      "img": ""
+    },
+    "seo": {
+      "title": "Center AI Vision | Empowering the Next Generation of AI Infrastructure",
+      "metadescription": "Center AI Vision | Empowering the Next Generation of AI Infrastructure",
+      "linkcanonical": "https://www.centeraivision.com",
+      "metaogtitle": "Center AI Vision | Empowering the Next Generation of AI Infrastructure",
+      "metaogurl": "https://www.centeraivision.com",
+      "metaogdescription": "Center AI Vision | Empowering the Next Generation of AI Infrastructure",
+      "metaogimage": "https://www.centeraivision.com/en/images/logo/mainLogo.svg"
+    }
+  }
+}

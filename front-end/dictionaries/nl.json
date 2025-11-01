@@ -1,0 +1,126 @@
+{
+  "header": {
+    "home": "Homenl",
+    "solutions": "Solutions",
+    "technology": "Technology",
+    "investorRelations": "Investor Relations",
+    "aboutUs": "About Us",
+    "newsInsights": "News & Insights",
+    "headerButton": "Contact Sales",
+    "logoPath": "/en/images/logo/mainLogo.svg"
+  },
+  "footer": {
+    "firstSection": {
+      "logoPath": "/en/images/logo/mainLogoBlack.svg",
+      "mainDisc": "Built on years of expertise in digital innovation, we have established ourselves as a trusted name in AI infrastructure.",
+      "footerButton": "Get in Touch Today"
+    },
+    "secondSection": {
+      "address": "Address",
+      "addressDet": "8502 Preston Rd. Inglewood, Maine 98380",
+      "email": "Email Address",
+      "emailDet": "info@centeraivision.com",
+      "numberPhone": "Number Phone",
+      "numberPhoneDet": "(907) 555-0101",
+      "general": "General",
+      "home": "Home",
+      "aboutUs": "About Us",
+      "contactUs": "Contact",
+      "solutions": "Solutions",
+      "gpu": "GPUs Offered",
+      "infrastructure": "Infrastructure Overview",
+      "technology": "Technology",
+      "container": "Containers",
+      "serverRacks": "Server Racks",
+      "coolingSystems": "Cooling Systems",
+      "powerManagement": "Power Management",
+      "investorRelations": "Investor Relations",
+      "investmentOpportunities": "Investment Opportunities",
+      "investorJourney": "Investor Journey",
+      "financialProjections": "Financial Projections",
+      "socialMedia": "Social Media",
+      "facebook": "Facebook",
+      "twitter": "X",
+      "instagram": "Instagram",
+      "behance": "Behance",
+      "youtube": "Youtube",
+      "copyright": "© 2024-2025, All Rights Reserved:",
+      "privacyPolicy": "Privacy Policy",
+      "termsOfUse": "Terms of Use"
+    }
+  },
+  "mainWebsite": {
+    "poster": {
+      "bgPoster": "/en/images/posterBottomLine.svg",
+      "posterGLobe": "/en/images/globePoster.svg",
+      "contentPoster": "Center AI Vision",
+      "contentPoster2": "Empowering the Next Generation of AI Infrastructure",
+      "contentPoster3": "Delivering Scalable, Secure, and Sustainable AI Data Center Solutions across the GCC region.",
+      "buttonPoster": "Explore Solutions",
+      "contectButton": "Contact Sales"
+    },
+    "introduction": {
+      "title": "Introduction",
+      "content": "Welcome to the Future of AI Data Centers",
+      "description": "At the forefront of AI infrastructure innovation, our cutting-edge data centers provide robust, scalable, and highly efficient solutions tailored specifically for high-performance AI workloads. Leveraging the latest GPU technology, including NVIDIA's industry-leading hardware, we empower businesses, institutions, and investors to participate actively in the booming AI economy across the Middle East and beyond.",
+      "introductionPoster": "/en/images/introduction.svg"
+    },
+    "chooseUs": {
+      "title": "Why Choose Us",
+      "contentMain": "Why Choose Our AI Data Centers?",
+      "contentSub": [
+        {
+          "number": "01",
+          "title": "High Performance",
+          "description": "Equipped with state-of-the-art GPUs such as NVIDIA H100, delivering unmatched computational power for demanding AI applications."
+        },
+        {
+          "number": "02",
+          "title": "Energy Efficient",
+          "description": "Equipped with state-of-the-art GPUs such as NVIDIA H100, delivering unmatched computational power for demanding AI applications."
+        },
+        {
+          "number": "03",
+          "title": "Secure Infrastructure",
+          "description": "Equipped with state-of-the-art GPUs such as NVIDIA H100, delivering unmatched computational power for demanding AI applications."
+        },
+        {
+          "number": "04",
+          "title": "Flexible & Scalable",
+          "description": "Equipped with state-of-the-art GPUs such as NVIDIA H100, delivering unmatched computational power for demanding AI applications."
+        }
+      ],
+      "chooseUsPoster": "/en/images/chooseUsImg.svg"
+    },
+    "investmentOpportunities": {
+      "title": "Investor Opportunities",
+      "contentMain": "Join the AI Revolution: Exceptional Returns for Forward-Thinking Investors",
+      "contentDesc": "Our unique investment model offers direct access to lucrative opportunities in the AI infrastructure market. Whether you're a private investor or an institutional fund, we provide transparent investment paths with clear financial returns and extensive support throughout your investment journey.",
+      "button": "Discover Investment Options",
+      "mainImage": "/en/images/mapImage.svg"
+    },
+    "aboutUs": {
+      "title": "About Us",
+      "contentMain": "Trusted AI Infrastructure Experts",
+      "contentDesc": "Built on years of expertise in digital innovation, we have established ourselves as a trusted name in AI infrastructure. Our goal is to drive technological excellence and foster sustainable growth through powerful, efficient, and forward-looking data solutions.",
+      "button": "Learn More About Us",
+      "mainImage": "/en/images/aboutUs.svg"
+    },
+    "contactUs": {
+      "title": "Contact Us",
+      "contentMain": "Ready to Start Your AI Infrastructure Journey?",
+      "contentDesc": "Our experts are available to answer your questions, guide your investment decisions, and introduce you to our comprehensive range of data center solutions.",
+      "button": "Get in Touch Today",
+      "mainImage": "/en/images/contactPoster.svg"
+    },
+    "seo": {
+      "title": "Center AI Vision | Empowering the Next Generation of AI Infrastructure",
+      "metadescription": "Center AI Vision | Empowering the Next Generation of AI Infrastructure",
+      "linkcanonical": "https://www.centeraivision.com",
+      "metaogtitle": "Center AI Vision | Empowering the Next Generation of AI Infrastructure",
+      "metaogurl": "https://www.centeraivision.com",
+      "metaogdescription": "Center AI Vision | Empowering the Next Generation of AI Infrastructure",
+      "metaogimage": "https://www.centeraivision.com/en/images/logo/mainLogo.svg"
+    }
+  }
+}

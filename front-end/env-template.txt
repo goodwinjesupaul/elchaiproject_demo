@@ -1,0 +1,21 @@
+# Moralis API Configuration
+# Copy this file to .env.local and add your actual API key
+
+NEXT_PUBLIC_MORALIS_API_KEY=your_moralis_api_key_here
+
+# Note: Get your API key from https://moralis.io/
+# This key is required for fetching live NFT data
+#
+# Steps to get API key:
+# 1. Go to https://moralis.io/
+# 2. Sign up/Login
+# 3. Go to Web3 APIs section
+# 4. Generate a new API key
+# 5. Copy the key and replace 'your_moralis_api_key_here' above
+#
+# Moralis provides:
+# - Live NFT transfer data
+# - Token metadata
+# - Collection information
+# - Price and volume data
+# - Multi-chain support

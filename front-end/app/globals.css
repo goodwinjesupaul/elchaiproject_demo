@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-kantumruy: var(--font-kantumruy-pro);
+  --font-grotesk: var(--font-grotesk);
+}
+
+@layer utilities {
+  /* Custom scrollbar for dark theme */
+  .scrollbar-black::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  .scrollbar-black::-webkit-scrollbar-track {
+    background: #111;
+  }
+
+  .scrollbar-black::-webkit-scrollbar-thumb {
+    background-color: #B27AFF;
+    border-radius: 4px;
+    border: 2px solid #111;
+  }
+
+  .scrollbar-black {
+    scrollbar-color: #B27AFF #111; /* for Firefox */
+    scrollbar-width: thin;
+  }
+}
+.custom-img {
+  position: relative !important;
+  height: unset !important;
+  width: 100% !important;
+}
+
+.custom-inner-shadow {
+  box-shadow: inset 0 0 3px rgba(0, 0, 0, 0.5);
+}
+
+.custom-outer-shadow {
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+}
+.custom-outer-shadow:hover {
+  box-shadow: 0 0 25px #2c93ff50;
+}

@@ -1,0 +1,114 @@
+{
+  "exploreMetaverseDetail": {
+    "slug": "metaverse-detail",
+    "posters": {
+      "title1": "Enter the Future of",
+      "title2": "Data Infrastructure",
+      "title3": "in the Metaverse",
+      "description": "Explore a fully immersive 200 MW digital twin, visualize real-time capacity, and invest in AI infrastructure directly from a 3D environment.",
+      "buttonText": "Explore the Universe",
+      "buttonUrl": "https://www.centeraivision.com",
+      "details": [
+        {
+          "title": "200 MW",
+          "value": "data center modeled"
+        },
+        {
+          "title": "1,000+",
+          "value": "concurrent users  "
+        },
+        {
+          "title": "50+",
+          "value": "enterprise partners"
+        }
+      ],
+      "image": "/en/posterSImg.png",
+      "imageSubText": "Experience 3D Environment",
+      "imageSubButton": "Get Started Now",
+      "imageSubButtonUrl": "https://www.centeraivision.com"
+    },
+    "journey": {
+      "title1": "Your ",
+      "title2": "Journey Starts",
+      "title3": " Here",
+      "description": "Ready to explore our 200 MW facility in full 3D? Step into the Metaverse and interact with our live infrastructure environment. Walk through digital aisles, inspect technical rack data, and make purchases—all from a virtual command",
+      "buttonText": "Launch the Universe Now",
+      "buttonUrl": "https://www.centeraivision.com",
+      "img": "/en/journeryPoster.png"
+    },
+    "glimpseIntoJourney": {
+      "title1": "From ",
+      "title2": " Login to Ownership: ",
+      "title3": " A Glimpse into the Journey",
+      "journeryList": [
+        {
+          "id": "1.",
+          "title": "Sign in or connect your wallet"
+        },
+        {
+          "id": "2.",
+          "title": "Sign in or connect your wallet"
+        },
+        {
+          "id": "3.",
+          "title": "Sign in or connect your wallet"
+        },
+        {
+          "id": "4.",
+          "title": "Sign in or connect your wallet"
+        },
+        {
+          "id": "5.",
+          "title": "Sign in or connect your wallet"
+        }
+      ],
+      "img": "/en/glimpseJournery.png"
+    },
+    "video": {
+      "title1": "Video Preview or  ",
+      "title2": " 3D Tour Teaser ",
+      "img": "/en/videoPoster.png",
+      "videoUrl": "https://www.centeraivision.com",
+      "playIcon": "/en/playIcon.png"
+    },
+    "experienceFuture": {
+      "title": "Ready to Experience the Future?",
+      "description": "Ready to explore our 200 MW facility in full 3D? Step into the Metaverse and interact with our live infrastructure environment. Walk through digital aisles, inspect technical rack data, and make purchases—all from a virtual command",
+      "buttonText": "Enter the Universe",
+      "buttonUrl": "https://www.centeraivision.com"
+    },
+    "investors": {
+      "title1": "Designed for ",
+      "title2": "Visionary Investors",
+      "description": "Whether you're a large-scale investor or a startup CTO, The Universe Eye offers a frictionless, future-ready infrastructure investment platform. Enjoy fractional buying, automated contracts, and direct payment channels.",
+      "titleImg": "/en/videoPoster.png",
+      "buttonText": "Lean More",
+      "buttonUrl": "https://www.centeraivision.com",
+      "posterImage": "/en/investorPoster.png",
+      "topRight": {
+        "title": "35K+",
+        "value": "Investor Satisfied"
+      },
+      "bottomLeft": {
+        "title": "Investor Behind This",
+        "list": [
+          {
+            "img": "/en/logo1.png"
+          },
+          {
+            "img": "/en/logo1.png"
+          }
+        ]
+      }
+    },
+    "seo": {
+      "title": "Center AI Vision | Empowering the Next Generation of AI Infrastructure",
+      "metadescription": "Center AI Vision | Empowering the Next Generation of AI Infrastructure",
+      "linkcanonical": "https://www.centeraivision.com",
+      "metaogtitle": "Center AI Vision | Empowering the Next Generation of AI Infrastructure",
+      "metaogurl": "https://www.centeraivision.com",
+      "metaogdescription": "Center AI Vision | Empowering the Next Generation of AI Infrastructure",
+      "metaogimage": "https://www.centeraivision.com/en/images/logo/mainLogo.svg"
+    }
+  }
+}

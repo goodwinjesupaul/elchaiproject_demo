@@ -1,0 +1,45 @@
+{
+  "header": {
+    "home": "Home",
+    "solutions": "Solutions",
+    "technology": "Technology",
+    "investorRelations": "Investor Relations",
+    "aboutUs": "About Us",
+    "newsInsights": "News & Insights",
+    "headerButton": "Contact Sales",
+    "logoPath": "/en/LogoMain.svg"
+  },
+  "footer": {
+    "logo": {
+      "text": "THE UNIVERSE EYE",
+      "description": "Step into the Universe Eye—where digital meets tangible, and possibilities are limitless."
+    },
+    "quickLinks": {
+      "title": "Quick Links",
+      "items": ["About Us", "How It Works", "Blog", "FAQs", "Contact Us"]
+    },
+    "followUs": {
+      "title": "Follow Us",
+      "items": ["Instagram", "Facebook", "X (Twitter)", "LinkedIn"]
+    },
+    "newsletter": {
+      "title": "Let’s get latest Our NFT update",
+      "description": "Sign Up To Our Regular Newsletter For News Insight New Product Releases & More",
+      "placeholder": "Input Email Address",
+      "button": "Get In Touch"
+    },
+    "bottomBar": {
+      "copyright": "© 2025 The Universe Eye - All rights reserved",
+      "links": ["Terms & Conditions", "Cookie & Privacy"]
+    }
+  },
+  "seo": {
+    "title": "Center AI Vision | Empowering the Next Generation of AI Infrastructure",
+    "metadescription": "Center AI Vision | Empowering the Next Generation of AI Infrastructure",
+    "linkcanonical": "https://www.centeraivision.com",
+    "metaogtitle": "Center AI Vision | Empowering the Next Generation of AI Infrastructure",
+    "metaogurl": "https://www.centeraivision.com",
+    "metaogdescription": "Center AI Vision | Empowering the Next Generation of AI Infrastructure",
+    "metaogimage": "https://www.centeraivision.com/en/images/logo/mainLogo.svg"
+  }
+}

@@ -1,0 +1,176 @@
+{
+  "howItWork": {
+    "poster": {
+      "bgPoster": "/en/images/posterBottomLine.svg",
+      "contentPoster": "The Universe Eye - Digital Marketplace",
+      "contentPoster2": "Unlock the Future of Asset Ownership",
+      "contentPoster3": "Experience real-world assets in the digital realm. Trade, explore, and invest in tokenized real estate, luxury items, and infrastructure—powered by blockchain and the Metaverse."
+    },
+    "howItWork": {
+      "title": "How It Works",
+      "mainTitle": "Simple. Transparent. Secure.",
+      "content": "Our marketplace specializes in trading tokenized representations of premium physical and digital assets: ",
+      "service": [
+        {
+          "id": 1,
+          "title": "Discover Assets",
+          "description": "Browse digital listings verified by our blockchain framework.",
+          "image": ""
+        },
+        {
+          "id": 2,
+          "title": "AI Data Center",
+          "description": "Lorem Ipsum Dolor Sit Amet Consectetur. ",
+          "image": ""
+        },
+        {
+          "id": 3,
+          "title": "AI Data Center",
+          "description": "Lorem Ipsum Dolor Sit Amet Consectetur. ",
+          "image": ""
+        },
+        {
+          "id": 4,
+          "title": "AI Data Center",
+          "description": "Lorem Ipsum Dolor Sit Amet Consectetur. ",
+          "image": ""
+        }
+      ],
+      "buttonText1": "Enter the Metaverse",
+      "buttonText2": "Contact Our Team"
+    },
+    "assetInvestment": {
+      "mainTitle": "Join the Next Era of Asset Investment",
+      "content": "Step into the Universe Eye—where digital meets tangible, and possibilities are limitless.",
+      "buttonText1": "Enter the Metaverse",
+      "buttonText2": "Contact Our Team",
+      "investors1": {
+        "icon": "",
+        "title": "AI Data Center",
+        "image": ""
+      },
+      "investors2": {
+        "icon": "",
+        "title": "AI Data Center",
+        "image": ""
+      }
+    },
+    "processOfBuying": {
+      "title": "Process of Buying",
+      "mainTitle": "The Universe Eye Process",
+      "content": "Our marketplace specializes in trading tokenized representations of premium physical and digital assets: ",
+      "service": [
+        {
+          "id": 1,
+          "title": "Discover Assets",
+          "description": "<p>Browse digital listings verified by our blockchain framework.</p>",
+          "image": ""
+        },
+        {
+          "id": 2,
+          "title": "AI Data Center",
+          "description": "<p>Lorem Ipsum Dolor Sit Amet Consectetur. </p>",
+          "image": ""
+        },
+        {
+          "id": 3,
+          "title": "AI Data Center",
+          "description": "<p>Lorem Ipsum Dolor Sit Amet Consectetur. </p>",
+          "image": ""
+        },
+        {
+          "id": 4,
+          "title": "AI Data Center",
+          "description": "<p>Lorem Ipsum Dolor Sit Amet Consectetur. </p>",
+          "image": ""
+        },
+        {
+          "id": 5,
+          "title": "AI Data Center",
+          "description": "<p>Lorem Ipsum Dolor Sit Amet Consectetur. </p>",
+          "image": ""
+        },
+        {
+          "id": 6,
+          "title": "AI Data Center",
+          "description": "<p>Lorem Ipsum Dolor Sit Amet Consectetur. </p>",
+          "image": ""
+        }
+      ],
+      "buttonText1": "Enter the Metaverse",
+      "buttonText2": "Contact Our Team"
+    },
+    "technologiesFlow": {
+      "title": "AI Data Center Assets",
+      "mainTitle": "Fueling the Intelligence Economy",
+      "content1": "Gain fractional or full NFT-based ownership of AI-ready data centers—engineered for maximum compute, scalability, and uptime.",
+      "type": [
+        {
+          "title": "Blockchain-certified ",
+          "description": "<p>Lorem Ipsum Dolor Sit Amet Consectetur. </p>"
+        },
+        {
+          "title": "Blockchain-certified ",
+          "description": "<p>Lorem Ipsum Dolor Sit Amet Consectetur. </p>"
+        },
+        {
+          "title": "Blockchain-certified ",
+          "description": "<p>Lorem Ipsum Dolor Sit Amet Consectetur. </p>"
+        },
+        {
+          "title": "Blockchain-certified ",
+          "description": "<p>Lorem Ipsum Dolor Sit Amet Consectetur. </p>"
+        },
+        {
+          "title": "Blockchain-certified ",
+          "description": "<p>Lorem Ipsum Dolor Sit Amet Consectetur. </p>"
+        }
+      ]
+    },
+    "companyLogo": {
+      "logos": [
+        "/en/companyLogo1.svg",
+        "/en/companyLogo1.svg",
+        "/en/companyLogo1.svg",
+        "/en/companyLogo1.svg",
+        "/en/companyLogo1.svg"
+      ]
+    },
+
+    "whyItWorks": {
+      "title": "AI Data Center Assets",
+      "mainTitle": "Fueling the Intelligence Economy",
+      "content1": "Gain fractional or full NFT-based ownership of AI-ready data centers—engineered for maximum compute, scalability, and uptime.",
+      "type": [
+        {
+          "title": "Blockchain-certified ",
+          "description": "<p>Lorem Ipsum Dolor Sit Amet Consectetur. </p>"
+        },
+        {
+          "title": "Blockchain-certified ",
+          "description": "<p>Lorem Ipsum Dolor Sit Amet Consectetur. </p>"
+        },
+        {
+          "title": "Blockchain-certified ",
+          "description": "<p>Lorem Ipsum Dolor Sit Amet Consectetur. </p>"
+        }
+      ]
+    },
+    "readyToExplore": {
+      "mainTitle": "Ready to Explore the Future of Ownership?",
+      "content": "Step into the Universe Eye—where digital meets tangible, and possibilities are limitless.",
+      "buttonText1": "Enter the Metaverse",
+      "buttonText2": "Contact Our Team",
+      "img": ""
+    },
+    "seo": {
+      "title": "Center AI Vision | Empowering the Next Generation of AI Infrastructure",
+      "metadescription": "Center AI Vision | Empowering the Next Generation of AI Infrastructure",
+      "linkcanonical": "https://www.centeraivision.com",
+      "metaogtitle": "Center AI Vision | Empowering the Next Generation of AI Infrastructure",
+      "metaogurl": "https://www.centeraivision.com",
+      "metaogdescription": "Center AI Vision | Empowering the Next Generation of AI Infrastructure",
+      "metaogimage": "https://www.centeraivision.com/en/images/logo/mainLogo.svg"
+    }
+  }
+}

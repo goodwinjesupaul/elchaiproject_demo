@@ -1,0 +1,119 @@
+{
+  "exploreMetaverse": {
+    "metaverse": {
+      "searchTitle": "Search",
+      "searchPlaceholder": "Search NFT",
+      "slug": "metaverse-detail",
+      "metaverseCategories": {
+        "title": "Categories",
+        "categories": [
+          {
+            "id": 1,
+            "title": "Art"
+          },
+          {
+            "id": 1,
+            "title": "Music"
+          },
+          {
+            "id": 1,
+            "title": "Art"
+          },
+          {
+            "id": 1,
+            "title": "Art"
+          },
+          {
+            "id": 1,
+            "title": "Art"
+          },
+          {
+            "id": 1,
+            "title": "Art"
+          }
+        ]
+      },
+      "metaverseChains": {
+        "title": "Chains",
+        "chains": [
+          {
+            "id": 1,
+            "title": "Ethereum (ETH)"
+          },
+          {
+            "id": 1,
+            "title": "Ethereum (ETH)"
+          },
+          {
+            "id": 1,
+            "title": "Ethereum (ETH)"
+          },
+          {
+            "id": 1,
+            "title": "Ethereum (ETH)"
+          }
+        ]
+      },
+      "metaverseList": [
+        {
+          "id": 1,
+          "title": "AI Data Center",
+          "type": "Data Center",
+          "typeTitle": "Property Type:",
+          "description": "<p>Lorem Ipsum Dolor Sit Amet Consectetur. Pharetra Porttitor Viverra Et Vulputate. Lectus.</p>",
+          "image": "/en/metaverseDertails1.svg"
+        },
+        {
+          "id": 2,
+          "title": "AI Data Center",
+          "type": "Data Center",
+          "typeTitle": "Property Type:",
+          "description": "<p>Lorem Ipsum Dolor Sit Amet Consectetur. Pharetra Porttitor Viverra Et Vulputate. Lectus.</p>",
+          "image": "/en/metaverseDertails1.svg"
+        },
+        {
+          "id": 3,
+          "title": "AI Data Center",
+          "type": "Data Center",
+          "typeTitle": "Property Type:",
+          "description": "<p>Lorem Ipsum Dolor Sit Amet Consectetur. Pharetra Porttitor Viverra Et Vulputate. Lectus.</p>",
+          "image": "/en/metaverseDertails1.svg"
+        },
+        {
+          "id": 4,
+          "title": "AI Data Center",
+          "type": "Data Center",
+          "typeTitle": "Property Type:",
+          "description": "<p>Lorem Ipsum Dolor Sit Amet Consectetur. Pharetra Porttitor Viverra Et Vulputate. Lectus.</p>",
+          "image": "/en/metaverseDertails1.svg"
+        }
+      ],
+      "loadMore": "Load More"
+    },
+    "assetInvestment": {
+      "mainTitle": "Join the Next Era of Asset Investment",
+      "content": "Step into the Universe Eye—where digital meets tangible, and possibilities are limitless.",
+      "buttonText1": "Enter the Metaverse",
+      "buttonText2": "Contact Our Team",
+      "investors1": {
+        "icon": "",
+        "title": "AI Data Center",
+        "image": ""
+      },
+      "investors2": {
+        "icon": "",
+        "title": "AI Data Center",
+        "image": ""
+      }
+    },
+    "seo": {
+      "title": "Center AI Vision | Empowering the Next Generation of AI Infrastructure",
+      "metadescription": "Center AI Vision | Empowering the Next Generation of AI Infrastructure",
+      "linkcanonical": "https://www.centeraivision.com",
+      "metaogtitle": "Center AI Vision | Empowering the Next Generation of AI Infrastructure",
+      "metaogurl": "https://www.centeraivision.com",
+      "metaogdescription": "Center AI Vision | Empowering the Next Generation of AI Infrastructure",
+      "metaogimage": "https://www.centeraivision.com/en/images/logo/mainLogo.svg"
+    }
+  }
+}
