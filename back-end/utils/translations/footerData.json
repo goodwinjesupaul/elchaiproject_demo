@@ -1,0 +1,37 @@
+{
+  "en": {
+    "aboutUs": "About Us",
+    "howitworks": "How It Works",
+    "blog": "Blog",
+    "faqs": "FAQs",
+    "contactus": "Contact Us"
+  },
+  "it": {
+    "aboutUs": "Chi Siamo",
+    "howitworks": "Come Funziona",
+    "blog": "Blog",
+    "faqs": "Domande Frequenti",
+    "contactus": "Contattaci"
+  },
+  "zh": {
+    "aboutUs": "关于我们",
+    "howitworks": "工作原理",
+    "blog": "博客",
+    "faqs": "常见问题",
+    "contactus": "联系我们"
+  },
+  "ru": {
+    "aboutUs": "О нас",
+    "howitworks": "Как это работает",
+    "blog": "Блог",
+    "faqs": "Часто задаваемые вопросы",
+    "contactus": "Связаться с нами"
+  },
+  "ar": {
+    "aboutUs": "من نحن",
+    "howitworks": "كيف تعمل",
+    "blog": "المدونة",
+    "faqs": "الأسئلة الشائعة",
+    "contactus": "اتصل بنا"
+  }
+}

@@ -1,0 +1,243 @@
+<%- include('../layout/header.ejs') %>
+<body
+  id="kt_app_body"
+  data-kt-app-header-fixed="true"
+  data-kt-app-header-fixed-mobile="true"
+  data-kt-app-sidebar-enabled="true"
+  data-kt-app-sidebar-fixed="true"
+  data-kt-app-sidebar-hoverable="true"
+  data-kt-app-sidebar-push-toolbar="true"
+  data-kt-app-sidebar-push-footer="true"
+  data-kt-app-toolbar-enabled="true"
+  data-kt-app-aside-enabled="true"
+  data-kt-app-aside-fixed="true"
+  data-kt-app-aside-push-toolbar="true"
+  data-kt-app-aside-push-footer="true"
+  class="app-default"
+>
+  <div class="d-flex flex-column flex-root app-root" id="kt_app_root">
+    <div class="app-page flex-column flex-column-fluid" id="kt_app_page">
+      <%- include('../layout/navbar.ejs') %>
+      <div class="app-wrapper flex-column flex-row-fluid" id="kt_app_wrapper">
+        <%- include('../layout/sidebar.ejs') %>
+        <div class="app-main flex-column flex-row-fluid" id="kt_app_main">
+          <div class="d-flex flex-column flex-column-fluid">
+            <div id="kt_app_toolbar" class="app-toolbar pt-5">
+              <div
+                id="kt_app_toolbar_container"
+                class="app-container container-fluid d-flex align-items-stretch"
+              >
+                <div
+                  class="app-toolbar-wrapper d-flex flex-stack flex-wrap gap-4 w-100"
+                >
+                  <div class="page-title d-flex flex-column gap-1 me-3 mb-2">
+                    <ul
+                      class="breadcrumb breadcrumb-separatorless fw-semibold mb-6"
+                    >
+                      <li class="breadcrumb-item text-gray-700 fw-bold lh-1">
+                        <% if (ability && ability.can('read', 'Roles')) { %>
+                        <a href="/view-role" class="text-gray-500">
+                          <i
+                            class="ki-duotone ki-user-square fs-1 text-gray-900"
+                          >
+                            <span class="path1"></span>
+                            <span class="path2"></span>
+                            <span class="path3"></span>
+                            <span class="path4"></span>
+                          </i>
+                        </a>
+                        <% } %>
+                      </li>
+                      <li class="breadcrumb-item">
+                        <i
+                          class="ki-duotone ki-right fs-4 text-gray-700 mx-n1"
+                        ></i>
+                      </li>
+                      <li class="breadcrumb-item text-gray-900 fw-bold lh-1">
+                        Role
+                      </li>
+                      <li class="breadcrumb-item">
+                        <i
+                          class="ki-duotone ki-right fs-4 text-gray-800 mx-n1"
+                        ></i>
+                      </li>
+                      <li class="breadcrumb-item text-gray-500 lh-1">
+                        Add New
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div id="kt_app_content" class="app-content flex-column-fluid">
+              <div
+                id="kt_app_content_container"
+                class="app-container container-fluid"
+              >
+                <div class="row">
+                  <div class="col-md-12">
+                    <div class="card mb-5 mb-xl-10">
+                      <div
+                        class="card-header border-0"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#kt_account_profile_details"
+                        aria-expanded="true"
+                        aria-controls="kt_account_profile_details"
+                      >
+                        <div class="card-title m-0">
+                          <h3 class="fw-bold m-0">Add Role</h3>
+                        </div>
+                      </div>
+                      <form
+                        class="form form-vertical"
+                        method="post"
+                        action="add-role"
+                        id="validateForm"
+                      >
+                        <div class="card-body border-top p-9">
+                          <div class="row">
+                            <div class="col-md-12">
+                              <div class="row">
+                                <!-- Role Name Input -->
+                                <div class="col-md-6 mb-4">
+                                  <label
+                                    for="name"
+                                    class="form-label fw-semibold"
+                                    >Role Name
+                                    <span class="text-danger">*</span></label
+                                  >
+                                  <input
+                                    type="text"
+                                    class="form-control"
+                                    id="name"
+                                    name="name"
+                                    placeholder="Enter role name"
+                                    required
+                                  />
+                                </div>
+
+                                <!-- Permissions Table -->
+                                <div class="col-md-12">
+                                  <label class="form-label fw-semibold mb-2"
+                                    >Module Permissions
+                                    <span class="text-danger">*</span></label
+                                  >
+                                  <div class="table-responsive">
+                                    <table
+                                      class="table table-bordered align-middle"
+                                    >
+                                      <thead>
+                                        <tr class="text-center align-middle">
+                                          <th style="width: 200px">Module</th>
+                                          <th>
+                                            <input
+                                              type="checkbox"
+                                              id="select-all-permissions"
+                                            />
+                                            <label
+                                              for="select-all-permissions"
+                                              class="ms-1 mb-0"
+                                              >Select All</label
+                                            >
+                                          </th>
+                                          <th>Create</th>
+                                          <th>Read</th>
+                                          <th>Update</th>
+                                          <th>Delete</th>
+                                        </tr>
+                                      </thead>
+                                      <tbody>
+                                        <% if (permissions &&
+                                        permissions.length) { %> <%
+                                        permissions.forEach(function(permission,
+                                        idx) { %>
+                                        <tr>
+                                          <td><%= permission.module %></td>
+                                          <td class="text-center">
+                                            <input
+                                              type="checkbox"
+                                              class="select-module-permissions"
+                                              data-module-index="<%= idx %>"
+                                              id="select-module-<%= idx %>"
+                                            />
+                                          </td>
+
+                                          <% ['create', 'read', 'update',
+                                          'delete'].forEach(function(action) {
+                                          %>
+                                          <td class="text-center">
+                                            <% if
+                                            (permission.actions.includes(action))
+                                            { %>
+                                            <input
+                                              type="checkbox"
+                                              class="permission-checkbox permission-<%= action %> module-<%= idx %>"
+                                              name="permissions[<%= permission.module %>][]"
+                                              value="<%= action %>"
+                                              data-module-index="<%= idx %>"
+                                              data-action="<%= action %>"
+                                              id="perm-<%= idx %>-<%= action %>"
+                                            />
+                                            <% } else { %>
+                                            <span class="text-muted">-</span>
+                                            <% } %>
+                                          </td>
+                                          <% }); %>
+                                        </tr>
+                                        <% }); %> <% } else { %>
+                                        <tr>
+                                          <td
+                                            colspan="7"
+                                            class="text-center text-muted"
+                                          >
+                                            No permissions found.
+                                          </td>
+                                        </tr>
+                                        <% } %>
+                                      </tbody>
+                                    </table>
+                                    <div id="permissions"></div>
+                                  </div>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="card-footer">
+                          <div class="col-12 d-flex justify-content-end">
+                            <button
+                              id="submitBtn"
+                              type="submit"
+                              class="btn btn-primary me-1 mb-1"
+                            >
+                              <span class="indicator-label">Submit</span>
+                              <span class="indicator-progress d-none">
+                                Please wait...
+                                <span
+                                  class="spinner-border spinner-border-sm align-middle ms-2"
+                                ></span>
+                              </span>
+                            </button>
+                            <% if (ability && ability.can('read', 'Roles')) { %>
+                            <a
+                              href="/view-role"
+                              class="btn btn-secondary ms-1 mb-1"
+                              >Back</a
+                            >
+                            <% } %>
+                          </div>
+                        </div>
+                      </form>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <%- include('../layout/footer.ejs') %>
+  <script src="assets/js/custom/role/add.js"></script>
+</body>

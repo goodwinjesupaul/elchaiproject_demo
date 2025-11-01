@@ -1,0 +1,83 @@
+{
+  "topHeader": {
+    "en": {
+      "smallHeading": "News & Insights",
+      "bigHeading": "Smart Updates for a Smarter Future",
+      "buttonTitle": "Search",
+      "placeholderTitle": "Search here..."
+    },
+    "it": {
+      "smallHeading": "Notizie e approfondimenti",
+      "bigHeading": "Aggiornamenti intelligenti per un futuro più intelligente",
+      "buttonTitle": "Cerca",
+      "placeholderTitle": "Cerca qui..."
+    },
+    "zh": {
+      "smallHeading": "新闻与见解",
+      "bigHeading": "更智能的未来的智能更新",
+      "buttonTitle": "搜索",
+      "placeholderTitle": "在这里搜索..."
+    },
+    "ru": {
+      "smallHeading": "Новости и аналитика",
+      "bigHeading": "Умные обновления для умного будущего",
+      "buttonTitle": "Поиск",
+      "placeholderTitle": "Искать здесь..."
+    },
+    "ar": {
+      "smallHeading": "الأخبار والرؤى",
+      "bigHeading": "تحديثات ذكية لمستقبل أذكى",
+      "buttonTitle": "بحث",
+      "placeholderTitle": "ابحث هنا..."
+    }
+  },
+  "pageHeading": {
+    "en": {
+      "smallHeading": "Our Blogs",
+      "bigHeading": "From Our Experts to You"
+    },
+    "it": {
+      "smallHeading": "I nostri blog",
+      "bigHeading": "Dai nostri esperti a te"
+    },
+    "zh": {
+      "smallHeading": "我们的博客",
+      "bigHeading": "来自我们专家的分享"
+    },
+    "ru": {
+      "smallHeading": "Наши блоги",
+      "bigHeading": "От наших экспертов вам"
+    },
+    "ar": {
+      "smallHeading": "مدوناتنا",
+      "bigHeading": "من خبرائنا إليك"
+    }
+  },
+  "newsHeading": {
+    "en": {
+      "smallHeading": "Article & News",
+      "bigHeading": "Company Updates & Industry Coverage",
+      "description": "Te aliquam noluisse vel epicuri detracto indoctum, et fierent pericula vim."
+    },
+    "it": {
+      "smallHeading": "Articoli e notizie",
+      "bigHeading": "Aggiornamenti aziendali e copertura del settore",
+      "description": "Te aliquam noluisse vel epicuri detracto indoctum, et fierent pericula vim."
+    },
+    "zh": {
+      "smallHeading": "文章与新闻",
+      "bigHeading": "公司动态与行业覆盖",
+      "description": "Te aliquam noluisse vel epicuri detracto indoctum, et fierent pericula vim."
+    },
+    "ru": {
+      "smallHeading": "Статьи и новости",
+      "bigHeading": "Обновления компании и освещение отрасли",
+      "description": "Te aliquam noluisse vel epicuri detracto indoctum, et fierent pericula vim."
+    },
+    "ar": {
+      "smallHeading": "المقالات والأخبار",
+      "bigHeading": "تحديثات الشركة وتغطية الصناعة",
+      "description": "Te aliquam noluisse vel epicuri detracto indoctum, et fierent pericula vim."
+    }
+  }
+}

@@ -1,0 +1,265 @@
+{
+  "sectionPoster": {
+    "en": {
+      "bigHeading": "How can we help you?",
+      "description": "<p>The Universe Eye Support team Is Happy to assist you in the following ways...</p>"
+    },
+    "it": {
+      "bigHeading": "Come possiamo aiutarti?",
+      "description": "<p>Il team di supporto di The Universe Eye è felice di assisterti nei seguenti modi...</p>"
+    },
+    "zh": {
+      "bigHeading": "我们如何帮助您？",
+      "description": "<p>宇宙之眼支持团队很高兴以以下方式为您提供帮助...</p>"
+    },
+    "ru": {
+      "bigHeading": "Как мы можем помочь вам?",
+      "description": "<p>Команда поддержки Глаза Вселенной рада помочь вам следующими способами...</p>"
+    },
+    "ar": {
+      "bigHeading": "كيف يمكننا مساعدتك؟",
+      "description": "<p>فريق دعم عين الكون سعيد بمساعدتك بالطرق التالية...</p>"
+    }
+  },
+  "sectionRecentQuestions": {
+    "en": [
+      {
+        "title": "Getting Started",
+        "description": "<p>Learn how to sign up, verify your identity (KYC), and access your dashboard to start exploring tokenized real-world assets.</p>",
+        "buttonTitle": "View more",
+        "buttonLink": "https://theuniverseye.com/contact-us"
+      },
+      {
+        "title": "Creating",
+        "description": "<p>Step-by-step guidance on creating your Universe Eye account, securing your wallet, and navigating the multi-asset marketplace.</p>",
+        "buttonTitle": "View more",
+        "buttonLink": "https://theuniverseye.com/contact-us"
+      },
+      {
+        "title": "Buying",
+        "description": "<p>Understand how to fund your account, evaluate listed assets, and purchase fractional ownership using UEDS or supported currencies.</p>",
+        "buttonTitle": "View more",
+        "buttonLink": "https://theuniverseye.com/contact-us"
+      },
+      {
+        "title": "Selling",
+        "description": "<p>Learn how to list your tokenized assets, complete resale transactions, and manage your portfolio on the secondary market.</p>",
+        "buttonTitle": "View more",
+        "buttonLink": "https://theuniverseye.com/contact-us"
+      },
+      {
+        "title": "Partner",
+        "description": "<p>Interested in listing your project or integrating with our platform? Learn how to collaborate as a developer, real estate partner, or enterprise.</p>",
+        "buttonTitle": "View more",
+        "buttonLink": "https://theuniverseye.com/contact-us"
+      },
+      {
+        "title": "Developers",
+        "description": "<p>Access APIs, smart contract docs, and integration guides to connect your product or service to The Universe Eye ecosystem.</p>",
+        "buttonTitle": "View more",
+        "buttonLink": "https://theuniverseye.com/contact-us"
+      }
+    ],
+    "it": [
+      {
+        "title": "Iniziare",
+        "description": "<p>Scopri come registrarti, verificare la tua identità (KYC) e accedere al tuo cruscotto per iniziare a esplorare gli asset del mondo reale tokenizzati.</p>",
+        "buttonTitle": "Scopri di più",
+        "buttonLink": "https://theuniverseye.com/contact-us"
+      },
+      {
+        "title": "Creazione",
+        "description": "<p>Guida passo-passo sulla creazione del tuo account The Universe Eye, sulla protezione del tuo portafoglio e sulla navigazione nel mercato multi-asset.</p>",
+        "buttonTitle": "Scopri di più",
+        "buttonLink": "https://theuniverseye.com/contact-us"
+      },
+      {
+        "title": "Acquisto",
+        "description": "<p>Comprendi come finanziare il tuo account, valutare gli asset elencati e acquistare la proprietà frazionata utilizzando UEDS o valute supportate.</p>",
+        "buttonTitle": "Scopri di più",
+        "buttonLink": "https://theuniverseye.com/contact-us"
+      },
+      {
+        "title": "Vendita",
+        "description": "<p>Scopri come elencare i tuoi asset tokenizzati, completare le transazioni di rivendita e gestire il tuo portafoglio sul mercato secondario.</p>",
+        "buttonTitle": "Scopri di più",
+        "buttonLink": "https://theuniverseye.com/contact-us"
+      },
+      {
+        "title": "Partner",
+        "description": "<p>Interessato a elencare il tuo progetto o integrarti con la nostra piattaforma? Scopri come collaborare come sviluppatore, partner immobiliare o impresa.</p>",
+        "buttonTitle": "Scopri di più",
+        "buttonLink": "https://theuniverseye.com/contact-us"
+      },
+      {
+        "title": "Sviluppatori",
+        "description": "<p>Accedi alle API, alla documentazione sui contratti intelligenti e alle guide di integrazione per connettere il tuo prodotto o servizio all'ecosistema The Universe Eye.</p>",
+        "buttonTitle": "Scopri di più",
+        "buttonLink": "https://theuniverseye.com/contact-us"
+      }
+    ],
+    "zh": [
+      {
+        "title": "开始使用",
+        "description": "<p>了解如何注册、验证您的身份（KYC）以及访问您的仪表板以开始探索代币化的现实世界资产。</p>",
+        "buttonTitle": "查看更多",
+        "buttonLink": "https://theuniverseye.com/contact-us"
+      },
+      {
+        "title": "创建",
+        "description": "<p>关于创建您的宇宙之眼账户、保护您的钱包以及导航多资产市场的分步指导。</p>",
+        "buttonTitle": "查看更多",
+        "buttonLink": "https://theuniverseye.com/contact-us"
+      },
+      {
+        "title": "购买",
+        "description": "<p>了解如何为您的账户充值、评估列出的资产以及使用UEDS或支持的货币购买分拆所有权。</p>",
+        "buttonTitle": "查看更多",
+        "buttonLink": "https://theuniverseye.com/contact-us"
+      },
+      {
+        "title": "出售",
+        "description": "<p>了解如何列出您的代币化资产、完成转售交易并在二级市场上管理您的投资组合。</p>",
+        "buttonTitle": "查看更多",
+        "buttonLink": "https://theuniverseye.com/contact-us"
+      },
+      {
+        "title": "合作伙伴",
+        "description": "<p>有兴趣列出您的项目或与我们的平台整合？了解如何作为开发者、房地产合作伙伴或企业进行协作。</p>",
+        "buttonTitle": "查看更多",
+        "buttonLink": "https://theuniverseye.com/contact-us"
+      },
+      {
+        "title": "开发者",
+        "description": "<p>访问API、智能合约文档和整合指南，以将您的产品或服务连接到宇宙之眼生态系统。</p>",
+        "buttonTitle": "查看更多",
+        "buttonLink": "https://theuniverseye.com/contact-us"
+      }
+    ],
+    "ru": [
+      {
+        "title": "Начало работы",
+        "description": "<p>Узнайте, как зарегистрироваться, подтвердить свою личность (KYC) и получить доступ к вашей панели управления, чтобы начать исследовать токенизированные реальные активы.</p>",
+        "buttonTitle": "Узнать больше",
+        "buttonLink": "https://theuniverseye.com/contact-us"
+      },
+      {
+        "title": "Создание",
+        "description": "<p>Пошаговое руководство по созданию учетной записи Глаза Вселенной, защите вашего кошелька и навигации по рынку с множеством активов.</p>",
+        "buttonTitle": "Узнать больше",
+        "buttonLink": "https://theuniverseye.com/contact-us"
+      },
+      {
+        "title": "Покупка",
+        "description": "<p>Поймите, как пополнить счет, оценить перечисленные активы и приобрести дробную собственность, используя UEDS или поддерживаемые валюты.</p>",
+        "buttonTitle": "Узнать больше",
+        "buttonLink": "https://theuniverseye.com/contact-us"
+      },
+      {
+        "title": "Продажа",
+        "description": "<p>Узнайте, как выставить свои токенизированные активы на продажу, завершить сделки по перепродаже и управлять своим портфелем на вторичном рынке.</p>",
+        "buttonTitle": "Узнать больше",
+        "buttonLink": "https://theuniverseye.com/contact-us"
+      },
+      {
+        "title": "Партнер",
+        "description": "<p>Хотите разместить свой проект или интегрироваться с нашей платформой? Узнайте, как сотрудничать в качестве разработчика, партнера по недвижимости или предприятия.</p>",
+        "buttonTitle": "Узнать больше",
+        "buttonLink": "https://theuniverseye.com/contact-us"
+      },
+      {
+        "title": "Разработчики",
+        "description": "<p>Получите доступ к API, документации по смарт-контрактам и руководствам по интеграции, чтобы подключить ваш продукт или услугу к экосистеме Глаза Вселенной.</p>",
+        "buttonTitle": "Узнать больше",
+        "buttonLink": "https://theuniverseye.com/contact-us"
+      }
+    ],
+    "ar": [
+      {
+        "title": "البدء",
+        "description": "<p>تعرف على كيفية التسجيل، التحقق من هويتك (KYC)، والوصول إلى لوحة التحكم الخاصة بك لبدء استكشاف الأصول الواقعية المرمزة.</p>",
+        "buttonTitle": "عرض المزيد",
+        "buttonLink": "https://theuniverseye.com/contact-us"
+      },
+      {
+        "title": "الإنشاء",
+        "description": "<p>إرشادات خطوة بخطوة حول إنشاء حساب عين الكون الخاص بك، تأمين محفظتك، والتنقل في سوق الأصول المتعددة.</p>",
+        "buttonTitle": "عرض المزيد",
+        "buttonLink": "https://theuniverseye.com/contact-us"
+      },
+      {
+        "title": "الشراء",
+        "description": "<p>افهم كيفية تمويل حسابك، تقييم الأصول المدرجة، وشراء الملكية المجزأة باستخدام UEDS أو العملات المدعومة.</p>",
+        "buttonTitle": "عرض المزيد",
+        "buttonLink": "https://theuniverseye.com/contact-us"
+      },
+      {
+        "title": "البيع",
+        "description": "<p>تعرف على كيفية إدراج أصولك المرمزة، إتمام معاملات إعادة البيع، وإدارة محفظتك في السوق الثانوية.</p>",
+        "buttonTitle": "عرض المزيد",
+        "buttonLink": "https://theuniverseye.com/contact-us"
+      },
+      {
+        "title": "الشريك",
+        "description": "<p>مهتم بإدراج مشروعك أو التكامل مع منصتنا؟ تعرف على كيفية التعاون كمطور، شريك عقاري، أو مؤسسة.</p>",
+        "buttonTitle": "عرض المزيد",
+        "buttonLink": "https://theuniverseye.com/contact-us"
+      },
+      {
+        "title": "المطورون",
+        "description": "<p>الوصول إلى واجهات برمجة التطبيقات، وثائق العقود الذكية، وأدلة التكامل لربط منتجك أو خدمتك بنظام عين الكون الإيكولوجي.</p>",
+        "buttonTitle": "عرض المزيد",
+        "buttonLink": "https://theuniverseye.com/contact-us"
+      }
+    ]
+  },
+  "sectionPageHeading": {
+    "en": {
+      "smallHeading": "Enter question...",
+      "bigHeading": "Recent questions"
+    },
+    "it": {
+      "smallHeading": "Inserisci la domanda...",
+      "bigHeading": "Domande recenti"
+    },
+    "zh": {
+      "smallHeading": "输入问题...",
+      "bigHeading": "近期问题"
+    },
+    "ru": {
+      "smallHeading": "Введите вопрос...",
+      "bigHeading": "Недавние вопросы"
+    },
+    "ar": {
+      "smallHeading": "أدخل السؤال...",
+      "bigHeading": "الأسئلة الأخيرة"
+    }
+  },
+  "sectionSeo": {
+    "en": {
+      "metaTitle": "How can we help you",
+      "metaDescription": "How can we help you"
+    },
+    "it": {
+      "metaTitle": "Come possiamo aiutarti | The Universe Eye - Mercato Digitale",
+      "metaDescription": "Scopri come il team di supporto di The Universe Eye può aiutarti con registrazione, creazione di account, acquisto, vendita e collaborazioni nel mercato digitale."
+    },
+    "zh": {
+      "metaTitle": "我们如何帮助您 | 宇宙之眼 - 数字市场",
+      "metaDescription": "了解宇宙之眼支持团队如何在注册、账户创建、购买、出售和数字市场合作方面为您提供帮助。"
+    },
+    "ru": {
+      "metaTitle": "Как мы можем помочь вам | Глаз Вселенной - Цифровой Рынок",
+      "metaDescription": "Узнайте, как команда поддержки Глаза Вселенной может помочь вам с регистрацией, созданием учетной записи, покупкой, продажей и сотрудничеством на цифровом рынке."
+    },
+    "ar": {
+      "metaTitle": "كيف يمكننا مساعدتك | عين الكون - السوق الرقمية",
+      "metaDescription": "اكتشف كيف يمكن لفريق دعم عين الكون مساعدتك في التسجيل، إنشاء الحساب، الشراء، البيع، والتعاون في السوق الرقمي."
+    },
+    "linkCanonical": ""
+  },
+  "_id": "68750eaf0b8fff7374e7a919",
+  "__v": 0,
+  "createdAt": "2025-07-14T14:05:35.903Z",
+  "updatedAt": "2025-07-31T13:47:51.200Z"
+}

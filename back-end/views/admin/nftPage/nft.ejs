@@ -1,0 +1,552 @@
+<%- include('../layout/header.ejs') %>
+
+<body
+  id="kt_app_body"
+  data-kt-app-header-fixed="true"
+  data-kt-app-header-fixed-mobile="true"
+  data-kt-app-sidebar-enabled="true"
+  data-kt-app-sidebar-fixed="true"
+  data-kt-app-sidebar-hoverable="true"
+  data-kt-app-sidebar-push-toolbar="true"
+  data-kt-app-sidebar-push-footer="true"
+  data-kt-app-toolbar-enabled="true"
+  data-kt-app-aside-enabled="true"
+  data-kt-app-aside-fixed="true"
+  data-kt-app-aside-push-toolbar="true"
+  data-kt-app-aside-push-footer="true"
+  class="app-default"
+>
+  <div class="d-flex flex-column flex-root app-root" id="kt_app_root">
+    <div class="app-page flex-column flex-column-fluid" id="kt_app_page">
+      <%- include('../layout/navbar.ejs') %>
+      <div class="app-wrapper flex-column flex-row-fluid" id="kt_app_wrapper">
+        <%- include('../layout/sidebar.ejs') %>
+        <div class="app-main flex-column flex-row-fluid" id="kt_app_main">
+          <div class="d-flex flex-column flex-column-fluid">
+            <div id="kt_app_toolbar" class="app-toolbar pt-5">
+              <div
+                class="app-container container-fluid d-flex align-items-stretch"
+              >
+                <div
+                  class="app-toolbar-wrapper d-flex flex-stack flex-wrap gap-4 w-100"
+                >
+                  <div class="page-title d-flex flex-column gap-1 me-3 mb-2">
+                    <ul
+                      class="breadcrumb breadcrumb-separatorless fw-semibold mb-6"
+                    >
+                      <li class="breadcrumb-item text-gray-700 fw-bold lh-1">
+                        <a href="#" class="text-gray-500">
+                          <i
+                            class="ki-duotone ki-element-11 fs-1 text-gray-900"
+                          >
+                            <span class="path1"></span>
+                            <span class="path2"></span>
+                            <span class="path3"></span>
+                            <span class="path4"></span>
+                          </i>
+                        </a>
+                      </li>
+                      <li class="breadcrumb-item">
+                        <i
+                          class="ki-duotone ki-right fs-4 text-gray-700 mx-n1"
+                        ></i>
+                      </li>
+                      <li class="breadcrumb-item text-gray-900 fw-bold lh-1">
+                        Pages
+                      </li>
+                      <li class="breadcrumb-item">
+                        <i
+                          class="ki-duotone ki-right fs-4 text-gray-700 mx-n1"
+                        ></i>
+                      </li>
+                      <li class="breadcrumb-item text-gray-500 lh-1">
+                        Edit Nft Page Content
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div id="kt_app_content" class="app-content flex-column-fluid">
+              <div
+                id="kt_app_content_container"
+                class="app-container container-fluid"
+              >
+                <div class="row">
+                  <div class="col-md-12">
+                    <div class="card mb-5 mb-xl-10">
+                      <div class="card-header border-0">
+                        <div class="card-title m-0">
+                          <h3 class="fw-bold m-0">Edit Nft Page Content</h3>
+                        </div>
+                      </div>
+                      <form
+                        class="form form-vertical"
+                        method="post"
+                        action="add-nft-page"
+                        id="validateForm"
+                        enctype="multipart/form-data"
+                      >
+                        <div class="card-body border-top p-9">
+                          <!-- Language Tabs -->
+                          <div class="mb-10">
+                            <label class="fs-5 fw-semibold mb-2"
+                              >Select Language</label
+                            >
+                            <nav>
+                              <ul
+                                class="nav nav-tabs mb-3 nav-fill"
+                                id="languageTabs"
+                              >
+                                <% languages.forEach((lang, i) => { %>
+                                <li class="nav-item">
+                                  <button
+                                    class="nav-link <%= i === 0 ? 'active' : '' %>"
+                                    data-bs-toggle="tab"
+                                    data-bs-target="#lang-<%= lang %>"
+                                    type="button"
+                                    role="tab"
+                                    aria-controls="lang-<%= lang %>"
+                                    aria-selected="<%= i === 0 ? 'true' : 'false' %>"
+                                  >
+                                    <%= lang.toUpperCase() %>
+                                  </button>
+                                </li>
+                                <% }) %>
+                              </ul>
+                            </nav>
+
+                            <div class="tab-content">
+                              <% languages.forEach((lang, i) => { %>
+                              <div
+                                class="tab-pane fade <%= i === 0 ? 'show active' : '' %>"
+                                id="lang-<%= lang %>"
+                                role="tabpanel"
+                              >
+                                <!-- Section Page -->
+                                <h4 class="fw-bold text-dark mt-10 mb-5">
+                                  Section Page
+                                </h4>
+                                <div class="mb-5">
+                                  <label class="form-label fw-bold"
+                                    >Search Title (<%= lang.toUpperCase()
+                                    %>)</label
+                                  >
+                                  <input
+                                    type="text"
+                                    name="sectionPage[<%= lang %>][searchTitle]"
+                                    class="form-control"
+                                    value="<%=nftData?.sectionPage?.[lang]?.searchTitle || '' %>"
+                                    placeholder="Enter Search Title in <%= lang.toUpperCase() %>"
+                                  />
+                                </div>
+                                <div class="mb-5">
+                                  <label class="form-label fw-bold"
+                                    >Search Input Placeholder (<%=
+                                    lang.toUpperCase() %>)</label
+                                  >
+                                  <input
+                                    type="text"
+                                    name="sectionPage[<%= lang %>][searchInputPlaceholder]"
+                                    class="form-control"
+                                    value="<%=nftData?.sectionPage?.[lang]?.searchInputPlaceholder || '' %>"
+                                    placeholder="Enter Search Input Placeholder in <%= lang.toUpperCase() %>"
+                                  />
+                                </div>
+                                <div class="mb-5">
+                                  <label class="form-label fw-bold"
+                                    >Filter Category Heading (<%=
+                                    lang.toUpperCase() %>)</label
+                                  >
+                                  <input
+                                    type="text"
+                                    name="sectionPage[<%= lang %>][filterCategoryHeading]"
+                                    class="form-control"
+                                    value="<%=nftData?.sectionPage?.[lang]?.filterCategoryHeading || '' %>"
+                                    placeholder="Enter Filter Category Heading in <%= lang.toUpperCase() %>"
+                                  />
+                                </div>
+                                <div class="mb-5">
+                                  <label class="form-label fw-bold"
+                                    >Filter Chain Heading (<%=
+                                    lang.toUpperCase() %>)</label
+                                  >
+                                  <input
+                                    type="text"
+                                    name="sectionPage[<%= lang %>][filterChainHeading]"
+                                    class="form-control"
+                                    value="<%=nftData?.sectionPage?.[lang]?.filterChainHeading || '' %>"
+                                    placeholder="Enter Filter Chain Heading in <%= lang.toUpperCase() %>"
+                                  />
+                                </div>
+                                <div class="mb-5">
+                                  <label class="form-label fw-bold"
+                                    >Load More Button (<%= lang.toUpperCase()
+                                    %>)</label
+                                  >
+                                  <input
+                                    type="text"
+                                    name="sectionPage[<%= lang %>][loadMoreButton]"
+                                    class="form-control"
+                                    value="<%=nftData?.sectionPage?.[lang]?.loadMoreButton || '' %>"
+                                    placeholder="Enter Load More Button in <%= lang.toUpperCase() %>"
+                                  />
+                                </div>
+
+                                <!-- SECTION Join The Next Era Of Asset Investment -->
+                                <div class="mb-10">
+                                  <h4
+                                    class="text-dark fw-bold border-bottom pb-2 mb-4"
+                                  >
+                                    Join The Next Era Of Asset Investment
+                                  </h4>
+
+                                  <!-- Big Heading -->
+                                  <div class="mb-5">
+                                    <label class="form-label fw-bold"
+                                      >Big Heading (<%= lang.toUpperCase()
+                                      %>)</label
+                                    >
+                                    <input
+                                      type="text"
+                                      name="sectionJoinTheNextEraOfAssetInvestment[<%= lang %>][bigHeading]"
+                                      class="form-control"
+                                      placeholder="Enter Big Heading"
+                                      value="<%= nftData?.sectionJoinTheNextEraOfAssetInvestment?.[lang]?.bigHeading || '' %>"
+                                    />
+                                  </div>
+                                  <!-- Description -->
+                                  <div class="mb-5">
+                                    <label class="form-label fw-bold"
+                                      >Description (<%= lang.toUpperCase()
+                                      %>)</label
+                                    >
+                                    <input
+                                      type="hidden"
+                                      name="sectionJoinTheNextEraOfAssetInvestment[<%= lang %>][description]"
+                                      id="sectionJoinTheNextEraOfAssetInvestmentDescription_<%= lang %>"
+                                    />
+                                    <div
+                                      id="sectionJoinTheNextEraOfAssetInvestmentEditor_<%= lang %>"
+                                      class="quill-editor"
+                                    >
+                                      <%-
+                                      nftData?.sectionJoinTheNextEraOfAssetInvestment?.[lang]?.description
+                                      || '' %>
+                                    </div>
+                                  </div>
+                                  <!-- button Title -->
+                                  <div class="mb-5">
+                                    <label class="form-label fw-bold"
+                                      >Button Text 1(<%= lang.toUpperCase()
+                                      %>)</label
+                                    >
+                                    <input
+                                      type="text"
+                                      name="sectionJoinTheNextEraOfAssetInvestment[<%= lang %>][buttonTitle1]"
+                                      class="form-control"
+                                      value="<%=nftData?.sectionJoinTheNextEraOfAssetInvestment?.[lang]?.buttonTitle1|| '' %>"
+                                      placeholder="Enter Button Text 1 in <%= lang.toUpperCase() %>"
+                                    />
+                                  </div>
+                                  <!-- Button Link -->
+                                  <div class="mb-5">
+                                    <label class="form-label fw-bold"
+                                      >Button Link 1(<%= lang.toUpperCase()
+                                      %>)</label
+                                    >
+                                    <input
+                                      type="text"
+                                      name="sectionJoinTheNextEraOfAssetInvestment[<%= lang %>][buttonLink1]"
+                                      class="form-control"
+                                      value="<%=nftData?.sectionJoinTheNextEraOfAssetInvestment?.[lang]?.buttonLink1 || '' %>"
+                                      placeholder="Enter Button Link 1 in <%= lang.toUpperCase() %>"
+                                    />
+                                  </div>
+                                  <!-- Button Title -->
+                                  <div class="mb-5">
+                                    <label class="form-label fw-bold"
+                                      >Button Text 2 (<%= lang.toUpperCase()
+                                      %>)</label
+                                    >
+                                    <input
+                                      type="text"
+                                      name="sectionJoinTheNextEraOfAssetInvestment[<%= lang %>][buttonTitle2]"
+                                      class="form-control"
+                                      value="<%=nftData?.sectionJoinTheNextEraOfAssetInvestment?.[lang]?.buttonTitle2 || '' %>"
+                                      placeholder="Enter Button Text 2 in <%= lang.toUpperCase() %>"
+                                    />
+                                  </div>
+                                  <!-- Button Link -->
+                                  <div class="mb-5">
+                                    <label class="form-label fw-bold"
+                                      >Button Text 2 (<%= lang.toUpperCase()
+                                      %>)</label
+                                    >
+                                    <input
+                                      type="text"
+                                      name="sectionJoinTheNextEraOfAssetInvestment[<%= lang %>][buttonLink2]"
+                                      class="form-control"
+                                      value="<%=nftData?.sectionJoinTheNextEraOfAssetInvestment?.[lang]?.buttonLink2 || '' %>"
+                                      placeholder="Enter Button Link 2 in <%= lang.toUpperCase() %>"
+                                    />
+                                  </div>
+                                </div>
+
+                                <!-- SECTION Live Listings -->
+                                <div class="mb-10">
+                                  <h4
+                                    class="text-dark fw-bold border-bottom pb-2 mb-4"
+                                  >
+                                    NFT Detail Page Live Listings
+                                  </h4>
+
+                                  <!-- Small & Big Headings -->
+                                  <div class="mb-5">
+                                    <label class="form-label fw-bold"
+                                      >Small Heading (<%= lang.toUpperCase()
+                                      %>)</label
+                                    >
+                                    <input
+                                      type="text"
+                                      name="sectionLiveListings[<%= lang %>][smallHeading]"
+                                      class="form-control"
+                                      placeholder="Enter Small Heading"
+                                      value="<%= nftData?.sectionLiveListings?.[lang]?.smallHeading || '' %>"
+                                    />
+                                  </div>
+                                  <!-- Big Heading -->
+                                  <div class="mb-5">
+                                    <label class="form-label fw-bold"
+                                      >Big Heading (<%= lang.toUpperCase()
+                                      %>)</label
+                                    >
+                                    <input
+                                      type="text"
+                                      name="sectionLiveListings[<%= lang %>][bigHeading]"
+                                      class="form-control"
+                                      placeholder="Enter Big Heading"
+                                      value="<%= nftData?.sectionLiveListings?.[lang]?.bigHeading || '' %>"
+                                    />
+                                  </div>
+                                  <!-- Description -->
+                                  <div class="mb-5">
+                                    <label class="form-label fw-bold"
+                                      >Description (<%= lang.toUpperCase()
+                                      %>)</label
+                                    >
+                                    <input
+                                      type="hidden"
+                                      name="sectionLiveListings[<%= lang %>][description]"
+                                      id="sectionLiveListingsDescription_<%= lang %>"
+                                    />
+                                    <div
+                                      id="sectionLiveListingsEditor_<%= lang %>"
+                                      class="quill-editor"
+                                    >
+                                      <%-
+                                      nftData?.sectionLiveListings?.[lang]?.description
+                                      || '' %>
+                                    </div>
+                                  </div>
+                                  <!-- button Title -->
+                                  <div class="mb-5">
+                                    <label class="form-label fw-bold"
+                                      >Button Text 1(<%= lang.toUpperCase()
+                                      %>)</label
+                                    >
+                                    <input
+                                      type="text"
+                                      name="sectionLiveListings[<%= lang %>][buttonTitle1]"
+                                      class="form-control"
+                                      value="<%=nftData?.sectionLiveListings?.[lang]?.buttonTitle1 || '' %>"
+                                      placeholder="Enter Button Poster Text 1 in <%= lang.toUpperCase() %>"
+                                    />
+                                  </div>
+                                  <!-- Button Link -->
+                                  <div class="mb-5">
+                                    <label class="form-label fw-bold"
+                                      >Button Link 1(<%= lang.toUpperCase()
+                                      %>)</label
+                                    >
+                                    <input
+                                      type="text"
+                                      name="sectionLiveListings[<%= lang %>][buttonLink1]"
+                                      class="form-control"
+                                      value="<%=nftData?.sectionLiveListings?.[lang]?.buttonLink1 || '' %>"
+                                      placeholder="Enter Button Poster Link 1 in <%= lang.toUpperCase() %>"
+                                    />
+                                  </div>
+                                  <!-- Button Title -->
+                                  <div class="mb-5">
+                                    <label class="form-label fw-bold"
+                                      >Button Text 2 (<%= lang.toUpperCase()
+                                      %>)</label
+                                    >
+                                    <input
+                                      type="text"
+                                      name="sectionLiveListings[<%= lang %>][buttonTitle2]"
+                                      class="form-control"
+                                      value="<%=nftData?.sectionLiveListings?.[lang]?.buttonTitle2 || '' %>"
+                                      placeholder="Enter Button Poster Text 2 in <%= lang.toUpperCase() %>"
+                                    />
+                                  </div>
+                                  <!-- Button Link -->
+                                  <div class="mb-5">
+                                    <label class="form-label fw-bold"
+                                      >Button Text 2 (<%= lang.toUpperCase()
+                                      %>)</label
+                                    >
+                                    <input
+                                      type="text"
+                                      name="sectionLiveListings[<%= lang %>][buttonLink2]"
+                                      class="form-control"
+                                      value="<%=nftData?.sectionLiveListings?.[lang]?.buttonLink2 || '' %>"
+                                      placeholder="Enter Button Poster Link 2 in <%= lang.toUpperCase() %>"
+                                    />
+                                  </div>
+                                </div>
+
+                                <!--  Seo Section -->
+                                <div class="mb-10">
+                                  <h4
+                                    class="text-dark fw-bold border-bottom pb-2 mb-4"
+                                  >
+                                    Seo Section
+                                  </h4>
+                                  <div class="mb-5">
+                                    <label class="form-label fw-bold"
+                                      >Meta Title (<%= lang.toUpperCase()
+                                      %>)</label
+                                    >
+                                    <input
+                                      type="text"
+                                      name="sectionSeo[<%= lang %>][metaTitle]"
+                                      id="metaTitle"
+                                      value="<%=nftData?.sectionSeo?.[lang]?.metaTitle || '' %>"
+                                      class="form-control"
+                                      placeholder="Enter Meta Title"
+                                    />
+                                  </div>
+                                  <div class="mb-5">
+                                    <label class="form-label fw-bold"
+                                      >Meta Description (<%= lang.toUpperCase()
+                                      %>)</label
+                                    >
+                                    <input
+                                      type="text"
+                                      name="sectionSeo[<%= lang %>][metaDescription]"
+                                      id="metaDescription"
+                                      value="<%=nftData?.sectionSeo?.[lang]?.metaDescription || '' %>"
+                                      class="form-control"
+                                      placeholder="Enter Meta Description"
+                                    />
+                                  </div>
+                                  <% if(i === 0 ) { %>
+                                  <div class="mb-5">
+                                    <label class="form-label fw-bold"
+                                      >Link Canonical</label
+                                    >
+                                    <input
+                                      type="text"
+                                      name="sectionSeo[linkCanonical]"
+                                      id="sectionSeoLinkCanonical"
+                                      value="<%=nftData?.sectionSeo?.linkCanonical || '' %>"
+                                      class="form-control"
+                                      placeholder="Enter link Canonical"
+                                    />
+                                  </div>
+                                  <% } %>
+                                </div>
+                                <!---- Section End here---->
+                              </div>
+                              <% }) %>
+                            </div>
+                          </div>
+                          <!-- Overview Config -->
+                          <div class="mb-10">
+                            <h4 class="text-dark fw-bold border-bottom pb-2 mb-4">Explore NFT – Live Overview Settings</h4>
+                            <div class="row mb-5">
+                              <label class="col-lg-3 col-form-label fw-semibold fs-6">Default Chain</label>
+                              <div class="col-lg-9">
+                                <select name="sectionOverviewConfig[defaultChain]" class="form-select">
+                                  <option value="ethereum" <%= (nftData?.sectionOverviewConfig?.defaultChain||'ethereum')==='ethereum'?'selected':'' %>>Ethereum</option>
+                                  <option value="polygon" <%= (nftData?.sectionOverviewConfig?.defaultChain)==='polygon'?'selected':'' %>>Polygon</option>
+                                  <option value="base" <%= (nftData?.sectionOverviewConfig?.defaultChain)==='base'?'selected':'' %>>Base</option>
+                                </select>
+                              </div>
+                            </div>
+                            <div class="row mb-5">
+                              <label class="col-lg-3 col-form-label fw-semibold fs-6">Collections Limit</label>
+                              <div class="col-lg-9">
+                                <input type="number" min="1" max="24" class="form-control" name="sectionOverviewConfig[limitCollections]" value="<%= nftData?.sectionOverviewConfig?.limitCollections ?? 8 %>" />
+                              </div>
+                            </div>
+                            <div class="row mb-5">
+                              <label class="col-lg-3 col-form-label fw-semibold fs-6">Items per Collection</label>
+                              <div class="col-lg-9">
+                                <input type="number" min="1" max="12" class="form-control" name="sectionOverviewConfig[limitItemsPerCollection]" value="<%= nftData?.sectionOverviewConfig?.limitItemsPerCollection ?? 4 %>" />
+                              </div>
+                            </div>
+                            <div class="row mb-5">
+                              <label class="col-lg-3 col-form-label fw-semibold fs-6">Show Sections</label>
+                              <div class="col-lg-9 d-flex flex-wrap gap-4">
+                                <label class="form-check form-switch">
+                                  <input class="form-check-input" type="checkbox" name="sectionOverviewConfig[showFeaturedCollections]" <%= (nftData?.sectionOverviewConfig?.showFeaturedCollections ?? true)?'checked':'' %> />
+                                  <span class="form-check-label">Featured Collections</span>
+                                </label>
+                                <label class="form-check form-switch">
+                                  <input class="form-check-input" type="checkbox" name="sectionOverviewConfig[showTrendingCollections]" <%= (nftData?.sectionOverviewConfig?.showTrendingCollections ?? true)?'checked':'' %> />
+                                  <span class="form-check-label">Trending Collections</span>
+                                </label>
+                                <label class="form-check form-switch">
+                                  <input class="form-check-input" type="checkbox" name="sectionOverviewConfig[showFeaturedItems]" <%= (nftData?.sectionOverviewConfig?.showFeaturedItems ?? true)?'checked':'' %> />
+                                  <span class="form-check-label">Featured Items</span>
+                                </label>
+                                <label class="form-check form-switch">
+                                  <input class="form-check-input" type="checkbox" name="sectionOverviewConfig[showVolumeGainers]" <%= (nftData?.sectionOverviewConfig?.showVolumeGainers ?? true)?'checked':'' %> />
+                                  <span class="form-check-label">Highest Volume Gainers</span>
+                                </label>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+
+                        <div class="card-footer">
+                          <div class="col-12 d-flex justify-content-end">
+                            <button
+                              id="submitBtn"
+                              type="submit"
+                              class="btn btn-primary me-1 mb-1"
+                            >
+                              <span class="indicator-label">Save</span>
+                              <span class="indicator-progress d-none">
+                                Please wait...
+                                <span
+                                  class="spinner-border spinner-border-sm align-middle ms-2"
+                                ></span>
+                              </span>
+                            </button>
+                          </div>
+                        </div>
+                      </form>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div
+              id="kt_app_footer"
+              class="app-footer align-items-center justify-content-center justify-content-md-between flex-column flex-md-row py-3"
+            ></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <%- include('../layout/footer.ejs') %>
+  <script src="assets/js/custom/nftPage/index.js"></script>
+</body>

@@ -1,0 +1,16 @@
+{
+  "terms_of_use": {
+    "en": "<h1>Terms of Use</h1><p>Welcome to our platform. By accessing our services, you agree to our terms and conditions.</p><p>Use responsibly.</p>",
+    "it": "<h1>Termini di utilizzo</h1><p>Benvenuto sulla nostra piattaforma. Accedendo ai nostri servizi, accetti i nostri termini e condizioni.</p><p>Usa responsabilmente.</p>",
+    "zh": "<h1>使用条款</h1><p>欢迎使用我们的平台。访问我们的服务即表示您同意我们的条款和条件。</p><p>请负责任地使用。</p>",
+    "ru": "<h1>Условия использования</h1><p>Добро пожаловать на нашу платформу. Используя наши услуги, вы соглашаетесь с нашими условиями.</p><p>Используйте ответственно.</p>",
+    "ar": "<h1>شروط الاستخدام</h1><p>مرحبًا بك في منصتنا. من خلال الوصول إلى خدماتنا، فإنك توافق على الشروط والأحكام الخاصة بنا.</p><p>يرجى الاستخدام بمسؤولية.</p>"
+  },
+  "privacy_policy": {
+    "en": "<h1>Privacy Policy</h1><p>Your data is important to us. We ensure its protection and confidentiality.</p>",
+    "it": "<h1>Informativa sulla privacy</h1><p>I tuoi dati sono importanti per noi. Garantiamo la loro protezione e riservatezza.</p>",
+    "zh": "<h1>隐私政策</h1><p>您的数据对我们很重要。我们确保其保护和机密性。</p>",
+    "ru": "<h1>Политика конфиденциальности</h1><p>Ваши данные важны для нас. Мы гарантируем их защиту и конфиденциальность.</p>",
+    "ar": "<h1>سياسة الخصوصية</h1><p>بياناتك مهمة بالنسبة لنا. نحن نضمن حمايتها وسريتها.</p>"
+  }
+}

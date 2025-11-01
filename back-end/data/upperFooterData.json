@@ -1,0 +1,36 @@
+{
+  "contactUs": {
+    "en": {
+      "title": "Contact Us",
+      "contentMain": "Ready to Start Your AI Infrastructure Journey?",
+      "contentDesc": "Our experts are available to answer your questions, guide your investment decisions, and introduce you to our comprehensive range of data center solutions.",
+      "button": "Get in Touch Today"
+    },
+    "it": {
+      "title": "Contattaci",
+      "contentMain": "Pronto per iniziare il tuo viaggio nell'infrastruttura AI?",
+      "contentDesc": "I nostri esperti sono disponibili per rispondere alle tue domande, guidare le tue decisioni di investimento e presentarti la nostra gamma completa di soluzioni per data center.",
+      "button": "Contatta oggi stesso"
+    },
+    "zh": {
+      "title": "联系我们",
+      "contentMain": "准备开始您的 AI 基础设施之旅了吗？",
+      "contentDesc": "我们的专家随时为您解答疑问、指导投资决策，并向您介绍我们全面的数据中心解决方案。",
+      "button": "立即联系"
+    },
+    "ru": {
+      "title": "Связаться с нами",
+      "contentMain": "Готовы начать своё путешествие в мире AI-инфраструктуры?",
+      "contentDesc": "Наши эксперты готовы ответить на ваши вопросы, помочь в принятии инвестиционных решений и познакомить вас с полным спектром наших решений для центров обработки данных.",
+      "button": "Связаться с нами"
+    },
+    "ar": {
+      "title": "اتصل بنا",
+      "contentMain": "هل أنت مستعد لبدء رحلتك في بنية الذكاء الاصطناعي؟",
+      "contentDesc": "خبراؤنا متاحون للإجابة على استفساراتك، وتوجيه قراراتك الاستثمارية، وتقديم مجموعة حلول مراكز البيانات الخاصة بنا.",
+      "button": "تواصل معنا اليوم"
+    }
+  },
+  "image": "https://centerai.nyc3.cdn.digitaloceanspaces.com/uploads/image%202.webp",
+  "buttonLink": "#"
+}

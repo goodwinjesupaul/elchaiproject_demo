@@ -1,0 +1,854 @@
+<%- include('../layout/header.ejs') %>
+
+<body
+  id="kt_app_body"
+  data-kt-app-header-fixed="true"
+  data-kt-app-header-fixed-mobile="true"
+  data-kt-app-sidebar-enabled="true"
+  data-kt-app-sidebar-fixed="true"
+  data-kt-app-sidebar-hoverable="true"
+  data-kt-app-sidebar-push-toolbar="true"
+  data-kt-app-sidebar-push-footer="true"
+  data-kt-app-toolbar-enabled="true"
+  data-kt-app-aside-enabled="true"
+  data-kt-app-aside-fixed="true"
+  data-kt-app-aside-push-toolbar="true"
+  data-kt-app-aside-push-footer="true"
+  class="app-default"
+>
+  <div class="d-flex flex-column flex-root app-root" id="kt_app_root">
+    <div class="app-page flex-column flex-column-fluid" id="kt_app_page">
+      <%- include('../layout/navbar.ejs') %>
+      <div class="app-wrapper flex-column flex-row-fluid" id="kt_app_wrapper">
+        <%- include('../layout/sidebar.ejs') %>
+        <div class="app-main flex-column flex-row-fluid" id="kt_app_main">
+          <div class="d-flex flex-column flex-column-fluid">
+            <div id="kt_app_toolbar" class="app-toolbar pt-5">
+              <div
+                class="app-container container-fluid d-flex align-items-stretch"
+              >
+                <div
+                  class="app-toolbar-wrapper d-flex flex-stack flex-wrap gap-4 w-100"
+                >
+                  <div class="page-title d-flex flex-column gap-1 me-3 mb-2">
+                    <ul
+                      class="breadcrumb breadcrumb-separatorless fw-semibold mb-6"
+                    >
+                      <li class="breadcrumb-item text-gray-700 fw-bold lh-1">
+                        <a href="#" class="text-gray-500">
+                          <i
+                            class="ki-duotone ki-element-11 fs-1 text-gray-900"
+                          >
+                            <span class="path1"></span>
+                            <span class="path2"></span>
+                            <span class="path3"></span>
+                            <span class="path4"></span>
+                          </i>
+                        </a>
+                      </li>
+                      <li class="breadcrumb-item">
+                        <i
+                          class="ki-duotone ki-right fs-4 text-gray-700 mx-n1"
+                        ></i>
+                      </li>
+                      <li class="breadcrumb-item text-gray-900 fw-bold lh-1">
+                        Pages
+                      </li>
+                      <li class="breadcrumb-item">
+                        <i
+                          class="ki-duotone ki-right fs-4 text-gray-700 mx-n1"
+                        ></i>
+                      </li>
+                      <li class="breadcrumb-item text-gray-500 lh-1">
+                        Edit Contact
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div id="kt_app_content" class="app-content flex-column-fluid">
+              <div
+                id="kt_app_content_container"
+                class="app-container container-fluid"
+              >
+                <div class="row">
+                  <div class="col-md-12">
+                    <div class="card mb-5 mb-xl-10">
+                      <div class="card-header border-0">
+                        <div class="card-title m-0">
+                          <h3 class="fw-bold m-0">Edit Contact</h3>
+                        </div>
+                      </div>
+                      <form
+                        class="form form-vertical"
+                        method="post"
+                        action="add-contact"
+                        id="validateForm"
+                        enctype="multipart/form-data"
+                      >
+                        <div class="card-body border-top p-9">
+                          <!-- Language Tabs -->
+                          <div class="mb-10">
+                            <label class="fs-5 fw-semibold mb-2"
+                              >Select Language</label
+                            >
+                            <nav>
+                              <ul
+                                class="nav nav-tabs mb-3 nav-fill"
+                                id="languageTabs"
+                              >
+                                <% languages.forEach((lang, i) => { %>
+                                <li class="nav-item">
+                                  <button
+                                    class="nav-link <%= i === 0 ? 'active' : '' %>"
+                                    data-bs-toggle="tab"
+                                    data-bs-target="#lang-<%= lang %>"
+                                    type="button"
+                                    role="tab"
+                                    aria-controls="lang-<%= lang %>"
+                                    aria-selected="<%= i === 0 ? 'true' : 'false' %>"
+                                  >
+                                    <%= lang.toUpperCase() %>
+                                  </button>
+                                </li>
+                                <% }) %>
+                              </ul>
+                            </nav>
+
+                            <div class="tab-content">
+                              <% languages.forEach((lang, i) => { %>
+                              <div
+                                class="tab-pane fade <%= i === 0 ? 'show active' : '' %>"
+                                id="lang-<%= lang %>"
+                                role="tabpanel"
+                              >
+                                <!-- Section Poster -->
+                                <h4 class="fw-bold text-dark mt-10 mb-5">
+                                  Section Poster
+                                </h4>
+                                <div class="mb-5">
+                                  <label class="required form-label fw-bold"
+                                    >Small Heading (<%= lang.toUpperCase()
+                                    %>)</label
+                                  >
+                                  <input
+                                    type="text"
+                                    name="sectionPoster[<%= lang %>][smallHeading]"
+                                    class="form-control"
+                                    value="<%=contactData?.sectionPoster?.[lang]?.smallHeading || '' %>"
+                                    placeholder="Enter Small Heading in <%= lang.toUpperCase() %>"
+                                  />
+                                </div>
+                                <div class="mb-5">
+                                  <label class="form-label fw-bold"
+                                    >Big Heading (<%= lang.toUpperCase()
+                                    %>)</label
+                                  >
+                                  <input
+                                    type="text"
+                                    name="sectionPoster[<%= lang %>][bigHeading]"
+                                    class="form-control"
+                                    value="<%=contactData?.sectionPoster?.[lang]?.bigHeading || '' %>"
+                                    placeholder="Enter Big Heading in <%= lang.toUpperCase() %>"
+                                  />
+                                </div>
+
+                                <div class="mb-5">
+                                  <label class="form-label fw-bold"
+                                    >Description (<%= lang.toUpperCase()
+                                    %>)</label
+                                  >
+                                  <input
+                                    type="hidden"
+                                    name="sectionPoster[<%= lang %>][description]"
+                                    id="sectionPosterDescription_<%= lang %>"
+                                  />
+                                  <div
+                                    id="sectionPosterEditor_<%= lang %>"
+                                    class="quill-editor"
+                                  >
+                                    <%-
+                                    contactData?.sectionPoster?.[lang]?.description
+                                    || '' %>
+                                  </div>
+                                </div>
+
+                                <% if(i === 0 ) { %>
+                                  <div class="mb-5">
+                                    <div class="row mb-10">
+                                      <label class="col-lg-2 col-form-label fw-semibold fs-6">Poster Background Image</label>
+                                      <div class="col-lg-10">
+                                        <div class="image-input image-input-outline mb-3" data-kt-image-input="true" style="background-image: url('assets/media/svg/files/blank-image.svg');">
+                                          <div class="image-input-wrapper w-150px h-150px" style="background-image: url('<%= contactData?.sectionPoster?.backgroundImage %>');"></div>
+                                          <label class="btn btn-icon btn-circle btn-active-color-primary w-25px h-25px bg-body shadow" data-kt-image-input-action="change">
+                                            <i class="ki-duotone ki-pencil fs-7"><span class="path1"></span><span class="path2"></span></i>
+                                            <input type="file" name="sectionPosterBackgroundImage" accept=".png, .jpg, .jpeg, .svg, .webp, .gif, .mp4, .webm, .ogg" />
+                                            <input type="hidden" name="avatar_remove" />
+                                          </label>
+                                          <span class="btn btn-icon btn-circle btn-active-color-primary w-25px h-25px bg-body shadow" data-kt-image-input-action="cancel">
+                                            <i class="ki-duotone ki-cross fs-2"><span class="path1"></span><span class="path2"></span></i>
+                                          </span>
+                                          <span class="btn btn-icon btn-circle btn-active-color-primary w-25px h-25px bg-body shadow" data-kt-image-input-action="remove">
+                                            <i class="ki-duotone ki-cross fs-2"><span class="path1"></span><span class="path2"></span></i>
+                                          </span>
+                                        </div>
+                                        <small class="text-muted">Supported: images (png/jpg/jpeg/svg/webp/gif) and videos (mp4/webm/ogg).</small>
+                                      </div>
+                                    </div>
+                                  </div>
+                                  <% } %>
+
+                                <!-- Section Form -->
+                                <h4 class="fw-bold text-dark mt-10 mb-5">
+                                  Section Form
+                                </h4>
+
+                                <div class="mb-5">
+                                  <label class="form-label fw-bold"
+                                    >Name (<%= lang.toUpperCase() %>)</label
+                                  >
+                                  <input
+                                    type="text"
+                                    name="sectionForm[<%= lang %>][name]"
+                                    class="form-control"
+                                    value="<%=contactData?.sectionForm?.[lang]?.name || '' %>"
+                                    placeholder="Enter Name in <%= lang.toUpperCase() %>"
+                                  />
+                                </div>
+
+                                <div class="mb-5">
+                                  <label class="form-label fw-bold"
+                                    >Email (<%= lang.toUpperCase() %>)</label
+                                  >
+                                  <input
+                                    type="text"
+                                    name="sectionForm[<%= lang %>][email]"
+                                    class="form-control"
+                                    value="<%=contactData?.sectionForm?.[lang]?.email || '' %>"
+                                    placeholder="Enter Email in <%= lang.toUpperCase() %>"
+                                  />
+                                </div>
+                                <div class="mb-5">
+                                  <label class="form-label fw-bold"
+                                    >Subject (<%= lang.toUpperCase() %>)</label
+                                  >
+                                  <input
+                                    type="text"
+                                    name="sectionForm[<%= lang %>][subject]"
+                                    class="form-control"
+                                    value="<%=contactData?.sectionForm?.[lang]?.subject || '' %>"
+                                    placeholder="Enter Subject in <%= lang.toUpperCase() %>"
+                                  />
+                                </div>
+                                <div class="mb-5">
+                                  <label class="form-label fw-bold"
+                                    >Message (<%= lang.toUpperCase() %>)</label
+                                  >
+                                  <input
+                                    type="text"
+                                    name="sectionForm[<%= lang %>][message]"
+                                    class="form-control"
+                                    value="<%=contactData?.sectionForm?.[lang]?.message || '' %>"
+                                    placeholder="Enter Message in <%= lang.toUpperCase() %>"
+                                  />
+                                </div>
+                                <div class="mb-5">
+                                  <label class="form-label fw-bold"
+                                    >Button Text (<%= lang.toUpperCase()
+                                    %>)</label
+                                  >
+                                  <input
+                                    type="text"
+                                    name="sectionForm[<%= lang %>][buttonTitle]"
+                                    class="form-control"
+                                    value="<%=contactData?.sectionForm?.[lang]?.buttonTitle || '' %>"
+                                    placeholder="Enter Button Text in <%= lang.toUpperCase() %>"
+                                  />
+                                </div>
+                                <!-- Image -->
+                                <% if(i === 0 ) { %>
+                                <div class="mb-5">
+                                  <div class="row mb-10">
+                                    <label
+                                      class="col-lg-2 col-form-label fw-semibold fs-6 required"
+                                      >Section Form Image
+                                    </label>
+                                    <div class="col-lg-10">
+                                      <div
+                                        class="image-input image-input-outline mb-3"
+                                        data-kt-image-input="true"
+                                        style="
+                                          background-image: url('assets/media/svg/files/blank-image.svg');
+                                        "
+                                      >
+                                        <div
+                                          class="image-input-wrapper w-150px h-150px"
+                                          style="
+                                            background-image: url('<%= contactData?.sectionForm?.image %>');
+                                          "
+                                        ></div>
+                                        <label
+                                          class="btn btn-icon btn-circle btn-active-color-primary w-25px h-25px bg-body shadow"
+                                          data-kt-image-input-action="change"
+                                        >
+                                          <i class="ki-duotone ki-pencil fs-7"
+                                            ><span class="path1"></span
+                                            ><span class="path2"></span
+                                          ></i>
+                                          <input
+                                            type="file"
+                                            name="sectionFormImage"
+                                            accept=".png, .jpg, .jpeg, .svg, .webp"
+                                          />
+                                          <input
+                                            type="hidden"
+                                            name="avatar_remove"
+                                          />
+                                        </label>
+                                        <span
+                                          class="btn btn-icon btn-circle btn-active-color-primary w-25px h-25px bg-body shadow"
+                                          data-kt-image-input-action="cancel"
+                                        >
+                                          <i class="ki-duotone ki-cross fs-2"
+                                            ><span class="path1"></span
+                                            ><span class="path2"></span
+                                          ></i>
+                                        </span>
+                                        <span
+                                          class="btn btn-icon btn-circle btn-active-color-primary w-25px h-25px bg-body shadow"
+                                          data-kt-image-input-action="remove"
+                                        >
+                                          <i class="ki-duotone ki-cross fs-2"
+                                            ><span class="path1"></span
+                                            ><span class="path2"></span
+                                          ></i>
+                                        </span>
+                                      </div>
+                                    </div>
+                                  </div>
+                                </div>
+                                <% } %>
+
+                                <!-- Section Form Subject -->
+                                <h4 class="fw-bold text-dark mt-10 mb-5">
+                                  Section Form Subject
+                                </h4>
+                                <% const subjectList =
+                                contactData?.sectionFormSubject || []; %> <% for
+                                (let i = 0; i < 6; i++) { const subjectListData
+                                = subjectList[i]?.[lang] || {}; %>
+                                <div class="border rounded p-4 mb-7">
+                                  <h5 class="fw-semibold mb-4 text-primary">
+                                    Subject List <%= i + 1 %>
+                                  </h5>
+                                  <div class="mb-5">
+                                    <label class="form-label fw-bold"
+                                      >Title (<%= lang.toUpperCase() %>)</label
+                                    >
+                                    <input
+                                      type="text"
+                                      name="sectionFormSubject[<%= lang %>][<%= i %>][title]"
+                                      class="form-control"
+                                      placeholder="Enter Title in <%= lang.toUpperCase() %>"
+                                      value="<%= subjectListData?.title || '' %>"
+                                    />
+                                  </div>
+                                </div>
+                                <% } %>
+                                <!-- Section Info -->
+                                <div class="mb-10">
+                                  <h4
+                                    class="text-dark fw-bold border-bottom pb-2 mb-4"
+                                  >
+                                    Section Info
+                                  </h4>
+
+                                  <!-- address -->
+                                  <div class="mb-5">
+                                    <label class="form-label fw-bold"
+                                      >Address Title (<%= lang.toUpperCase()
+                                      %>)</label
+                                    >
+                                    <input
+                                      type="text"
+                                      name="sectionInfo[<%= lang %>][addressTitle]"
+                                      class="form-control"
+                                      value="<%=contactData?.sectionInfo?.[lang]?.addressTitle || '' %>"
+                                      placeholder="Enter Address Title in <%= lang.toUpperCase() %>"
+                                    />
+                                  </div>
+                                  <div class="mb-5">
+                                    <label class="form-label fw-bold"
+                                      >Address (<%= lang.toUpperCase()
+                                      %>)</label
+                                    >
+                                    <input
+                                      type="hidden"
+                                      name="sectionInfo[<%= lang %>][address]"
+                                      id="sectionInfoAddress_<%= lang %>"
+                                    />
+                                    <div
+                                      id="sectionInfoAddressEditor_<%= lang %>"
+                                      class="quill-editor"
+                                    >
+                                      <%-
+                                      contactData?.sectionInfo?.[lang]?.address
+                                      || '' %>
+                                    </div>
+                                  </div>
+                                  <!-- email -->
+                                  <div class="mb-5">
+                                    <label class="form-label fw-bold"
+                                      >Email Title (<%= lang.toUpperCase()
+                                      %>)</label
+                                    >
+                                    <input
+                                      type="text"
+                                      name="sectionInfo[<%= lang %>][emailTitle]"
+                                      class="form-control"
+                                      value="<%=contactData?.sectionInfo?.[lang]?.emailTitle || '' %>"
+                                      placeholder="Enter Email Title in <%= lang.toUpperCase() %>"
+                                    />
+                                  </div>
+                                  <div class="mb-5">
+                                    <label class="form-label fw-bold"
+                                      >Email (<%= lang.toUpperCase() %>)</label
+                                    >
+                                    <input
+                                      type="hidden"
+                                      name="sectionInfo[<%= lang %>][email]"
+                                      id="sectionInfoEmail_<%= lang %>"
+                                    />
+                                    <div
+                                      id="sectionInfoEmailEditor_<%= lang %>"
+                                      class="quill-editor"
+                                    >
+                                      <%-
+                                      contactData?.sectionInfo?.[lang]?.email ||
+                                      '' %>
+                                    </div>
+                                  </div>
+                                  <!-- phone -->
+                                  <div class="mb-5">
+                                    <label class="form-label fw-bold"
+                                      >Phone Title (<%= lang.toUpperCase()
+                                      %>)</label
+                                    >
+                                    <input
+                                      type="text"
+                                      name="sectionInfo[<%= lang %>][phoneTitle]"
+                                      class="form-control"
+                                      value="<%=contactData?.sectionInfo?.[lang]?.phoneTitle || '' %>"
+                                      placeholder="Enter Phone Title in <%= lang.toUpperCase() %>"
+                                    />
+                                  </div>
+                                  <div class="mb-5">
+                                    <label class="form-label fw-bold"
+                                      >Phone (<%= lang.toUpperCase() %>)</label
+                                    >
+                                    <input
+                                      type="hidden"
+                                      name="sectionInfo[<%= lang %>][phone]"
+                                      id="sectionInfoPhone_<%= lang %>"
+                                    />
+                                    <div
+                                      id="sectionInfoPhoneEditor_<%= lang %>"
+                                      class="quill-editor"
+                                    >
+                                      <%-
+                                      contactData?.sectionInfo?.[lang]?.phone ||
+                                      '' %>
+                                    </div>
+                                  </div>
+
+                                  <!-- address icon -->
+                                  <% if(i === 0 ) { %>
+                                  <div class="mb-5">
+                                    <div class="row mb-10">
+                                      <label
+                                        class="col-lg-2 col-form-label fw-semibold fs-6 required"
+                                        >Address Icon
+                                      </label>
+                                      <div class="col-lg-10">
+                                        <div
+                                          class="image-input image-input-outline mb-3"
+                                          data-kt-image-input="true"
+                                          style="
+                                            background-image: url('assets/media/svg/files/blank-image.svg');
+                                          "
+                                        >
+                                          <div
+                                            class="image-input-wrapper w-150px h-150px"
+                                            style="
+                                              background-image: url('<%= contactData?.sectionInfo?.addressicon %>');
+                                            "
+                                          ></div>
+                                          <label
+                                            class="btn btn-icon btn-circle btn-active-color-primary w-25px h-25px bg-body shadow"
+                                            data-kt-image-input-action="change"
+                                          >
+                                            <i class="ki-duotone ki-pencil fs-7"
+                                              ><span class="path1"></span
+                                              ><span class="path2"></span
+                                            ></i>
+                                            <input
+                                              type="file"
+                                              name="addressiconImage"
+                                              accept=".png, .jpg, .jpeg, .svg, .webp"
+                                            />
+                                            <input
+                                              type="hidden"
+                                              name="avatar_remove"
+                                            />
+                                          </label>
+                                          <span
+                                            class="btn btn-icon btn-circle btn-active-color-primary w-25px h-25px bg-body shadow"
+                                            data-kt-image-input-action="cancel"
+                                          >
+                                            <i class="ki-duotone ki-cross fs-2"
+                                              ><span class="path1"></span
+                                              ><span class="path2"></span
+                                            ></i>
+                                          </span>
+                                          <span
+                                            class="btn btn-icon btn-circle btn-active-color-primary w-25px h-25px bg-body shadow"
+                                            data-kt-image-input-action="remove"
+                                          >
+                                            <i class="ki-duotone ki-cross fs-2"
+                                              ><span class="path1"></span
+                                              ><span class="path2"></span
+                                            ></i>
+                                          </span>
+                                        </div>
+                                      </div>
+                                    </div>
+                                  </div>
+                                  <% } %>
+
+                                  <!-- Phone icon -->
+                                  <% if(i === 0 ) { %>
+                                  <div class="mb-5">
+                                    <div class="row mb-10">
+                                      <label
+                                        class="col-lg-2 col-form-label fw-semibold fs-6 required"
+                                        >Phone Icon
+                                      </label>
+                                      <div class="col-lg-10">
+                                        <div
+                                          class="image-input image-input-outline mb-3"
+                                          data-kt-image-input="true"
+                                          style="
+                                            background-image: url('assets/media/svg/files/blank-image.svg');
+                                          "
+                                        >
+                                          <div
+                                            class="image-input-wrapper w-150px h-150px"
+                                            style="
+                                              background-image: url('<%= contactData?.sectionInfo?.phoneicon %>');
+                                            "
+                                          ></div>
+                                          <label
+                                            class="btn btn-icon btn-circle btn-active-color-primary w-25px h-25px bg-body shadow"
+                                            data-kt-image-input-action="change"
+                                          >
+                                            <i class="ki-duotone ki-pencil fs-7"
+                                              ><span class="path1"></span
+                                              ><span class="path2"></span
+                                            ></i>
+                                            <input
+                                              type="file"
+                                              name="phoneiconImage"
+                                              accept=".png, .jpg, .jpeg, .svg, .webp"
+                                            />
+                                            <input
+                                              type="hidden"
+                                              name="avatar_remove"
+                                            />
+                                          </label>
+                                          <span
+                                            class="btn btn-icon btn-circle btn-active-color-primary w-25px h-25px bg-body shadow"
+                                            data-kt-image-input-action="cancel"
+                                          >
+                                            <i class="ki-duotone ki-cross fs-2"
+                                              ><span class="path1"></span
+                                              ><span class="path2"></span
+                                            ></i>
+                                          </span>
+                                          <span
+                                            class="btn btn-icon btn-circle btn-active-color-primary w-25px h-25px bg-body shadow"
+                                            data-kt-image-input-action="remove"
+                                          >
+                                            <i class="ki-duotone ki-cross fs-2"
+                                              ><span class="path1"></span
+                                              ><span class="path2"></span
+                                            ></i>
+                                          </span>
+                                        </div>
+                                      </div>
+                                    </div>
+                                  </div>
+                                  <% } %>
+
+                                  <!-- Email icon -->
+                                  <% if(i === 0 ) { %>
+                                  <div class="mb-5">
+                                    <div class="row mb-10">
+                                      <label
+                                        class="col-lg-2 col-form-label fw-semibold fs-6 required"
+                                        >Email Icon
+                                      </label>
+                                      <div class="col-lg-10">
+                                        <div
+                                          class="image-input image-input-outline mb-3"
+                                          data-kt-image-input="true"
+                                          style="
+                                            background-image: url('assets/media/svg/files/blank-image.svg');
+                                          "
+                                        >
+                                          <div
+                                            class="image-input-wrapper w-150px h-150px"
+                                            style="
+                                              background-image: url('<%= contactData?.sectionInfo?.emailicon %>');
+                                            "
+                                          ></div>
+                                          <label
+                                            class="btn btn-icon btn-circle btn-active-color-primary w-25px h-25px bg-body shadow"
+                                            data-kt-image-input-action="change"
+                                          >
+                                            <i class="ki-duotone ki-pencil fs-7"
+                                              ><span class="path1"></span
+                                              ><span class="path2"></span
+                                            ></i>
+                                            <input
+                                              type="file"
+                                              name="emailiconImage"
+                                              accept=".png, .jpg, .jpeg, .svg, .webp"
+                                            />
+                                            <input
+                                              type="hidden"
+                                              name="avatar_remove"
+                                            />
+                                          </label>
+                                          <span
+                                            class="btn btn-icon btn-circle btn-active-color-primary w-25px h-25px bg-body shadow"
+                                            data-kt-image-input-action="cancel"
+                                          >
+                                            <i class="ki-duotone ki-cross fs-2"
+                                              ><span class="path1"></span
+                                              ><span class="path2"></span
+                                            ></i>
+                                          </span>
+                                          <span
+                                            class="btn btn-icon btn-circle btn-active-color-primary w-25px h-25px bg-body shadow"
+                                            data-kt-image-input-action="remove"
+                                          >
+                                            <i class="ki-duotone ki-cross fs-2"
+                                              ><span class="path1"></span
+                                              ><span class="path2"></span
+                                            ></i>
+                                          </span>
+                                        </div>
+                                      </div>
+                                    </div>
+                                  </div>
+                                  <% } %>
+                                </div>
+
+                                <!-- SECTION Join The Next Era Of Asset Investment -->
+                                <div class="mb-10">
+                                  <h4
+                                    class="text-dark fw-bold border-bottom pb-2 mb-4"
+                                  >
+                                    Join The Next Era Of Asset Investment
+                                  </h4>
+
+                                  <!-- Big Heading -->
+                                  <div class="mb-5">
+                                    <label class="form-label fw-bold"
+                                      >Big Heading (<%= lang.toUpperCase()
+                                      %>)</label
+                                    >
+                                    <input
+                                      type="text"
+                                      name="sectionJoinTheNextEraOfAssetInvestment[<%= lang %>][bigHeading]"
+                                      class="form-control"
+                                      placeholder="Enter Big Heading"
+                                      value="<%= contactData?.sectionJoinTheNextEraOfAssetInvestment?.[lang]?.bigHeading || '' %>"
+                                    />
+                                  </div>
+                                  <!-- Description -->
+                                  <div class="mb-5">
+                                    <label class="form-label fw-bold"
+                                      >Description (<%= lang.toUpperCase()
+                                      %>)</label
+                                    >
+                                    <input
+                                      type="hidden"
+                                      name="sectionJoinTheNextEraOfAssetInvestment[<%= lang %>][description]"
+                                      id="sectionJoinTheNextEraOfAssetInvestmentDescription_<%= lang %>"
+                                    />
+                                    <div
+                                      id="sectionJoinTheNextEraOfAssetInvestmentEditor_<%= lang %>"
+                                      class="quill-editor"
+                                    >
+                                      <%-
+                                      contactData?.sectionJoinTheNextEraOfAssetInvestment?.[lang]?.description
+                                      || '' %>
+                                    </div>
+                                  </div>
+                                  <!-- button Title -->
+                                  <div class="mb-5">
+                                    <label class="form-label fw-bold"
+                                      >Button Text 1(<%= lang.toUpperCase()
+                                      %>)</label
+                                    >
+                                    <input
+                                      type="text"
+                                      name="sectionJoinTheNextEraOfAssetInvestment[<%= lang %>][buttonTitle1]"
+                                      class="form-control"
+                                      value="<%=contactData?.sectionJoinTheNextEraOfAssetInvestment?.[lang]?.buttonTitle1|| '' %>"
+                                      placeholder="Enter Button Text 1 in <%= lang.toUpperCase() %>"
+                                    />
+                                  </div>
+                                  <!-- Button Link -->
+                                  <div class="mb-5">
+                                    <label class="form-label fw-bold"
+                                      >Button Link 1(<%= lang.toUpperCase()
+                                      %>)</label
+                                    >
+                                    <input
+                                      type="text"
+                                      name="sectionJoinTheNextEraOfAssetInvestment[<%= lang %>][buttonLink1]"
+                                      class="form-control"
+                                      value="<%=contactData?.sectionJoinTheNextEraOfAssetInvestment?.[lang]?.buttonLink1 || '' %>"
+                                      placeholder="Enter Button Link 1 in <%= lang.toUpperCase() %>"
+                                    />
+                                  </div>
+                                  <!-- Button Title -->
+                                  <div class="mb-5">
+                                    <label class="form-label fw-bold"
+                                      >Button Text 2 (<%= lang.toUpperCase()
+                                      %>)</label
+                                    >
+                                    <input
+                                      type="text"
+                                      name="sectionJoinTheNextEraOfAssetInvestment[<%= lang %>][buttonTitle2]"
+                                      class="form-control"
+                                      value="<%=contactData?.sectionJoinTheNextEraOfAssetInvestment?.[lang]?.buttonTitle2 || '' %>"
+                                      placeholder="Enter Button Text 2 in <%= lang.toUpperCase() %>"
+                                    />
+                                  </div>
+                                  <!-- Button Link -->
+                                  <div class="mb-5">
+                                    <label class="form-label fw-bold"
+                                      >Button Text 2 (<%= lang.toUpperCase()
+                                      %>)</label
+                                    >
+                                    <input
+                                      type="text"
+                                      name="sectionJoinTheNextEraOfAssetInvestment[<%= lang %>][buttonLink2]"
+                                      class="form-control"
+                                      value="<%=contactData?.sectionJoinTheNextEraOfAssetInvestment?.[lang]?.buttonLink2 || '' %>"
+                                      placeholder="Enter Button Link 2 in <%= lang.toUpperCase() %>"
+                                    />
+                                  </div>
+                                </div>
+
+                                <!--  Seo Section -->
+                                <div class="mb-10">
+                                  <h4
+                                    class="text-dark fw-bold border-bottom pb-2 mb-4"
+                                  >
+                                    Seo Section
+                                  </h4>
+                                  <div class="mb-5">
+                                    <label class="form-label fw-bold"
+                                      >Meta Title (<%= lang.toUpperCase()
+                                      %>)</label
+                                    >
+                                    <input
+                                      type="text"
+                                      name="sectionSeo[<%= lang %>][metaTitle]"
+                                      id="metaTitle"
+                                      value="<%=contactData?.sectionSeo?.[lang]?.metaTitle || '' %>"
+                                      class="form-control"
+                                      placeholder="Enter Meta Title"
+                                    />
+                                  </div>
+                                  <div class="mb-5">
+                                    <label class="form-label fw-bold"
+                                      >Meta Description (<%= lang.toUpperCase()
+                                      %>)</label
+                                    >
+                                    <input
+                                      type="text"
+                                      name="sectionSeo[<%= lang %>][metaDescription]"
+                                      id="metaDescription"
+                                      value="<%=contactData?.sectionSeo?.[lang]?.metaDescription || '' %>"
+                                      class="form-control"
+                                      placeholder="Enter Meta Description"
+                                    />
+                                  </div>
+                                  <% if(i === 0 ) { %>
+                                  <div class="mb-5">
+                                    <label class="form-label fw-bold"
+                                      >Link Canonical</label
+                                    >
+                                    <input
+                                      type="text"
+                                      name="sectionSeo[linkCanonical]"
+                                      id="sectionSeoLinkCanonical"
+                                      value="<%=contactData?.sectionSeo?.linkCanonical || '' %>"
+                                      class="form-control"
+                                      placeholder="Enter link Canonical"
+                                    />
+                                  </div>
+                                  <% } %>
+                                </div>
+                                <!---- Section End here---->
+                              </div>
+
+                              <% }) %>
+                            </div>
+                          </div>
+                        </div>
+
+                        <div class="card-footer">
+                          <div class="col-12 d-flex justify-content-end">
+                            <button
+                              id="submitBtn"
+                              type="submit"
+                              class="btn btn-primary me-1 mb-1"
+                            >
+                              <span class="indicator-label">Save</span>
+                              <span class="indicator-progress d-none">
+                                Please wait...
+                                <span
+                                  class="spinner-border spinner-border-sm align-middle ms-2"
+                                ></span>
+                              </span>
+                            </button>
+                          </div>
+                        </div>
+                      </form>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div
+              id="kt_app_footer"
+              class="app-footer align-items-center justify-content-center justify-content-md-between flex-column flex-md-row py-3"
+            ></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <%- include('../layout/footer.ejs') %>
+  <script src="assets/js/custom/contactus/index.js"></script>
+</body>

@@ -1,0 +1,58 @@
+{
+  "poster": {
+    "title": "تواصل معنا",
+    "contentMain": "ابقَ على تواصل",
+    "contentDesc": "افتح فرص نمو استثنائية من خلال الشراكة مع مراكز بيانات الذكاء الاصطناعي المتقدمة الخاصة بنا.",
+    "mainImage": "https://centeraivision.s3.eu-north-1.amazonaws.com/en/images/contactPoster.svg"
+  },
+  "form": {
+    "title": "تواصل معنا",
+    "contentMain": "نود سماع منك. يرجى ملء هذا الاستمارة.",
+    "input": {
+      "name": {
+        "label": "الاسم",
+        "placeholder": "أدخل اسمك"
+      },
+      "email": {
+        "label": "البريد الإلكتروني",
+        "placeholder": "أدخل بريدك الإلكتروني"
+      },
+      "phone": {
+        "label": "رقم الهاتف",
+        "placeholder": "أدخل رقمك"
+      },
+      "message": {
+        "label": "كيف يمكننا مساعدتك؟",
+        "placeholder": "أخبرنا قليلاً عن المشروع..."
+      }
+    },
+    "checkbox": "لقد قرأت وأوافق على شروط وأحكام Quality Restoration وسياسة الخصوصية",
+    "button": "أرسل الرسالة"
+  },
+  "socialContact": [
+    {
+      "title": "العنوان",
+      "desc": "8502 Preston Rd. Inglewood, Maine 98380",
+      "image": "https://centeraivision.s3.eu-north-1.amazonaws.com/en/images/contactUs/contact1.svg"
+    },
+    {
+      "title": "رقم الهاتف",
+      "desc": "(907) 555-0101",
+      "image": "https://centeraivision.s3.eu-north-1.amazonaws.com/en/images/contactUs/contact2.svg"
+    },
+    {
+      "title": "عنوان البريد الإلكتروني",
+      "desc": "info@centeraivision.com",
+      "image": "https://centeraivision.s3.eu-north-1.amazonaws.com/en/images/contactUs/contact3.svg"
+    }
+  ],
+  "seo": {
+    "title": "Center AI Vision | تمكين الجيل التالي من البنية التحتية للذكاء الاصطناعي",
+    "metadescription": "Center AI Vision | تمكين الجيل التالي من البنية التحتية للذكاء الاصطناعي",
+    "linkcanonical": "https://www.centeraivision.com",
+    "metaogtitle": "Center AI Vision | تمكين الجيل التالي من البنية التحتية للذكاء الاصطناعي",
+    "metaogurl": "https://www.centeraivision.com",
+    "metaogdescription": "Center AI Vision | تمكين الجيل التالي من البنية التحتية للذكاء الاصطناعي",
+    "metaogimage": "https://www.centeraivision.com/ar/images/logo/mainLogo.svg"
+  }
+}

@@ -1,0 +1,355 @@
+{
+  "sectionPoster": {
+    "en": {
+      "bigHeading": "Frequently questions",
+      "description": "<p>Find quick answers to the most common questions about accounts, assets, security, and how The Universe Eye works.</p>"
+    },
+    "it": {
+      "bigHeading": "Domande frequenti",
+      "description": "<p>Trova risposte rapide alle domande più comuni su account, asset, sicurezza e sul funzionamento di The Universe Eye.</p>"
+    },
+    "zh": {
+      "bigHeading": "常见问题",
+      "description": "<p>找到关于账户、资产、安全性以及宇宙之眼如何运作的最常见问题的快速解答。</p>"
+    },
+    "ru": {
+      "bigHeading": "Часто задаваемые вопросы",
+      "description": "<p>Найдите быстрые ответы на наиболее распространенные вопросы об учетных записях, активах, безопасности и работе Глаза Вселенной.</p>"
+    },
+    "ar": {
+      "bigHeading": "الأسئلة الشائعة",
+      "description": "<p>اعثر على إجابات سريعة للأسئلة الأكثر شيوعًا حول الحسابات، الأصول، الأمان، وكيفية عمل عين الكون.</p>"
+    }
+  },
+  "sectionFaqs": {
+    "en": [
+      {
+        "question": "What is The Universe Eye Digital Marketplace?",
+        "answer": "<p>The Universe Eye is a regulated digital platform that allows users to tokenize, trade, and manage blockchain-based representations of real-world assets across sectors like real estate, AI, fashion, mining, automotive, and luxury.</p>",
+        "_id": "688b60c0ab1ced9eade7040f"
+      },
+      {
+        "question": "Is The Universe Eye regulated?",
+        "answer": "<p>Yes. We are licensed under the Financial Services Regulatory Authority (FSRA) at Abu Dhabi Global Market (ADGM), operating in compliance with AML/KYC and international financial standards</p>",
+        "_id": "688b60c0ab1ced9eade70410"
+      },
+      {
+        "question": "What kind of assets can I trade?",
+        "answer": "<p>You can invest in tokenized assets across multiple categories including fractional real estate, AI model licenses, luxury collectibles, mining rights, and industrial infrastructure.</p>",
+        "_id": "688b60c0ab1ced9eade70411"
+      },
+      {
+        "question": "What is a UEDS token?",
+        "answer": "<p>UEDS (Universe Eye Digital Securities) tokens represent equity shares in The Universe Eye and offer voting rights, dividend distributions, and governance participation.</p>",
+        "_id": "688b60c0ab1ced9eade70412"
+      },
+      {
+        "question": "What is the minimum investment?",
+        "answer": "<p>It depends on asset class:</p><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Real estate: $1,000</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Luxury goods: $500</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Industrial equipment: $5,000</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Mining projects: $10,000</li></ol>",
+        "_id": "688b60c0ab1ced9eade70413"
+      },
+      {
+        "question": "Is my data and investment secure?",
+        "answer": "<p>Yes. We use multi-signature wallets, cold storage, full encryption, and conduct third-party security audits. We’re also SOC 2 and GDPR compliant.</p>",
+        "_id": "688b60c0ab1ced9eade70414"
+      },
+      {
+        "question": "Can I transfer my digital assets to another wallet?",
+        "answer": "<p>Yes, once compliance and holding period requirements are met, supported assets can be transferred to external Web3-compatible wallets.</p>",
+        "_id": "688b60c0ab1ced9eade70415"
+      },
+      {
+        "question": "What happens to the real-world assets behind the tokens?",
+        "answer": "<p>Each tokenized asset on our platform is backed by a legally documented, audited real-world counterpart—whether it’s real estate, AI compute, or mining infrastructure. Assets are held by verified custodians or partners under enforceable agreements, with regular compliance checks and third-party audits.</p>",
+        "_id": "688b60c0ab1ced9eade70416"
+      },
+      {
+        "question": "Can enterprises or institutions list their own assets?",
+        "answer": "<p>Yes. We offer a full asset onboarding and white-label infrastructure service. This includes legal review, tokenization setup, compliance integration, and co-branded market rollout—ideal for real estate developers, fund managers, or luxury brands looking to enter Web3 securely.</p>",
+        "_id": "688b60c0ab1ced9eade70417"
+      },
+      {
+        "question": "What are the risks of investing in tokenized assets?",
+        "answer": "<p>All investments carry risk. These may include market volatility, regulatory shifts, platform dependencies, and asset liquidity constraints. We strongly encourage users to review our Risk Disclosure Document and consult with a licensed financial advisor before making investment decisions.</p>",
+        "_id": "688b60c0ab1ced9eade70418"
+      }
+    ],
+    "it": [
+      {
+        "question": "Cos'è il Mercato Digitale The Universe Eye?",
+        "answer": "<p>The Universe Eye è una piattaforma digitale regolamentata che consente agli utenti di tokenizzare, scambiare e gestire rappresentazioni basate su blockchain di asset del mondo reale in settori come immobiliare, AI, moda, estrazione mineraria, automobilistico e lusso.</p>",
+        "_id": "688b60c0ab1ced9eade7040f"
+      },
+      {
+        "question": "The Universe Eye è regolamentata?",
+        "answer": "<p>Sì. Siamo autorizzati dall'Autorità di Regolamentazione dei Servizi Finanziari (FSRA) presso l'Abu Dhabi Global Market (ADGM), operando in conformità con gli standard AML/KYC e internazionali.</p>",
+        "_id": "688b60c0ab1ced9eade70410"
+      },
+      {
+        "question": "Che tipo di asset posso scambiare?",
+        "answer": "<p>Puoi investire in asset tokenizzati in diverse categorie, tra cui immobili frazionati, licenze di modelli AI, oggetti da collezione di lusso, diritti di estrazione e infrastrutture industriali.</p>",
+        "_id": "688b60c0ab1ced9eade70411"
+      },
+      {
+        "question": "Cos'è un token UEDS?",
+        "answer": "<p>I token UEDS (Universe Eye Digital Securities) rappresentano quote azionarie in The Universe Eye e offrono diritti di voto, distribuzione di dividendi e partecipazione alla governance.</p>",
+        "_id": "688b60c0ab1ced9eade70412"
+      },
+      {
+        "question": "Qual è l'investimento minimo?",
+        "answer": "<p>Dipende dalla classe di asset:</p><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Immobili: $1,000</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Beni di lusso: $500</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Attrezzature industriali: $5,000</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Progetti minerari: $10,000</li></ol>",
+        "_id": "688b60c0ab1ced9eade70413"
+      },
+      {
+        "question": "I miei dati e investimenti sono sicuri?",
+        "answer": "<p>Sì. Utilizziamo portafogli multi-firma, conservazione a freddo, crittografia completa e conduciamo audit di sicurezza di terze parti. Siamo anche conformi a SOC 2 e GDPR.</p>",
+        "_id": "688b60c0ab1ced9eade70414"
+      },
+      {
+        "question": "Posso trasferire i miei asset digitali su un altro portafoglio?",
+        "answer": "<p>Sì, una volta soddisfatti i requisiti di conformità e il periodo di detenzione, gli asset supportati possono essere trasferiti a portafogli compatibili con Web3 esterni.</p>",
+        "_id": "688b60c0ab1ced9eade70415"
+      },
+      {
+        "question": "Cosa succede agli asset del mondo reale dietro i token?",
+        "answer": "<p>Ogni asset tokenizzato sulla nostra piattaforma è supportato da una controparte reale legalmente documentata e verificata, che si tratti di immobili, calcolo AI o infrastrutture minerarie. Gli asset sono detenuti da custodi o partner verificati sotto accordi esecutivi, con controlli regolari di conformità e audit di terze parti.</p>",
+        "_id": "688b60c0ab1ced9eade70416"
+      },
+      {
+        "question": "Le imprese o le istituzioni possono elencare i propri asset?",
+        "answer": "<p>Sì. Offriamo un servizio completo di onboarding di asset e infrastrutture white-label. Questo include revisione legale, configurazione della tokenizzazione, integrazione di conformità e lancio sul mercato co-branded, ideale per sviluppatori immobiliari, gestori di fondi o marchi di lusso che desiderano entrare in Web3 in sicurezza.</p>",
+        "_id": "688b60c0ab1ced9eade70417"
+      },
+      {
+        "question": "Quali sono i rischi di investire in asset tokenizzati?",
+        "answer": "<p>Tutti gli investimenti comportano rischi. Questi possono includere volatilità di mercato, cambiamenti normativi, dipendenze dalla piattaforma e vincoli di liquidità degli asset. Incoraggiamo vivamente gli utenti a rivedere il nostro Documento di Divulgazione dei Rischi e a consultare un consulente finanziario autorizzato prima di prendere decisioni di investimento.</p>",
+        "_id": "688b60c0ab1ced9eade70418"
+      }
+    ],
+    "zh": [
+      {
+        "question": "什么是宇宙之眼数字市场？",
+        "answer": "<p>宇宙之眼是一个受监管的数字平台，允许用户在房地产、人工智能、时尚、采矿、汽车和奢侈品等领域对现实世界的资产进行代币化、交易和管理基于区块链的表示。</p>",
+        "_id": "688b60c0ab1ced9eade7040f"
+      },
+      {
+        "question": "宇宙之眼受监管吗？",
+        "answer": "<p>是的。我们在阿布扎比全球市场（ADGM）的金融服务监管局（FSRA）下获得许可，符合AML/KYC和国际金融标准运营。</p>",
+        "_id": "688b60c0ab1ced9eade70410"
+      },
+      {
+        "question": "我可以交易哪些类型的资产？",
+        "answer": "<p>你可以投资于多个类别的代币化资产，包括分拆房地产、人工智能模型许可、奢侈品收藏品、采矿权和工业基础设施。</p>",
+        "_id": "688b60c0ab1ced9eade70411"
+      },
+      {
+        "question": "什么是UEDS token？",
+        "answer": "<p>UEDS（宇宙之眼数字证券）代币代表宇宙之眼的股权份额，并提供投票权、股息分配和治理参与。</p>",
+        "_id": "688b60c0ab1ced9eade70412"
+      },
+      {
+        "question": "最低投资额是多少？",
+        "answer": "<p>这取决于资产类别：</p><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>房地产：$1,000</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>奢侈品：$500</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>工业设备：$5,000</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>采矿项目：$10,000</li></ol>",
+        "_id": "688b60c0ab1ced9eade70413"
+      },
+      {
+        "question": "我的数据和投资安全吗？",
+        "answer": "<p>是的。我们使用多重签名钱包、冷存储、完全加密，并进行第三方安全审计。我们还符合SOC 2和GDPR标准。</p>",
+        "_id": "688b60c0ab1ced9eade70414"
+      },
+      {
+        "question": "我可以将我的数字资产转移到另一个钱包吗？",
+        "answer": "<p>是的，一旦满足合规性和持有期要求，支持的资产可以转移到外部Web3兼容钱包。</p>",
+        "_id": "688b60c0ab1ced9eade70415"
+      },
+      {
+        "question": "代币背后的现实世界资产会怎样？",
+        "answer": "<p>我们平台上的每个代币化资产都由经过法律记录和审计的现实世界对应物支持，无论是房地产、人工智能计算还是采矿基础设施。资产由经过验证的托管人或合作伙伴根据可执行协议持有，并定期进行合规性检查和第三方审计。</p>",
+        "_id": "688b60c0ab1ced9eade70416"
+      },
+      {
+        "question": "企业或机构可以列出自己的资产吗？",
+        "answer": "<p>是的。我们提供完整的资产上架和白标基础设施服务。这包括法律审查、代币化设置、合规性整合和联合品牌市场推出，适合希望安全进入Web3的房地产开发商、基金经理或奢侈品牌。</p>",
+        "_id": "688b60c0ab1ced9eade70417"
+      },
+      {
+        "question": "投资代币化资产有哪些风险？",
+        "answer": "<p>所有投资都存在风险。这些可能包括市场波动、监管变化、平台依赖性和资产流动性限制。我们强烈建议用户在做出投资决定前审查我们的风险披露文件并咨询持牌财务顾问。</p>",
+        "_id": "688b60c0ab1ced9eade70418"
+      }
+    ],
+    "ru": [
+      {
+        "question": "Что такое цифровой рынок Глаз Вселенной?",
+        "answer": "<p>Глаз Вселенной — это регулируемая цифровая платформа, которая позволяет пользователям токенизировать, торговать и управлять представлениями реальных активов на основе блокчейна в таких секторах, как недвижимость, ИИ, мода, добыча, автомобили и предметы роскоши.</p>",
+        "_id": "688b60c0ab1ced9eade7040f"
+      },
+      {
+        "question": "Регулируется ли Глаз Вселенной?",
+        "answer": "<p>Да. Мы лицензированы Управлением по регулированию финансовых услуг (FSRA) в Абу-Даби Глобал Маркет (ADGM), действуя в соответствии с AML/KYC и международными финансовыми стандартами.</p>",
+        "_id": "688b60c0ab1ced9eade70410"
+      },
+      {
+        "question": "Какие активы я могу торговать?",
+        "answer": "<p>Вы можете инвестировать в токенизированные активы в различных категориях, включая дробную недвижимость, лицензии на модели ИИ, предметы роскоши, права на добычу и промышленную инфраструктуру.</p>",
+        "_id": "688b60c0ab1ced9eade70411"
+      },
+      {
+        "question": "Что такое токен UEDS?",
+        "answer": "<p>Токены UEDS (Universe Eye Digital Securities) представляют доли в капитале Глаза Вселенной и предоставляют права голоса, распределение дивидендов и участие в управлении.</p>",
+        "_id": "688b60c0ab1ced9eade70412"
+      },
+      {
+        "question": "Каков минимальный объем инвестиций?",
+        "answer": "<p>Это зависит от класса активов:</p><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Недвижимость: $1,000</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Предметы роскоши: $500</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Промышленное оборудование: $5,000</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Добывающие проекты: $10,000</li></ol>",
+        "_id": "688b60c0ab1ced9eade70413"
+      },
+      {
+        "question": "Безопасны ли мои данные и инвестиции?",
+        "answer": "<p>Да. Мы используем кошельки с мультиподписью, холодное хранение, полное шифрование и проводим аудиты безопасности третьими сторонами. Мы также соответствуем стандартам SOC 2 и GDPR.</p>",
+        "_id": "688b60c0ab1ced9eade70414"
+      },
+      {
+        "question": "Могу ли я перевести свои цифровые активы в другой кошелек?",
+        "answer": "<p>Да, после выполнения требований по соблюдению и периода удержания поддерживаемые активы могут быть переведены во внешние кошельки, совместимые с Web3.</p>",
+        "_id": "688b60c0ab1ced9eade70415"
+      },
+      {
+        "question": "Что происходит с реальными активами, стоящими за токенами?",
+        "answer": "<p>Каждый токенизированный актив на нашей платформе подкреплен юридически задокументированным и проверенным реальным аналогом — будь то недвижимость, вычисления ИИ или инфраструктура добычи. Активы удерживаются проверенными хранителями или партнерами по юридически обязательным соглашениям, с регулярными проверками соответствия и аудитами третьих сторон.</p>",
+        "_id": "688b60c0ab1ced9eade70416"
+      },
+      {
+        "question": "Могут ли предприятия или учреждения размещать свои активы?",
+        "answer": "<p>Да. Мы предлагаем полный сервис по подключению активов и инфраструктуре white-label. Это включает юридическую проверку, настройку токенизации, интеграцию соответствия и совместный запуск на рынок — идеально для застройщиков недвижимости, управляющих фондами или брендов роскоши, стремящихся безопасно войти в Web3.</p>",
+        "_id": "688b60c0ab1ced9eade70417"
+      },
+      {
+        "question": "Какие риски связаны с инвестированием в токенизированные активы?",
+        "answer": "<p>Все инвестиции несут риски. К ним могут относиться волатильность рынка, изменения в регулировании, зависимость от платформы и ограничения ликвидности активов. Мы настоятельно рекомендуем пользователям ознакомиться с нашим Документом о раскрытии рисков и проконсультироваться с лицензированным финансовым консультантом перед принятием инвестиционных решений.</p>",
+        "_id": "688b60c0ab1ced9eade70418"
+      }
+    ],
+    "ar": [
+      {
+        "question": "ما هو سوق عين الكون الرقمي؟",
+        "answer": "<p>عين الكون هي منصة رقمية منظمة تتيح للمستخدمين ترميز الأصول الواقعية وتداولها وإدارتها باستخدام تمثيلات قائمة على البلوك تشين في قطاعات مثل العقارات، الذكاء الاصطناعي، الموضة، التعدين، السيارات، والسلع الفاخرة.</p>",
+        "_id": "688b60c0ab1ced9eade7040f"
+      },
+      {
+        "question": "هل عين الكون منظمة؟",
+        "answer": "<p>نعم. نحن مرخصون من قبل هيئة تنظيم الخدمات المالية (FSRA) في سوق أبوظبي العالمي (ADGM)، ونعمل وفقًا لمعايير AML/KYC والمعايير المالية الدولية.</p>",
+        "_id": "688b60c0ab1ced9eade70410"
+      },
+      {
+        "question": "ما نوع الأصول التي يمكنني تداولها؟",
+        "answer": "<p>يمكنك الاستثمار في الأصول المرمزة عبر فئات متعددة، بما في ذلك العقارات المجزأة، تراخيص نماذج الذكاء الاصطناعي، المقتنيات الفاخرة، حقوق التعدين، والبنية التحتية الصناعية.</p>",
+        "_id": "688b60c0ab1ced9eade70411"
+      },
+      {
+        "question": "ما هو رمز UEDS؟",
+        "answer": "<p>رموز UEDS (عين الكون للأوراق المالية الرقمية) تمثل حصصًا في حقوق الملكية في عين الكون وتوفر حقوق التصويت، توزيعات الأرباح، والمشاركة في الحوكمة.</p>",
+        "_id": "688b60c0ab1ced9eade70412"
+      },
+      {
+        "question": "ما هو الحد الأدنى للاستثمار؟",
+        "answer": "<p>يعتمد ذلك على فئة الأصول:</p><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>العقارات: $1,000</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>السلع الفاخرة: $500</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>المعدات الصناعية: $5,000</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>مشاريع التعدين: $10,000</li></ol>",
+        "_id": "688b60c0ab1ced9eade70413"
+      },
+      {
+        "question": "هل بياناتي واستثماراتي آمنة؟",
+        "answer": "<p>نعم. نحن نستخدم محافظ متعددة التوقيع، التخزين البارد، التشفير الكامل، ونجري تدقيقات أمنية من جهات خارجية. نحن أيضًا متوافقون مع SOC 2 وGDPR.</p>",
+        "_id": "688b60c0ab1ced9eade70414"
+      },
+      {
+        "question": "هل يمكنني نقل أصولي الرقمية إلى محفظة أخرى؟",
+        "answer": "<p>نعم، بمجرد استيفاء متطلبات الامتثال وفترة الحيازة، يمكن نقل الأصول المدعومة إلى محافظ خارجية متوافقة مع Web3.</p>",
+        "_id": "688b60c0ab1ced9eade70415"
+      },
+      {
+        "question": "ماذا يحدث للأصول الواقعية وراء الرموز؟",
+        "answer": "<p>كل أصل مرمز على منصتنا مدعوم بنظير واقعي موثق قانونيًا ومدقق، سواء كان عقارًا، أو حوسبة ذكاء اصطناعي، أو بنية تحتية للتعدين. يتم الاحتفاظ بالأصول من قبل أمناء أو شركاء موثقين بموجب اتفاقيات قابلة للتنفيذ، مع فحوصات الامتثال الدورية والتدقيقات من جهات خارجية.</p>",
+        "_id": "688b60c0ab1ced9eade70416"
+      },
+      {
+        "question": "هل يمكن للشركات أو المؤسسات إدراج أصولها الخاصة؟",
+        "answer": "<p>نعم. نحن نقدم خدمة كاملة لإدراج الأصول وخدمة البنية التحتية ذات العلامة البيضاء. وهذا يشمل المراجعة القانونية، إعداد الترميز، تكامل الامتثال، وطرح السوق المشترك للعلامة التجارية — مثالي لمطوري العقارات، مديري الصناديق، أو العلامات التجارية الفاخرة التي تتطلع إلى دخول Web3 بأمان.</p>",
+        "_id": "688b60c0ab1ced9eade70417"
+      },
+      {
+        "question": "ما هي مخاطر الاستثمار في الأصول المرمزة؟",
+        "answer": "<p>جميع الاستثمارات تنطوي على مخاطر. قد تشمل هذه تقلبات السوق، التغيرات التنظيمية، الاعتماد على المنصة، وقيود سيولة الأصول. نحن نشجع المستخدمين بشدة على مراجعة وثيقة الكشف عن المخاطر الخاصة بنا والتشاور مع مستشار مالي مرخص قبل اتخاذ قرارات الاستثمار.</p>",
+        "_id": "688b60c0ab1ced9eade70418"
+      }
+    ]
+  },
+  "sectionJoinTheNextEraOfAssetInvestment": {
+    "en": {
+      "bigHeading": "Join the Next Era of Asset Investment",
+      "description": "<p>Step into the Universe Eye—where digital meets tangible, and possibilities are limitless.</p>",
+      "buttonTitle1": "Enter the Metaverse",
+      "buttonLink1": "https://theuniverseye.com/explore-metaverse",
+      "buttonTitle2": "Contact Our Team",
+      "buttonLink2": "https://theuniverseye.com/contact-us"
+    },
+    "it": {
+      "bigHeading": "Unisciti alla Prossima Era di Investimenti in Asset",
+      "description": "<p>Entra in The Universe Eye—dove il digitale incontra il tangibile e le possibilità sono illimitate.</p>",
+      "buttonTitle1": "Entra nel Metaverso",
+      "buttonLink1": "https://theuniverseye.com/explore-metaverse",
+      "buttonTitle2": "Contatta il Nostro Team",
+      "buttonLink2": "https://theuniverseye.com/contact-us"
+    },
+    "zh": {
+      "bigHeading": "加入资产投资的下一个时代",
+      "description": "<p>踏入宇宙之眼——数字与实体交汇，可能性无限。</p>",
+      "buttonTitle1": "进入元宇宙",
+      "buttonLink1": "https://theuniverseye.com/explore-metaverse",
+      "buttonTitle2": "联系我们的团队",
+      "buttonLink2": "https://theuniverseye.com/contact-us"
+    },
+    "ru": {
+      "bigHeading": "Присоединяйтесь к Следующей Эре Инвестиций в Активы",
+      "description": "<p>Войдите в Глаз Вселенной — где цифровое встречается с осязаемым, а возможности безграничны.</p>",
+      "buttonTitle1": "Войдите в Метавселенную",
+      "buttonLink1": "https://theuniverseye.com/explore-metaverse",
+      "buttonTitle2": "Свяжитесь с Нашей Командой",
+      "buttonLink2": "https://theuniverseye.com/contact-us"
+    },
+    "ar": {
+      "bigHeading": "انضم إلى العصر القادم لاستثمار الأصول",
+      "description": "<p>ادخل إلى عين الكون—حيث يلتقي الرقمي بالمادي، والإمكانيات لا حدود لها.</p>",
+      "buttonTitle1": "ادخل إلى الميتافيرس",
+      "buttonLink1": "https://theuniverseye.com/explore-metaverse",
+      "buttonTitle2": "تواصل مع فريقنا",
+      "buttonLink2": "https://theuniverseye.com/contact-us"
+    }
+  },
+  "sectionSeo": {
+    "en": {
+      "metaTitle": "Faqs | The Universe Eye - Digital Marketplace",
+      "metaDescription": "The Universe Eye - Digital Marketplace"
+    },
+    "it": {
+      "metaTitle": "Domande Frequenti | The Universe Eye - Mercato Digitale",
+      "metaDescription": "Trova risposte alle domande frequenti su The Universe Eye, il mercato digitale per asset tokenizzati. Scopri di più su account, sicurezza, e investimenti."
+    },
+    "zh": {
+      "metaTitle": "常见问题 | 宇宙之眼 - 数字市场",
+      "metaDescription": "在宇宙之眼数字市场上找到常见问题的答案。了解更多关于账户、安全性和投资的信息。"
+    },
+    "ru": {
+      "metaTitle": "Часто Задаваемые Вопросы | Глаз Вселенной - Цифровой Рынок",
+      "metaDescription": "Найдите ответы на часто задаваемые вопросы о Глазе Вселенной, цифровом рынке для токенизированных активов. Узнайте больше об учетных записях, безопасности и инвестициях."
+    },
+    "ar": {
+      "metaTitle": "الأسئلة الشائعة | عين الكون - السوق الرقمية",
+      "metaDescription": "اعثر على إجابات للأسئلة الشائعة حول عين الكون، السوق الرقمي للأصول المرمزة. تعرف على المزيد حول الحسابات، الأمان، والاستثمارات."
+    },
+    "linkCanonical": ""
+  },
+  "_id": "687165d10b8fff7374e7a917",
+  "__v": 0,
+  "createdAt": "2025-07-11T19:28:17.575Z",
+  "updatedAt": "2025-07-31T12:25:36.662Z"
+}

@@ -1,0 +1,579 @@
+{
+  "sectionPoster": {
+    "en": {
+      "smallHeading": "The Universe Eye - Digital Marketplace",
+      "bigHeading": "Unlock the Future of Asset Ownership",
+      "description": "<p>Experience real-world assets in the digital realm. Trade, explore, and invest in tokenized real estate, luxury items, and infrastructure—powered by blockchain and the Metaverse.</p>",
+      "buttonTitle1": "Explore the Marketplace",
+      "buttonLink1": "https://theuniverseye.com/explore-metaverse",
+      "buttonTitle2": "Contact Our Team",
+      "buttonLink2": "https://theuniverseye.com/contact-us"
+    },
+    "it": {
+      "smallHeading": "L’Occhio dell’Universo - Mercato Digitale",
+      "bigHeading": "Sblocca il Futuro della Proprietà degli Asset",
+      "description": "<p>Vivi gli asset del mondo reale nel regno digitale. Scambia, esplora e investi in immobili tokenizzati, oggetti di lusso e infrastrutture—il tutto alimentato dalla blockchain e dal Metaverso.</p>",
+      "buttonTitle1": "Esplora il Mercato",
+      "buttonLink1": "https://theuniverseye.com/explore-metaverse",
+      "buttonTitle2": "Contatta il Nostro Team",
+      "buttonLink2": "https://theuniverseye.com/contact-us"
+    },
+    "zh": {
+      "smallHeading": "宇宙之眼 - 数字市场",
+      "bigHeading": "解锁资产所有权的未来",
+      "description": "<p>在数字领域体验现实世界资产。交易、探索并投资于代币化的不动产、奢侈品和基础设施——由区块链和元宇宙驱动。</p>",
+      "buttonTitle1": "探索市场",
+      "buttonLink1": "https://theuniverseye.com/explore-metaverse",
+      "buttonTitle2": "联系我们的团队",
+      "buttonLink2": "https://theuniverseye.com/contact-us"
+    },
+    "ru": {
+      "smallHeading": "Глаз Вселенной — Цифровой Рынок",
+      "bigHeading": "Откройте будущее владения активами",
+      "description": "<p>Ощутите реальные активы в цифровом мире. Торгуйте, исследуйте и инвестируйте в токенизированную недвижимость, предметы роскоши и инфраструктуру — при поддержке блокчейна и Метавселенной.</p>",
+      "buttonTitle1": "Исследуйте рынок",
+      "buttonLink1": "https://theuniverseye.com/explore-metaverse",
+      "buttonTitle2": "Свяжитесь с нашей командой",
+      "buttonLink2": "https://theuniverseye.com/contact-us"
+    },
+    "ar": {
+      "smallHeading": "عين الكون - السوق الرقمية",
+      "bigHeading": "افتح مستقبل ملكية الأصول",
+      "description": "<p>اختبر الأصول الواقعية في العالم الرقمي. تداول، استكشف، واستثمر في العقارات الفاخرة، والعناصر الفاخرة، والبنية التحتية المُرمّزة — مدعومة بتقنية البلوك تشين والميتافيرس.</p>",
+      "buttonTitle1": "استكشف السوق",
+      "buttonLink1": "https://theuniverseye.com/explore-metaverse",
+      "buttonTitle2": "تواصل مع فريقنا",
+      "buttonLink2": "https://theuniverseye.com/contact-us"
+    }
+  },
+  "sectionWhoWeAre": {
+    "en": {
+      "smallHeading": "Who We Are",
+      "bigHeading": "Digitizing Reality, One Asset at a Time",
+      "description": "<p>The Universe Eye Digital Marketplace is a visionary platform based in Abu Dhabi, built to bridge the physical and digital economies. We enable the tokenization and exchange of high-value real-world assets using NFT technology—secure, transparent, and globally accessible. This is the next evolution of ownership, powered by blockchain, immersive technology, and next-gen commerce.</p>",
+      "buttonTitle1": "Learn More",
+      "buttonLink1": "https://www.elchaigroup.com/about-us"
+    },
+    "it": {
+      "smallHeading": "Chi Siamo",
+      "bigHeading": "Digitalizziamo la Realtà, un Asset alla Volta",
+      "description": "<p>The Universe Eye Digital Marketplace è una piattaforma visionaria con sede ad Abu Dhabi, creata per collegare le economie fisiche e digitali. Permettiamo la tokenizzazione e lo scambio di asset reali di alto valore utilizzando la tecnologia NFT—sicura, trasparente e accessibile a livello globale. Questa è la prossima evoluzione della proprietà, alimentata dalla blockchain, dalla tecnologia immersiva e dal commercio di nuova generazione.</p>",
+      "buttonTitle1": "Scopri di Più",
+      "buttonLink1": "https://www.elchaigroup.com/about-us"
+    },
+    "zh": {
+      "smallHeading": "关于我们",
+      "bigHeading": "逐个资产地数字化现实",
+      "description": "<p>The Universe Eye 数字市场是一个位于阿布扎比的前瞻性平台，旨在连接实体经济与数字经济。我们通过 NFT 技术实现高价值现实资产的代币化与交易——安全、透明且全球可访问。这是所有权的下一阶段演变，由区块链、沉浸式技术和下一代商业驱动。</p>",
+      "buttonTitle1": "了解更多",
+      "buttonLink1": "https://www.elchaigroup.com/about-us"
+    },
+    "ru": {
+      "smallHeading": "Кто мы такие",
+      "bigHeading": "Оцифровываем реальность — актив за активом",
+      "description": "<p>The Universe Eye Digital Marketplace — это новаторская платформа, базирующаяся в Абу-Даби, созданная для объединения физической и цифровой экономик. Мы обеспечиваем токенизацию и обмен высокоценными реальными активами с использованием технологии NFT — безопасной, прозрачной и доступной по всему миру. Это новое поколение собственности, основанное на блокчейне, иммерсивных технологиях и коммерции будущего.</p>",
+      "buttonTitle1": "Узнать больше",
+      "buttonLink1": "https://www.elchaigroup.com/about-us"
+    },
+    "ar": {
+      "smallHeading": "من نحن",
+      "bigHeading": "رقمنة الواقع، أصلًا تلو الآخر",
+      "description": "<p>سوق The Universe Eye الرقمي هو منصة رؤيوية مقرها في أبوظبي، تم إنشاؤها لربط الاقتصادين المادي والرقمي. نحن نمكّن من ترميز الأصول الواقعية عالية القيمة وتداولها باستخدام تقنية NFT — بشكل آمن، شفاف، ومتاح عالميًا. هذه هي الخطوة التالية في تطور الملكية، مدعومة بتقنية البلوك تشين، والتكنولوجيا الغامرة، وتجارة الجيل القادم.</p>",
+      "buttonTitle1": "معرفة المزيد",
+      "buttonLink1": "https://www.elchaigroup.com/about-us"
+    }
+  },
+  "sectionWhatYouCanTrade": {
+    "en": {
+      "smallHeading": "Redefining Ownership. Unlocking Real Value.",
+      "bigHeading": "Digitally Powered. Physically Real.",
+      "description": "<p>Every asset is digitally mirrored, verified, and stored on-chain—granting indisputable proof of ownership.</p><p>Step into a curated selection of tangible, high-value assets—fully tradable as NFTs:</p>",
+      "buttonTitle1": "Explore the Marketplace",
+      "buttonLink1": "https://theuniverseye.com/explore-metaverse",
+      "buttonTitle2": "How It Works",
+      "buttonLink2": "https://theuniverseye.com/how-it-works"
+    },
+    "it": {
+      "smallHeading": "Ridefinire la Proprietà. Sbloccare il Valore Reale.",
+      "bigHeading": "Alimentato Digitalmente. Reale Fisicamente.",
+      "description": "<p>Ogni asset è digitalmente replicato, verificato e conservato on-chain, garantendo una prova di proprietà incontestabile.</p><p>Entra in una selezione curata di asset tangibili e di alto valore, completamente scambiabili come NFT:</p>",
+      "buttonTitle1": "Esplora il Mercato",
+      "buttonLink1": "https://theuniverseye.com/explore-metaverse",
+      "buttonTitle2": "Come Funziona",
+      "buttonLink2": "https://theuniverseye.com/how-it-works"
+    },
+    "zh": {
+      "smallHeading": "重新定义所有权。释放真实价值。",
+      "bigHeading": "数字驱动，实体真实。",
+      "description": "<p>每个资产都被数字化镜像、验证并存储在链上——提供无可争议的所有权证明。</p><p>进入精心挑选的有形高价值资产，完全可以作为NFT进行交易：</p>",
+      "buttonTitle1": "探索市场",
+      "buttonLink1": "https://theuniverseye.com/explore-metaverse",
+      "buttonTitle2": "工作原理",
+      "buttonLink2": "https://theuniverseye.com/how-it-works"
+    },
+    "ru": {
+      "smallHeading": "Переосмысление собственности. Раскрытие реальной ценности.",
+      "bigHeading": "Цифровая мощь. Физическая реальность.",
+      "description": "<p>Каждый актив цифровым образом отображается, проверяется и хранится в блокчейне — обеспечивая неоспоримое доказательство владения.</p><p>Откройте для себя тщательно отобранный набор осязаемых активов высокой стоимости — полностью доступных для торговли в виде NFT:</p>",
+      "buttonTitle1": "Исследуйте рынок",
+      "buttonLink1": "https://theuniverseye.com/explore-metaverse",
+      "buttonTitle2": "Как это работает",
+      "buttonLink2": "https://theuniverseye.com/how-it-works"
+    },
+    "ar": {
+      "smallHeading": "إعادة تعريف الملكية. فتح القيمة الحقيقية.",
+      "bigHeading": "مدعوم رقميًا. حقيقي ماديًا.",
+      "description": "<p>كل أصل يتم نسخه رقميًا، والتحقق منه، وتخزينه على السلسلة—مما يمنح دليل ملكية لا يمكن الجدال فيه.</p><p>ادخل إلى مجموعة مختارة بعناية من الأصول المادية عالية القيمة—قابلة للتداول بالكامل كـ NFTs:</p>",
+      "buttonTitle1": "استكشف السوق",
+      "buttonLink1": "https://theuniverseye.com/explore-metaverse",
+      "buttonTitle2": "كيف يعمل",
+      "buttonLink2": "https://theuniverseye.com/how-it-works"
+    }
+  },
+  "sectionHowItWorks": {
+    "en": {
+      "smallHeading": "How it works",
+      "bigHeading": "Simple. Transparent. Secure.",
+      "description": "<p>Our marketplace specializes in trading tokenized representations of premium physical and digital assets:</p>",
+      "steps": [
+        {
+          "title": "Discover Assets",
+          "description": "<p>Browse digital listings verified by our blockchain framework.</p>"
+        },
+        {
+          "title": "Enter the Metaverse",
+          "description": "<p>Experience a virtual preview of the asset in 3D.</p>"
+        },
+        {
+          "title": "Buy or Exchange via NFTs",
+          "description": "<p>Own the asset through a blockchain-certified NFT.</p>"
+        },
+        {
+          "title": "Automated Smart Contracts",
+          "description": "<p>Enjoy seamless, secure transactions backed by smart contracts.</p>"
+        }
+      ]
+    },
+    "it": {
+      "smallHeading": "Come Funziona",
+      "bigHeading": "Semplice. Trasparente. Sicuro.",
+      "description": "<p>Il nostro marketplace è specializzato nel trading di rappresentazioni tokenizzate di asset fisici e digitali premium:</p>",
+      "steps": [
+        {
+          "title": "Scopri gli Asset",
+          "description": "<p>Esplora gli elenchi digitali verificati dal nostro framework blockchain.</p>"
+        },
+        {
+          "title": "Entra nel Metaverso",
+          "description": "<p>Sperimenta un'anteprima virtuale dell'asset in 3D.</p>"
+        },
+        {
+          "title": "Acquista o Scambia tramite NFT",
+          "description": "<p>Possiedi l'asset attraverso un NFT certificato dalla blockchain.</p>"
+        },
+        {
+          "title": "Contratti Intelligenti Automatizzati",
+          "description": "<p>Goditi transazioni sicure e senza interruzioni supportate da contratti intelligenti.</p>"
+        }
+      ]
+    },
+    "zh": {
+      "smallHeading": "工作原理",
+      "bigHeading": "简单。透明。安全。",
+      "description": "<p>我们的市场专注于交易高端实体和数字资产的代币化表示：</p>",
+      "steps": [
+        {
+          "title": "发现资产",
+          "description": "<p>浏览由我们区块链框架验证的数字列表。</p>"
+        },
+        {
+          "title": "进入元宇宙",
+          "description": "<p>体验资产的3D虚拟预览。</p>"
+        },
+        {
+          "title": "通过NFT购买或交换",
+          "description": "<p>通过区块链认证的NFT拥有资产。</p>"
+        },
+        {
+          "title": "自动化智能合约",
+          "description": "<p>享受由智能合约支持的无缝、安全交易。</p>"
+        }
+      ]
+    },
+    "ru": {
+      "smallHeading": "Как это работает",
+      "bigHeading": "Просто. Прозрачно. Надёжно.",
+      "description": "<p>Наш маркетплейс специализируется на торговле токенизированными представлениями премиальных физических и цифровых активов:</p>",
+      "steps": [
+        {
+          "title": "Откройте Активы",
+          "description": "<p>Просматривайте цифровые списки, проверенные нашей блокчейн-структурой.</p>"
+        },
+        {
+          "title": "Войдите в Метавселенную",
+          "description": "<p>Оцените виртуальный предварительный просмотр актива в 3D.</p>"
+        },
+        {
+          "title": "Покупайте или Обменивайте через NFT",
+          "description": "<p>Владейте активом через сертифицированный блокчейном NFT.</p>"
+        },
+        {
+          "title": "Автоматизированные Смарт-Контракты",
+          "description": "<p>Наслаждайтесь безопасными и бесперебойными транзакциями, поддерживаемыми смарт-контрактами.</p>"
+        }
+      ]
+    },
+    "ar": {
+      "smallHeading": "كيف يعمل",
+      "bigHeading": "بسيط. شفاف. آمن.",
+      "description": "<p>سوقنا متخصص في تداول التمثيلات المرمزة للأصول المادية والرقمية الفاخرة:</p>",
+      "steps": [
+        {
+          "title": "اكتشف الأصول",
+          "description": "<p>تصفح القوائم الرقمية التي تم التحقق منها بواسطة إطار عمل البلوك تشين الخاص بنا.</p>"
+        },
+        {
+          "title": "ادخل إلى الميتافيرس",
+          "description": "<p>استمتع بمعاينة افتراضية ثلاثية الأبعاد للأصل.</p>"
+        },
+        {
+          "title": "شراء أو تبادل عبر NFTs",
+          "description": "<p>امتلك الأصل من خلال NFT معتمد من البلوك تشين.</p>"
+        },
+        {
+          "title": "العقود الذكية الآلية",
+          "description": "<p>استمتع بمعاملات آمنة وسلسة مدعومة بالعقود الذكية.</p>"
+        }
+      ]
+    }
+  },
+  "sectionAIDataCenterAssets": {
+    "en": {
+      "smallHeading": "FASHION & LUXURY ASSETS",
+      "bigHeading": "Owning Style in the Metaverse",
+      "shortDescription": "<p><strong>Invest in Iconic Fashion. Backed by the Real World.</strong></p>",
+      "description": "<p>Step into the digital couture economy with Universe Eye’s tokenized luxury collections. From designer handbags and timepieces to exclusive capsule releases, each item is backed by vault-stored physical assets and verified through blockchain provenance. Whether you collect, trade, or redeem, you’re not just buying fashion—you’re owning a certified slice of cultural value.</p>",
+      "buttonTitle1": "Enter into metaverse",
+      "buttonLink1": "https://theuniverseye.com/explore-metaverse",
+      "buttonTitle2": "Simulate Projected ROI",
+      "buttonLink2": "#",
+      "list": [
+        { "title": "NFTs backed by physical designer assets" },
+        { "title": "Real-world redemption or metaverse wearables" },
+        { "title": "Vault custody & smart contract-secured authenticity" },
+        { "title": "3D fashion showrooms & virtual galleries" },
+        { "title": "Limited drops from partner brands & creators" }
+      ]
+    },
+    "it": {
+      "smallHeading": "MODA E ASSET DI LUSSO",
+      "bigHeading": "Possedere lo Stile nel Metaverso",
+      "shortDescription": "<p><strong>Investi nella Moda Iconica. Supportata dal Mondo Reale.</strong></p>",
+      "description": "<p>Entra nell’economia digitale dell’alta moda con le collezioni di lusso tokenizzate di Universe Eye. Dalle borse di design agli orologi esclusivi, ogni articolo è supportato da asset fisici conservati in caveau e verificato tramite la provenienza blockchain. Che tu collezioni, scambi o riscatti, non stai solo comprando moda: stai possedendo una fetta certificata di valore culturale.</p>",
+      "buttonTitle1": "Entra nel Metaverso",
+      "buttonLink1": "https://theuniverseye.com/explore-metaverse",
+      "buttonTitle2": "Simula il ROI Proiettato",
+      "buttonLink2": "#",
+      "list": [
+        { "title": "NFT supportati da asset di design fisici" },
+        { "title": "Riscatto nel mondo reale o indossabili nel metaverso" },
+        {
+          "title": "Custodia in caveau e autenticità garantita da contratti intelligenti"
+        },
+        { "title": "Showroom di moda 3D e gallerie virtuali" },
+        { "title": "Lanci limitati di marchi e creatori partner" }
+      ]
+    },
+    "zh": {
+      "smallHeading": "时尚与奢侈品资产",
+      "bigHeading": "在元宇宙中拥有风格",
+      "shortDescription": "<p><strong>投资于标志性时尚。由现实世界支持。</strong></p>",
+      "description": "<p>通过 Universe Eye 的代币化奢侈品收藏，踏入数字高级定制经济。从设计师手袋到钟表，再到独家限量版，每件物品都由储存在保险库中的实物资产支持，并通过区块链溯源验证。无论您是收藏、交易还是兑换，您购买的不仅是时尚——您拥有的是经过认证的文化价值的一部分。</p>",
+      "buttonTitle1": "进入元宇宙",
+      "buttonLink1": "https://theuniverseye.com/explore-metaverse",
+      "buttonTitle2": "模拟预计投资回报率",
+      "buttonLink2": "#",
+      "list": [
+        { "title": "由实物设计师资产支持的NFT" },
+        { "title": "现实世界兑换或元宇宙可穿戴设备" },
+        { "title": "保险库保管及智能合约保障的真实性" },
+        { "title": "3D时尚展厅和虚拟画廊" },
+        { "title": "来自合作伙伴品牌和创作者的限量发行" }
+      ]
+    },
+    "ru": {
+      "smallHeading": "МОДА И РОСКОШНЫЕ АКТИВЫ",
+      "bigHeading": "Владение стилем в Метавселенной",
+      "shortDescription": "<p><strong>Инвестируйте в культовую моду. Поддержано реальным миром.</strong></p>",
+      "description": "<p>Погрузитесь в цифровую экономику высокой моды с токенизированными коллекциями роскоши от Universe Eye. От дизайнерских сумок и часов до эксклюзивных лимитированных выпусков — каждый предмет подкреплен физическими активами, хранящимися в хранилищах, и проверяется через происхождение на блокчейне. Собираете ли вы, торгуете или выкупаете, вы не просто покупаете моду — вы владеете сертифицированной частью культурной ценности.</p>",
+      "buttonTitle1": "Войдите в Метавселенную",
+      "buttonLink1": "https://theuniverseye.com/explore-metaverse",
+      "buttonTitle2": "Смоделировать прогнозируемую рентабельность",
+      "buttonLink2": "#",
+      "list": [
+        { "title": "NFT, подкрепленные физическими дизайнерскими активами" },
+        {
+          "title": "Выкуп в реальном мире или носимые предметы в метавселенной"
+        },
+        {
+          "title": "Хранение в хранилище и подлинность, обеспеченная смарт-контрактами"
+        },
+        { "title": "3D-шоурумы моды и виртуальные галереи" },
+        { "title": "Ограниченные выпуски от партнерских брендов и создателей" }
+      ]
+    },
+    "ar": {
+      "smallHeading": "أصول الموضة والفخامة",
+      "bigHeading": "امتلاك الأناقة في الميتافيرس",
+      "shortDescription": "<p><strong>استثمر في الموضة الأيقونية. مدعوم بالعالم الحقيقي.</strong></p>",
+      "description": "<p>ادخل إلى اقتصاد الأزياء الرقمية الفاخرة مع مجموعات Universe Eye المرمزة الفاخرة. من حقائب المصممين والساعات إلى الإصدارات الحصرية المحدودة، يتم دعم كل عنصر بأصول مادية مخزنة في خزائن ويتم التحقق منها من خلال سجل البلوك تشين. سواء كنت تجمع، تتداول، أو تسترد، فأنت لا تشتري الموضة فقط—بل تمتلك جزءًا معتمدًا من القيمة الثقافية.</p>",
+      "buttonTitle1": "ادخل إلى الميتافيرس",
+      "buttonLink1": "https://theuniverseye.com/explore-metaverse",
+      "buttonTitle2": "محاكاة العائد المتوقع",
+      "buttonLink2": "#",
+      "list": [
+        { "title": "NFTs مدعومة بأصول مصممين مادية" },
+        {
+          "title": "استرداد في العالم الحقيقي أو ملابس قابلة للارتداء في الميتافيرس"
+        },
+        { "title": "حفظ في الخزائن وأصالة مضمونة بعقود ذكية" },
+        { "title": "صالات عرض أزياء ثلاثية الأبعاد ومعارض افتراضية" },
+        { "title": "إصدارات محدودة من العلامات التجارية والمبدعين الشركاء" }
+      ]
+    },
+    "image": "https://theuniverseye.s3.me-central-1.amazonaws.com/uploads/sectionAIDataCenterAssetsImage-1754031680495-864788431.jpg"
+  },
+  "sectionJoinTheNextEraOfAssetInvestment": {
+    "en": {
+      "bigHeading": "Join the Next Era of Asset Investment",
+      "description": "<p>Step into the Universe Eye—where digital meets tangible, and possibilities are limitless.</p>",
+      "buttonTitle1": "Enter the Metaverse",
+      "buttonLink1": "https://theuniverseye.com/explore-metaverse",
+      "buttonTitle2": "Contact Our Team",
+      "buttonLink2": "https://theuniverseye.com/contact-us"
+    },
+    "it": {
+      "bigHeading": "Unisciti alla Prossima Era degli Investimenti in Asset",
+      "description": "<p>Entra in Universe Eye—dove il digitale incontra il tangibile e le possibilità sono illimitate.</p>",
+      "buttonTitle1": "Entra nel Metaverso",
+      "buttonLink1": "https://theuniverseye.com/explore-metaverse",
+      "buttonTitle2": "Contatta il Nostro Team",
+      "buttonLink2": "https://theuniverseye.com/contact-us"
+    },
+    "zh": {
+      "bigHeading": "加入资产投资的下一个时代",
+      "description": "<p>踏入 Universe Eye——数字与实体交汇，可能性无限。</p>",
+      "buttonTitle1": "进入元宇宙",
+      "buttonLink1": "https://theuniverseye.com/explore-metaverse",
+      "buttonTitle2": "联系我们的团队",
+      "buttonLink2": "https://theuniverseye.com/contact-us"
+    },
+    "ru": {
+      "bigHeading": "Присоединяйтесь к следующей эре инвестиций в активы",
+      "description": "<p>Войдите в Universe Eye — где цифровое встречается с осязаемым, а возможности безграничны.</p>",
+      "buttonTitle1": "Войдите в Метавселенную",
+      "buttonLink1": "https://theuniverseye.com/explore-metaverse",
+      "buttonTitle2": "Свяжитесь с нашей командой",
+      "buttonLink2": "https://theuniverseye.com/contact-us"
+    },
+    "ar": {
+      "bigHeading": "انضم إلى العصر القادم لاستثمار الأصول",
+      "description": "<p>ادخل إلى Universe Eye—حيث يلتقي الرقمي بالمادي، والإمكانيات لا حدود لها.</p>",
+      "buttonTitle1": "ادخل إلى الميتافيرس",
+      "buttonLink1": "https://theuniverseye.com/explore-metaverse",
+      "buttonTitle2": "تواصل مع فريقنا",
+      "buttonLink2": "https://theuniverseye.com/contact-us"
+    }
+  },
+  "sectionLiveListings": {
+    "en": {
+      "smallHeading": "Live Listings",
+      "bigHeading": "Explore Our Digital Vault",
+      "description": "<p>Explore and browse about digital art for a more advanced experience!</p>",
+      "buttonTitle1": "Explore NFT",
+      "buttonLink1": "https://theuniverseye.com/explore-nft",
+      "buttonTitle2": "How It Works",
+      "buttonLink2": "https://theuniverseye.com/how-it-works"
+    },
+    "it": {
+      "smallHeading": "Elenchi Live",
+      "bigHeading": "Esplora il Nostro Caveau Digitale",
+      "description": "<p>Esplora e naviga nell’arte digitale per un’esperienza più avanzata!</p>",
+      "buttonTitle1": "Esplora NFT",
+      "buttonLink1": "https://theuniverseye.com/explore-nft",
+      "buttonTitle2": "Come Funziona",
+      "buttonLink2": "https://theuniverseye.com/how-it-works"
+    },
+    "zh": {
+      "smallHeading": "实时列表",
+      "bigHeading": "探索我们的数字保险库",
+      "description": "<p>探索并浏览数字艺术，获得更高级的体验！</p>",
+      "buttonTitle1": "探索NFT",
+      "buttonLink1": "https://theuniverseye.com/explore-nft",
+      "buttonTitle2": "工作原理",
+      "buttonLink2": "https://theuniverseye.com/how-it-works"
+    },
+    "ru": {
+      "smallHeading": "Активные Листинги",
+      "bigHeading": "Исследуйте Наше Цифровое Хранилище",
+      "description": "<p>Исследуйте и просматривайте цифровое искусство для более продвинутого опыта!</p>",
+      "buttonTitle1": "Исследуйте NFT",
+      "buttonLink1": "https://theuniverseye.com/explore-nft",
+      "buttonTitle2": "Как это работает",
+      "buttonLink2": "https://theuniverseye.com/how-it-works"
+    },
+    "ar": {
+      "smallHeading": "القوائم المباشرة",
+      "bigHeading": "استكشف خزنةنا الرقمية",
+      "description": "<p>استكشف وتصفح الفن الرقمي لتجربة أكثر تقدمًا!</p>",
+      "buttonTitle1": "استكشف NFT",
+      "buttonLink1": "https://theuniverseye.com/explore-nft",
+      "buttonTitle2": "كيف يعمل",
+      "buttonLink2": "https://theuniverseye.com/how-it-works"
+    }
+  },
+  "sectionMetaverseIntegration": {
+    "en": {
+      "smallHeading": "Metaverse Integration",
+      "bigHeading": "Enter Before You Own",
+      "listHeading": "Feature Highlights:",
+      "description": "<p>Explore assets like never before with our integrated Metaverse environment. Walk through properties, inspect supercars, or tour entire data farms—right from your desktop, mobile, or VR headset.</p>",
+      "buttonTitle": "Learn More",
+      "buttonLink": "https://theuniverseye.com/about-us",
+      "list": [
+        { "title": "Blockchain-certified infrastructure ownership" },
+        { "title": "ROI-backed tokenized compute power" },
+        { "title": "Integrated with AI workloads & cloud APIs" }
+      ]
+    },
+    "it": {
+      "smallHeading": "Integrazione nel Metaverso",
+      "bigHeading": "Entra Prima di Possedere",
+      "listHeading": "Caratteristiche Principali:",
+      "description": "<p>Esplora gli asset come mai prima d’ora con il nostro ambiente Metaverso integrato. Passeggia tra le proprietà, ispeziona supercar o visita intere fattorie di dati—direttamente dal tuo desktop, dispositivo mobile o visore VR.</p>",
+      "buttonTitle": "Scopri di Più",
+      "buttonLink": "https://theuniverseye.com/about-us",
+      "list": [
+        {
+          "title": "Proprietà dell’infrastruttura certificata dalla blockchain"
+        },
+        { "title": "Potenza di calcolo tokenizzata supportata dal ROI" },
+        { "title": "Integrata con carichi di lavoro AI e API cloud" }
+      ]
+    },
+    "zh": {
+      "smallHeading": "元宇宙整合",
+      "bigHeading": "在拥有之前先进入",
+      "listHeading": "功能亮点：",
+      "description": "<p>通过我们集成的元宇宙环境以前所未有的方式探索资产。漫步于物业，检查超级跑车，或游览整个数据农场——直接从您的桌面、移动设备或VR头显上操作。</p>",
+      "buttonTitle": "了解更多",
+      "buttonLink": "https://theuniverseye.com/about-us",
+      "list": [
+        { "title": "区块链认证的基础设施所有权" },
+        { "title": "由投资回报率支持的代币化计算能力" },
+        { "title": "与人工智能工作负载和云API集成" }
+      ]
+    },
+    "ru": {
+      "smallHeading": "Интеграция с Метавселенной",
+      "bigHeading": "Войдите, Прежде Чем Владеть",
+      "listHeading": "Основные Функции:",
+      "description": "<p>Исследуйте активы, как никогда раньше, с нашей интегрированной средой Метавселенной. Прогуляйтесь по объектам недвижимости, осмотрите суперкары или посетите целые дата-центры — прямо с вашего компьютера, мобильного устройства или VR-гарнитуры.</p>",
+      "buttonTitle": "Узнать больше",
+      "buttonLink": "https://theuniverseye.com/about-us",
+      "list": [
+        { "title": "Сертифицированное блокчейном владение инфраструктурой" },
+        {
+          "title": "Токенизированная вычислительная мощность, подкрепленная рентабельностью"
+        },
+        { "title": "Интеграция с рабочими нагрузками ИИ и облачными API" }
+      ]
+    },
+    "ar": {
+      "smallHeading": "تكامل الميتافيرس",
+      "bigHeading": "ادخل قبل أن تمتلك",
+      "listHeading": "أبرز الميزات:",
+      "description": "<p>استكشف الأصول كما لم تفعل من قبل مع بيئة الميتافيرس المتكاملة لدينا. تجول في العقارات، افحص السيارات الفائقة، أو قم بجولة في مزارع البيانات بأكملها—مباشرة من جهاز الكمبيوتر المكتبي، أو الهاتف المحمول، أو سماعة الواقع الافتراضي.</p>",
+      "buttonTitle": "معرفة المزيد",
+      "buttonLink": "https://theuniverseye.com/about-us",
+      "list": [
+        { "title": "ملكية البنية التحتية المعتمدة من البلوك تشين" },
+        { "title": "قوة حوسبة مرمزة مدعومة بعائد الاستثمار" },
+        {
+          "title": "متكامل مع أعباء عمل الذكاء الاصطناعي وواجهات برمجة التطبيقات السحابية"
+        }
+      ]
+    }
+  },
+  "sectionFooter": {
+    "en": {
+      "bigHeading": "Ready to Explore the Future of Ownership?",
+      "description": "<p>Step into the Universe Eye—where digital meets tangible, and possibilities are limitless.</p>",
+      "buttonTitle1": "Enter the Metaverse",
+      "buttonLink1": "https://theuniverseye.com/explore-metaverse",
+      "buttonTitle2": "Contact Our Team",
+      "buttonLink2": "https://theuniverseye.com/contact-us"
+    },
+    "it": {
+      "bigHeading": "Pronto a Esplorare il Futuro della Proprietà?",
+      "description": "<p>Entra in Universe Eye—dove il digitale incontra il tangibile e le possibilità sono illimitate.</p>",
+      "buttonTitle1": "Entra nel Metaverso",
+      "buttonLink1": "https://theuniverseye.com/explore-metaverse",
+      "buttonTitle2": "Contatta il Nostro Team",
+      "buttonLink2": "https://theuniverseye.com/contact-us"
+    },
+    "zh": {
+      "bigHeading": "准备探索所有权的未来？",
+      "description": "<p>踏入 Universe Eye——数字与实体交汇，可能性无限。</p>",
+      "buttonTitle1": "进入元宇宙",
+      "buttonLink1": "https://theuniverseye.com/explore-metaverse",
+      "buttonTitle2": "联系我们的团队",
+      "buttonLink2": "https://theuniverseye.com/contact-us"
+    },
+    "ru": {
+      "bigHeading": "Готовы исследовать будущее владения?",
+      "description": "<p>Войдите в Universe Eye — где цифровое встречается с осязаемым, а возможности безграничны.</p>",
+      "buttonTitle1": "Войдите в Метавселенную",
+      "buttonLink1": "https://theuniverseye.com/explore-metaverse",
+      "buttonTitle2": "Свяжитесь с нашей командой",
+      "buttonLink2": "https://theuniverseye.com/contact-us"
+    },
+    "ar": {
+      "bigHeading": "هل أنت مستعد لاستكشاف مستقبل الملكية؟",
+      "description": "<p>ادخل إلى Universe Eye—حيث يلتقي الرقمي بالمادي، والإمكانيات لا حدود لها.</p>",
+      "buttonTitle1": "ادخل إلى الميتافيرس",
+      "buttonLink1": "https://theuniverseye.com/explore-metaverse",
+      "buttonTitle2": "تواصل مع فريقنا",
+      "buttonLink2": "https://theuniverseye.com/contact-us"
+    },
+    "image": "https://theuniverseye.s3.me-central-1.amazonaws.com/uploads/sectionFooterImage-1752171362562-77437993.png"
+  },
+  "sectionSeo": {
+    "en": {
+      "metaTitle": "The Universe Eye - Digital Marketplace",
+      "metaDescription": "The Universe Eye - Digital Marketplace"
+    },
+    "it": {
+      "metaTitle": "L’Occhio dell’Universo - Mercato Digitale",
+      "metaDescription": "L’Occhio dell’Universo - Mercato Digitale"
+    },
+    "zh": {
+      "metaTitle": "宇宙之眼 - 数字市场",
+      "metaDescription": "宇宙之眼 - 数字市场"
+    },
+    "ru": {
+      "metaTitle": "Глаз Вселенной — Цифровой Рынок",
+      "metaDescription": "Глаз Вселенной — Цифровой Рынок"
+    },
+    "ar": {
+      "metaTitle": "عين الكون - السوق الرقمية",
+      "metaDescription": "عين الكون - السوق الرقمية"
+    },
+    "linkCanonical": "",
+    "metaogimage": null
+  },
+  "_id": "686e66950b8fff7374e7a914",
+  "__v": 0,
+  "createdAt": "2025-07-09T12:54:45.335Z",
+  "updatedAt": "2025-08-01T07:26:25.009Z"
+}

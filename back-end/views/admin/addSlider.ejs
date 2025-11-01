@@ -1,0 +1,323 @@
+<%- include('../layout/header.ejs') %>
+
+<body
+  id="kt_app_body"
+  data-kt-app-header-fixed="true"
+  data-kt-app-header-fixed-mobile="true"
+  data-kt-app-sidebar-enabled="true"
+  data-kt-app-sidebar-fixed="true"
+  data-kt-app-sidebar-hoverable="true"
+  data-kt-app-sidebar-push-toolbar="true"
+  data-kt-app-sidebar-push-footer="true"
+  data-kt-app-toolbar-enabled="true"
+  data-kt-app-aside-enabled="true"
+  data-kt-app-aside-fixed="true"
+  data-kt-app-aside-push-toolbar="true"
+  data-kt-app-aside-push-footer="true"
+  class="app-default"
+>
+  <div class="d-flex flex-column flex-root app-root" id="kt_app_root">
+    <div class="app-page flex-column flex-column-fluid" id="kt_app_page">
+      <%- include('../layout/navbar.ejs') %>
+      <div class="app-wrapper flex-column flex-row-fluid" id="kt_app_wrapper">
+        <%- include('../layout/sidebar.ejs') %>
+        <div class="app-main flex-column flex-row-fluid" id="kt_app_main">
+          <div class="d-flex flex-column flex-column-fluid">
+            <div id="kt_app_toolbar" class="app-toolbar pt-5">
+              <div
+                id="kt_app_toolbar_container"
+                class="app-container container-fluid d-flex align-items-stretch"
+              >
+                <div
+                  class="app-toolbar-wrapper d-flex flex-stack flex-wrap gap-4 w-100"
+                >
+                  <div class="page-title d-flex flex-column gap-1 me-3 mb-2">
+                    <ul
+                      class="breadcrumb breadcrumb-separatorless fw-semibold mb-6"
+                    >
+                      <li class="breadcrumb-item text-gray-700 fw-bold lh-1">
+                        <% if (ability && ability.can('read', 'Sliders')) { %>
+                        <a href="/add-slider" class="text-gray-500">
+                          <i
+                            class="ki-duotone ki-element-11 fs-1 text-gray-900"
+                          >
+                            <span class="path1"></span
+                            ><span class="path2"></span
+                            ><span class="path3"></span
+                            ><span class="path4"></span>
+                          </i>
+                        </a>
+                        <% } %>
+                      </li>
+                      <li class="breadcrumb-item">
+                        <i
+                          class="ki-duotone ki-right fs-4 text-gray-700 mx-n1"
+                        ></i>
+                      </li>
+                      <li class="breadcrumb-item text-gray-900 fw-bold lh-1">
+                        Slider
+                      </li>
+                      <li class="breadcrumb-item">
+                        <i
+                          class="ki-duotone ki-right fs-4 text-gray-700 mx-n1"
+                        ></i>
+                      </li>
+                      <li class="breadcrumb-item text-gray-500 lh-1">
+                        Add Slider
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div id="kt_app_content" class="app-content flex-column-fluid">
+              <div
+                id="kt_app_content_container"
+                class="app-container container-fluid"
+              >
+                <div class="row">
+                  <% if(typeof message !== 'undefined'){ %>
+                  <div
+                    class="alert alert-success alert-dismissible"
+                    role="alert"
+                  >
+                    <%= message %>
+                    <button
+                      type="button"
+                      class="btn-close"
+                      data-bs-dismiss="alert"
+                      aria-label="Close"
+                    ></button>
+                  </div>
+                  <% } %> <% if(flash.error.length > 0){ %>
+                  <div
+                    class="alert alert-danger alert-dismissible"
+                    role="alert"
+                  >
+                    <%= flash.error %>
+                    <button
+                      type="button"
+                      class="btn-close"
+                      data-bs-dismiss="alert"
+                      aria-label="Close"
+                    ></button>
+                  </div>
+                  <% } %>
+
+                  <div class="col-md-12">
+                    <div class="card mb-5 mb-xl-10">
+                      <div class="card-header border-0">
+                        <div class="card-title m-0">
+                          <h3 class="fw-bold m-0">Add Slider</h3>
+                        </div>
+                      </div>
+
+                      <form
+                        class="form form-vertical"
+                        method="post"
+                        enctype="multipart/form-data"
+                      >
+                        <div class="card-body border-top p-9">
+                          <!-- Language Tabs -->
+                          <div class="mb-10">
+                            <label class="fs-5 fw-semibold mb-2"
+                              >Select Language</label
+                            >
+                            <nav>
+                              <ul
+                                class="nav nav-tabs mb-3 nav-fill"
+                                id="languageTabs"
+                              >
+                                <% languages.forEach((lang, i) => { %>
+                                <li class="nav-item">
+                                  <button
+                                    class="nav-item nav-link <%= i === 0 ? 'active' : '' %>"
+                                    data-lang="<%= lang %>"
+                                  >
+                                    <%= lang.toUpperCase() %>
+                                  </button>
+                                </li>
+                                <% }) %>
+                              </ul>
+                            </nav>
+                          </div>
+
+                          <% const fields = ['sectionOne', 'sectionTwo',
+                          'sectionThree', 'buttonOne', 'buttonTwo']; %> <%
+                          fields.forEach(field => { %>
+                          <div class="mb-10 lang-field">
+                            <label class="required fs-5 fw-semibold mb-2"
+                              ><%= field.replace(/([A-Z])/g, ' $1') %></label
+                            >
+                            <% languages.forEach((lang, i) => { %>
+                            <div
+                              class="lang-pane <%= i === 0 ? 'active' : '' %>"
+                              data-lang="<%= lang %>"
+                            >
+                              <input
+                                type="hidden"
+                                name="<%= field %>[<%= lang %>]"
+                                id="<%= field %>_<%= lang %>_input"
+                                value=""
+                              />
+                              <div
+                                id="<%= field %>_<%= lang %>_editor"
+                                class="quill-editor"
+                                style="height: 200px"
+                              ></div>
+                            </div>
+                            <% }) %>
+                          </div>
+                          <% }); %>
+
+                          <div class="row mb-10">
+                            <label
+                              class="col-lg-2 col-form-label fw-semibold fs-6 required"
+                              >Image</label
+                            >
+                            <div class="col-lg-10">
+                              <div
+                                class="image-input image-input-outline mb-3"
+                                data-kt-image-input="true"
+                                style="
+                                  background-image: url('assets/media/svg/files/blank-image.svg');
+                                "
+                              >
+                                <div
+                                  class="image-input-wrapper w-150px h-150px"
+                                ></div>
+                                <label
+                                  class="btn btn-icon btn-circle btn-active-color-primary w-25px h-25px bg-body shadow"
+                                  data-kt-image-input-action="change"
+                                >
+                                  <i class="ki-duotone ki-pencil fs-7"
+                                    ><span class="path1"></span
+                                    ><span class="path2"></span
+                                  ></i>
+                                  <input
+                                    type="file"
+                                    name="image"
+                                    accept=".png, .jpg, .jpeg, .svg, .webp"
+                                  />
+                                  <input type="hidden" name="avatar_remove" />
+                                </label>
+                                <span
+                                  class="btn btn-icon btn-circle btn-active-color-primary w-25px h-25px bg-body shadow"
+                                  data-kt-image-input-action="cancel"
+                                >
+                                  <i class="ki-duotone ki-cross fs-2"
+                                    ><span class="path1"></span
+                                    ><span class="path2"></span
+                                  ></i>
+                                </span>
+                                <span
+                                  class="btn btn-icon btn-circle btn-active-color-primary w-25px h-25px bg-body shadow"
+                                  data-kt-image-input-action="remove"
+                                >
+                                  <i class="ki-duotone ki-cross fs-2"
+                                    ><span class="path1"></span
+                                    ><span class="path2"></span
+                                  ></i>
+                                </span>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+
+                        <div class="card-footer">
+                          <div class="col-12 d-flex justify-content-end">
+                            <button
+                              type="submit"
+                              class="btn btn-primary me-3 mb-1"
+                            >
+                              Add Slider
+                            </button>
+                          </div>
+                        </div>
+                      </form>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div
+              id="kt_app_footer"
+              class="app-footer align-items-center justify-content-center justify-content-md-between flex-column flex-md-row py-3"
+            ></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Quill Editor CSS & JS -->
+  <link href="https://cdn.quilljs.com/1.3.6/quill.snow.css" rel="stylesheet" />
+  <script src="https://cdn.quilljs.com/1.3.6/quill.min.js"></script>
+  <script>
+    var flashSuccess = "<%= flash.success.length > 0 ? flash.success : '' %>";
+    var flashError = "<%= flash.error.length > 0 ? flash.error : '' %>";
+  </script>
+  <script>
+    document.addEventListener("DOMContentLoaded", function() {
+        const fields = ['sectionOne', 'sectionTwo', 'sectionThree', 'buttonOne', 'buttonTwo'];
+        const languages = <%- JSON.stringify(languages) %>;
+        const rtlLanguages = ['ur', 'ar', 'fa'];
+
+        fields.forEach((field) => {
+            languages.forEach((lang) => {
+                const editorId = `${field}_${lang}_editor`;
+                const inputId = `${field}_${lang}_input`;
+                const editorElement = document.getElementById(editorId);
+                const hiddenInput = document.getElementById(inputId);
+                if (!editorElement || !hiddenInput) return;
+
+                const quill = new Quill(`#${editorId}`, {
+                    theme: 'snow',
+                    modules: {
+                        toolbar: [
+                            ['bold', 'italic', 'underline'],
+                            [{
+                                list: 'ordered'
+                            }, {
+                                list: 'bullet'
+                            }],
+                            ['link', 'image'],
+                            ['clean']
+                        ]
+                    }
+                });
+
+                const direction = rtlLanguages.includes(lang) ? 'rtl' : 'ltr';
+                quill.root.setAttribute('dir', direction);
+                quill.root.style.textAlign = direction === 'rtl' ? 'right' : 'left';
+
+                quill.on('text-change', function() {
+                    hiddenInput.value = quill.root.innerHTML;
+                });
+            });
+        });
+
+        // Language switching
+        document.querySelectorAll('#languageTabs .nav-link').forEach(tab => {
+            tab.addEventListener('click', (e) => {
+                e.preventDefault();
+                document.querySelectorAll('#languageTabs .nav-link').forEach(btn => btn.classList.remove('active'));
+                tab.classList.add('active');
+                const lang = tab.getAttribute('data-lang');
+
+                document.querySelectorAll('.lang-pane').forEach(pane => {
+                    pane.style.display = pane.getAttribute('data-lang') === lang ? 'block' : 'none';
+                });
+            });
+        });
+
+        const defaultLang = languages[0];
+        document.querySelectorAll('.lang-pane').forEach(pane => {
+            pane.style.display = pane.getAttribute('data-lang') === defaultLang ? 'block' : 'none';
+        });
+    });
+  </script>
+
+  <%- include('../layout/footer.ejs') %>
+</body>

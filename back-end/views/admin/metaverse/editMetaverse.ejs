@@ -1,0 +1,1425 @@
+<%- include('../layout/header.ejs') %>
+<body
+  id="kt_app_body"
+  data-kt-app-header-fixed="true"
+  data-kt-app-header-fixed-mobile="true"
+  data-kt-app-sidebar-enabled="true"
+  data-kt-app-sidebar-fixed="true"
+  data-kt-app-sidebar-hoverable="true"
+  data-kt-app-sidebar-push-toolbar="true"
+  data-kt-app-sidebar-push-footer="true"
+  data-kt-app-toolbar-enabled="true"
+  data-kt-app-aside-enabled="true"
+  data-kt-app-aside-fixed="true"
+  data-kt-app-aside-push-toolbar="true"
+  data-kt-app-aside-push-footer="true"
+  class="app-default"
+>
+  <div class="d-flex flex-column flex-root app-root" id="kt_app_root">
+    <div class="app-page flex-column flex-column-fluid" id="kt_app_page">
+      <%- include('../layout/navbar.ejs') %>
+      <div class="app-wrapper flex-column flex-row-fluid" id="kt_app_wrapper">
+        <%- include('../layout/sidebar.ejs') %>
+        <div class="app-main flex-column flex-row-fluid" id="kt_app_main">
+          <div class="d-flex flex-column flex-column-fluid">
+            <div id="kt_app_toolbar" class="app-toolbar pt-5">
+              <div
+                id="kt_app_toolbar_container"
+                class="app-container container-fluid d-flex align-items-stretch"
+              >
+                <div
+                  class="app-toolbar-wrapper d-flex flex-stack flex-wrap gap-4 w-100"
+                >
+                  <div class="page-title d-flex flex-column gap-1 me-3 mb-2">
+                    <ul
+                      class="breadcrumb breadcrumb-separatorless fw-semibold mb-6"
+                    >
+                      <li class="breadcrumb-item text-gray-700 fw-bold lh-1">
+                        <a href="/view-metaverse" class="text-gray-500">
+                          <i
+                            class="ki-duotone ki-user-square fs-1 text-gray-900"
+                          >
+                            <span class="path1"></span>
+                            <span class="path2"></span>
+                            <span class="path3"></span>
+                            <span class="path4"></span>
+                          </i>
+                        </a>
+                      </li>
+                      <li class="breadcrumb-item">
+                        <i
+                          class="ki-duotone ki-right fs-4 text-gray-700 mx-n1"
+                        ></i>
+                      </li>
+                      <li class="breadcrumb-item text-gray-900 fw-bold lh-1">
+                        Metaverse
+                      </li>
+                      <li class="breadcrumb-item">
+                        <i
+                          class="ki-duotone ki-right fs-4 text-gray-800 mx-n1"
+                        ></i>
+                      </li>
+                      <li class="breadcrumb-item text-gray-500 lh-1">
+                        Edit Metaverse
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div id="kt_app_content" class="app-content flex-column-fluid">
+              <div
+                id="kt_app_content_container"
+                class="app-container container-fluid"
+              >
+                <div class="row">
+                  <div class="col-md-12">
+                    <div class="card mb-5 mb-xl-10">
+                      <div
+                        class="card-header border-0"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#kt_account_profile_details"
+                        aria-expanded="true"
+                        aria-controls="kt_account_profile_details"
+                      >
+                        <div class="card-title m-0">
+                          <h3 class="fw-bold m-0">Edit Metaverse</h3>
+                        </div>
+                      </div>
+                      <form
+                        class="form form-vertical"
+                        method="post"
+                        action="edit-metaverse/<%= metaverse._id %>"
+                        id="validateForm"
+                        enctype="multipart/form-data"
+                      >
+                        <div class="card-body border-top p-9">
+                          <!-- Language Tabs -->
+                          <div class="mb-10">
+                            <label class="fs-5 fw-semibold mb-2"
+                              >Select Language</label
+                            >
+                            <nav>
+                              <ul
+                                class="nav nav-tabs mb-3 nav-fill"
+                                id="languageTabs"
+                              >
+                                <% languages.forEach((lang, i) => { %>
+                                <li class="nav-item">
+                                  <button
+                                    class="nav-link <%= i === 0 ? 'active' : '' %>"
+                                    data-bs-toggle="tab"
+                                    data-bs-target="#lang-<%= lang %>"
+                                    type="button"
+                                    role="tab"
+                                    aria-controls="lang-<%= lang %>"
+                                    aria-selected="<%= i === 0 ? 'true' : 'false' %>"
+                                  >
+                                    <%= lang.toUpperCase() %>
+                                  </button>
+                                </li>
+                                <% }) %>
+                              </ul>
+                            </nav>
+
+                            <div class="tab-content">
+                              <% languages.forEach((lang, i) => { %>
+                              <div
+                                class="tab-pane fade <%= i === 0 ? 'show active' : '' %>"
+                                id="lang-<%= lang %>"
+                                role="tabpanel"
+                              >
+                                <!-- Metaverse -->
+                                <h4 class="fw-bold text-dark mt-10 mb-5">
+                                  Metaverse
+                                </h4>
+                                <!-- Title -->
+                                <div class="mb-5">
+                                  <label class="form-label fw-bold"
+                                    >Title (<%= lang.toUpperCase() %>)</label
+                                  >
+                                  <input
+                                    type="text"
+                                    name="sectionMetaverse[<%= lang %>][title]"
+                                    class="form-control"
+                                    value="<%= metaverse.sectionMetaverse.title[lang] %>"
+                                    placeholder="Enter Title in <%= lang.toUpperCase() %>"
+                                  />
+                                </div>
+                                <!-- Slug -->
+                                <% if(i === 0 ) { %>
+                                <div class="mb-5">
+                                  <label class="required form-label fw-bold"
+                                    >Slug (<%= lang.toUpperCase() %>)</label
+                                  >
+                                  <input
+                                    type="text"
+                                    name="sectionMetaverse[slug]"
+                                    class="form-control"
+                                    value="<%= metaverse.sectionMetaverse.slug %>"
+                                    placeholder="Enter Slug in <%= lang.toUpperCase() %>"
+                                  />
+                                </div>
+                                <% } %>
+                                <!-- Short Description -->
+                                <div class="mb-5">
+                                  <label class="form-label fw-bold"
+                                    >Short Description (<%= lang.toUpperCase()
+                                    %>)</label
+                                  >
+                                  <input
+                                    type="hidden"
+                                    name="sectionMetaverse[<%= lang %>][shortDescription]"
+                                    id="sectionMetaverseShortDescription_<%= lang %>"
+                                    
+                                  />
+                                  <div
+                                    id="sectionMetaverseShortDescriptionEditor_<%= lang %>"
+                                    class="quill-editor"
+                                  > <%- metaverse.sectionMetaverse.shortDescription[lang] %></div>
+                                </div>
+                                <% if(i === 0 ) { %>
+                                <!-- Metaverse Category -->
+                                <div class="mb-3">
+                                  <label class="form-label fw-bold">
+                                    Metaverse
+                                  </label>
+                                  <select
+                                    name="sectionMetaverse[category]"
+                                    class="form-select selectchange"
+                                    id="sectionMetaverseCategory"
+                                  >
+                                    <option value="">Select Category</option>
+                                    <% if (typeof categories !== 'undefined') {
+                                    %> <% categories.forEach(function(category)
+                                    { %>
+                                    <option value="<%= category._id %>" <%= metaverse.sectionMetaverse && metaverse.sectionMetaverse.category._id.toString() === category._id.toString() ? 'selected' : '' %>>
+                                      <%= category.label && category.label.en ?
+                                      category.label.en : '' %>
+                                    </option>
+                                    <% }) %> <% } %>
+                                  </select>
+                                </div>
+                                <!-- Metaverse Type -->
+                                <div class="mb-3">
+                                  <label class="form-label fw-bold">
+                                    Metaverse Type
+                                  </label>
+                                  <select
+                                    name="sectionMetaverse[type]"
+                                    class="form-select selectchange"
+                                    id="sectionMetaverseType"
+                                    
+                                  >
+                                    <option value="">Select Type</option>
+                                    <% if (typeof types !== 'undefined') { %> <%
+                                    types.forEach(function(type) { %>
+                                    <option value="<%= type._id %>" <%= metaverse.sectionMetaverse && metaverse.sectionMetaverse.type._id.toString() === type._id.toString() ? 'selected' : '' %>>
+                                      <%= type.label && type.label.en ?
+                                      type.label.en : '' %>
+                                    </option>
+                                    <% }) %> <% } %>
+                                  </select>
+                                </div>
+                                <!-- Metaverse Chain -->
+                                <div class="mb-3">
+                                  <label class="form-label fw-bold">
+                                    Metaverse Chain
+                                  </label>
+                                  <select
+                                    name="sectionMetaverse[chain]"
+                                    class="form-select selectchange"
+                                    id="sectionMetaverseChain"
+                                    
+                                  >
+                                    <option value="">Select Chain</option>
+                                    <% if (typeof chains !== 'undefined') { %>
+                                    <% chains.forEach(function(chain) { %>
+                                    <option value="<%= chain._id %>" <%= metaverse.sectionMetaverse && metaverse.sectionMetaverse.chain._id.toString() === chain._id.toString() ? 'selected' : '' %>>
+                                      <%= chain.label && chain.label.en ?
+                                      chain.label.en : '' %>
+                                    </option>
+                                    <% }) %> <% } %>
+                                  </select>
+                                </div>
+                                <% } %>
+                                <!-- Image -->
+                                <% if(i === 0 ) { %>
+                                <div class="mb-5">
+                                  <div class="row mb-10">
+                                    <label
+                                      class="col-lg-2 col-form-label fw-semibold fs-6 required"
+                                      >Thumbnail 
+                                    </label>
+                                    <div class="col-lg-10">
+                                       
+                                      <div
+                                        class="image-input image-input-outline mb-3"
+                                        data-kt-image-input="true"
+                                        style="
+                                          background-image: url('assets/media/svg/files/blank-image.svg');
+                                        "
+                                      >
+                                     
+                                        <div
+                                          class="image-input-wrapper w-150px h-150px"
+                                          style="
+                                            background-image: url('<%= metaverse.sectionMetaverse.thumbnail %>');
+                                          "
+                                        ></div>
+                                        <label
+                                          class="btn btn-icon btn-circle btn-active-color-primary w-25px h-25px bg-body shadow"
+                                          data-kt-image-input-action="change"
+                                        >
+                                          <i class="ki-duotone ki-pencil fs-7"
+                                            ><span class="path1"></span
+                                            ><span class="path2"></span
+                                          ></i>
+                                          <input
+                                            type="file"
+                                            name="sectionMetaversethumbnailImage"
+                                            accept=".png, .jpg, .jpeg, .svg, .webp"
+                                          />
+                                          <input
+                                            type="hidden"
+                                            name="avatar_remove"
+                                          />
+                                        </label>
+                                        <span
+                                          class="btn btn-icon btn-circle btn-active-color-primary w-25px h-25px bg-body shadow"
+                                          data-kt-image-input-action="cancel"
+                                        >
+                                          <i class="ki-duotone ki-cross fs-2"
+                                            ><span class="path1"></span
+                                            ><span class="path2"></span
+                                          ></i>
+                                        </span>
+                                        <span
+                                          class="btn btn-icon btn-circle btn-active-color-primary w-25px h-25px bg-body shadow"
+                                          data-kt-image-input-action="remove"
+                                        >
+                                          <i class="ki-duotone ki-cross fs-2"
+                                            ><span class="path1"></span
+                                            ><span class="path2"></span
+                                          ></i>
+                                        </span>
+                                      </div>
+                                    </div>
+                                    <div>
+                                    <small class="text-muted"
+                                      >Size Prefect : 392 PX x 261 PX</small
+                                    >
+                                  </div>
+                                  </div>
+                                 
+                                </div>
+                                <% } %>
+
+                                <!-- SECTION Poster -->
+                                <div class="mb-10">
+                                  <h4
+                                    class="text-dark fw-bold border-bottom pb-2 mb-4"
+                                  >
+                                    Section Poster
+                                  </h4>
+                                  <!-- Big Heading -->
+                                  <div class="mb-5">
+                                    <label class="form-label fw-bold"
+                                      >Big Heading (<%= lang.toUpperCase()
+                                      %>)</label
+                                    >
+                                    <input
+                                      type="text"
+                                      name="sectionPoster[<%= lang %>][bigHeading]"
+                                      class="form-control"
+                                      placeholder="Enter Big Heading"
+                                      value="<%= metaverse.sectionPoster.bigHeading[lang] %>"
+                                    />
+                                  </div>
+                                  <!-- Description -->
+                                  <div class="mb-5">
+                                    <label class="form-label fw-bold"
+                                      >Description (<%= lang.toUpperCase()
+                                      %>)</label
+                                    >
+                                    <input
+                                      type="hidden"
+                                      name="sectionPoster[<%= lang %>][description]"
+                                      id="sectionPosterDescription_<%= lang %>"
+                                     
+                                    />
+                                    <div
+                                      id="sectionPosterDescriptionEditor_<%= lang %>"
+                                      class="quill-editor"
+                                    ><%- metaverse.sectionPoster.description[lang] %></div>
+                                  </div>
+                                  <!-- Button Title -->
+                                  <div class="mb-5">
+                                    <label class="form-label fw-bold"
+                                      >Button Title (<%= lang.toUpperCase()
+                                      %>)</label
+                                    >
+                                    <input
+                                      type="text"
+                                      name="sectionPoster[<%= lang %>][buttonTitle]"
+                                      class="form-control"
+                                      placeholder="Enter Button Title"
+                                      value="<%= metaverse.sectionPoster.buttonTitle[lang] %>"
+                                    />
+                                  </div>
+                                   <% if(i === 0 ) { %>
+                                  <!-- Button Link -->
+                                  <div class="mb-5">
+                                    <label class="form-label fw-bold"
+                                      >Button Link (<%= lang.toUpperCase()
+                                      %>)</label
+                                    >
+                                    <input
+                                      type="text"
+                                      name="sectionPoster[buttonLink]"
+                                      class="form-control"
+                                      placeholder="Enter Button Link"
+                                      value="<%= metaverse.sectionPoster.buttonLink %>"
+                                    />
+                                  </div>
+                                   <% } %>
+                                  <!-- Image Bottom Title -->
+                                  <div class="mb-5">
+                                    <label class="form-label fw-bold"
+                                      >Image Bottom Title (<%=
+                                      lang.toUpperCase() %>)</label
+                                    >
+                                    <input
+                                      type="text"
+                                      name="sectionPoster[<%= lang %>][imageBottomTitle]"
+                                      class="form-control"
+                                      placeholder="Enter Image Bottom Title"
+                                      value="<%= metaverse.sectionPoster.imageBottomTitle[lang] %>"
+                                    />
+                                  </div>
+                                  <!-- Image Bottom -->
+                                  <% if(i === 0 ) { %>
+                                  <div class="mb-5">
+                                    <div class="row mb-10">
+                                      <label
+                                        class="col-lg-2 col-form-label fw-semibold fs-6 required"
+                                        >Image
+                                      </label>
+                                      <div class="col-lg-10">
+                                        <div
+                                          class="image-input image-input-outline mb-3"
+                                          data-kt-image-input="true"
+                                          style="
+                                            background-image: url('assets/media/svg/files/blank-image.svg');
+                                          "
+                                        >
+                                          <div
+                                            class="image-input-wrapper w-150px h-150px"
+                                            style="
+                                              background-image: url('<%= metaverse.sectionPoster.image %>');
+                                            "
+                                          ></div>
+                                          <label
+                                            class="btn btn-icon btn-circle btn-active-color-primary w-25px h-25px bg-body shadow"
+                                            data-kt-image-input-action="change"
+                                          >
+                                            <i class="ki-duotone ki-pencil fs-7"
+                                              ><span class="path1"></span
+                                              ><span class="path2"></span
+                                            ></i>
+                                            <input
+                                              type="file"
+                                              name="sectionPosterImage"
+                                              accept=".png, .jpg, .jpeg, .svg, .webp"
+                                            />
+                                            <input
+                                              type="hidden"
+                                              name="avatar_remove"
+                                            />
+                                          </label>
+                                          <span
+                                            class="btn btn-icon btn-circle btn-active-color-primary w-25px h-25px bg-body shadow"
+                                            data-kt-image-input-action="cancel"
+                                          >
+                                            <i class="ki-duotone ki-cross fs-2"
+                                              ><span class="path1"></span
+                                              ><span class="path2"></span
+                                            ></i>
+                                          </span>
+                                          <span
+                                            class="btn btn-icon btn-circle btn-active-color-primary w-25px h-25px bg-body shadow"
+                                            data-kt-image-input-action="remove"
+                                          >
+                                            <i class="ki-duotone ki-cross fs-2"
+                                              ><span class="path1"></span
+                                              ><span class="path2"></span
+                                            ></i>
+                                          </span>
+                                        </div>
+                                      </div>
+                                      <div>
+                                    <small class="text-muted"
+                                      >Size Prefect : 266 PX x 304 PX</small
+                                    >
+                                  </div>
+                                    </div>
+                                  </div>
+                                  <% } %>
+                                  <!-- Data Center Title -->
+                                  <div class="mb-5">
+                                    <label class="form-label fw-bold"
+                                      >Data Center Title (<%= lang.toUpperCase()
+                                      %>)</label
+                                    >
+                                    <input
+                                      type="text"
+                                      name="sectionPoster[<%= lang %>][dataCenterTitle]"
+                                      class="form-control"
+                                      placeholder="Enter Data Center Title"
+                                      value="<%= metaverse.sectionPoster.dataCenterTitle[lang] %>"
+                                    />
+                                  </div>
+                                  <!-- Data Center Value -->
+                                  <div class="mb-5">
+                                    <label class="form-label fw-bold"
+                                      >Data Center Value (<%= lang.toUpperCase()
+                                      %>)</label
+                                    >
+                                    <input
+                                      type="text"
+                                      name="sectionPoster[<%= lang %>][dataCenterValue]"
+                                      class="form-control"
+                                      placeholder="Enter Data Center Value"
+                                      value="<%= metaverse.sectionPoster.dataCenterValue[lang] %>"
+                                    />
+                                  </div>
+                                  <!-- Concurrent Users Title -->
+                                  <div class="mb-5">
+                                    <label class="form-label fw-bold"
+                                      >Concurrent Users Title (<%=
+                                      lang.toUpperCase() %>)</label
+                                    >
+                                    <input
+                                      type="text"
+                                      name="sectionPoster[<%= lang %>][concurrentUsersTitle]"
+                                      class="form-control"
+                                      placeholder="Enter Concurrent Users Title"
+                                      value="<%= metaverse.sectionPoster.concurrentUsersTitle[lang] %>"
+                                    />
+                                  </div>
+                                  <!-- Concurrent Users Value -->
+                                  <div class="mb-5">
+                                    <label class="form-label fw-bold"
+                                      >Concurrent Users Value (<%=
+                                      lang.toUpperCase() %>)</label
+                                    >
+                                    <input
+                                      type="text"
+                                      name="sectionPoster[<%= lang %>][concurrentUsersValue]"
+                                      class="form-control"
+                                      placeholder="Enter Concurrent Users Value"
+                                      value="<%= metaverse.sectionPoster.concurrentUsersValue[lang] %>"
+                                    />
+                                  </div>
+                                  <!-- Enterprise Partners Title -->
+                                  <div class="mb-5">
+                                    <label class="form-label fw-bold"
+                                      >Enterprise Partners Title (<%=
+                                      lang.toUpperCase() %>)</label
+                                    >
+                                    <input
+                                      type="text"
+                                      name="sectionPoster[<%= lang %>][enterprisePartnersTitle]"
+                                      class="form-control"
+                                      placeholder="Enter Enterprise Partners Title"
+                                      value="<%= metaverse.sectionPoster.enterprisePartnersTitle[lang] %>"
+                                    />
+                                  </div>
+                                  <!-- Enterprise Partners Value -->
+                                  <div class="mb-5">
+                                    <label class="form-label fw-bold"
+                                      >Enterprise Partners Value (<%=
+                                      lang.toUpperCase() %>)</label
+                                    >
+                                    <input
+                                      type="text"
+                                      name="sectionPoster[<%= lang %>][enterprisePartnersValue]"
+                                      class="form-control"
+                                      placeholder="Enter Enterprise Partners Value"
+                                      value="<%= metaverse.sectionPoster.enterprisePartnersValue[lang] %>"
+                                    />
+                                  </div>
+                                </div>
+                                <!-- END SECTION Poster -->
+                                <!-- SECTION Your Journey Starts Here -->
+                                <div class="mb-10">
+                                  <h4
+                                    class="text-dark fw-bold border-bottom pb-2 mb-4"
+                                  >
+                                    Your Journey Starts Here
+                                  </h4>
+                                  <!-- Title -->
+                                  <div class="mb-5">
+                                    <label class="form-label fw-bold"
+                                      >Title (<%= lang.toUpperCase() %>)</label
+                                    >
+                                    <input
+                                      type="text"
+                                      name="sectionYourJourneyStartsHere[<%= lang %>][title]"
+                                      class="form-control"
+                                      placeholder="Enter Title"
+                                      value="<%= metaverse.sectionYourJourneyStartsHere.title[lang] %>"
+                                    />
+                                  </div>
+                                  <!-- Description -->
+                                  <div class="mb-5">
+                                    <label class="form-label fw-bold"
+                                      >Description (<%= lang.toUpperCase()
+                                      %>)</label
+                                    >
+                                    <input
+                                      type="hidden"
+                                      name="sectionYourJourneyStartsHere[<%= lang %>][description]"
+                                      id="sectionYourJourneyStartsHereDescription_<%= lang %>"
+                                     
+                                    />
+                                    <div
+                                      id="sectionYourJourneyStartsHereDescriptionEditor_<%= lang %>"
+                                      class="quill-editor"
+                                    ><%- metaverse.sectionYourJourneyStartsHere.description[lang] %></div>
+                                  </div>
+                                  <!-- Button Title -->
+                                  <div class="mb-5">
+                                    <label class="form-label fw-bold"
+                                      >Button Title (<%= lang.toUpperCase()
+                                      %>)</label
+                                    >
+                                    <input
+                                      type="text"
+                                      name="sectionYourJourneyStartsHere[<%= lang %>][buttonTitle]"
+                                      class="form-control"
+                                      placeholder="Enter Button Title"
+                                      value="<%= metaverse.sectionYourJourneyStartsHere.buttonTitle[lang] %>"
+                                    />
+                                  </div>
+                                  <% if(i === 0 ) { %>
+                                  <!-- Button Link -->
+                                  <div class="mb-5">
+                                    <label class="form-label fw-bold"
+                                      >Button Link (<%= lang.toUpperCase()
+                                      %>)</label
+                                    >
+                                    <input
+                                      type="text"
+                                      name="sectionYourJourneyStartsHere[buttonLink]"
+                                      class="form-control"
+                                      placeholder="Enter Button Link"
+                                      value="<%= metaverse.sectionYourJourneyStartsHere.buttonLink %>"
+                                    />
+                                  </div>
+                                  <% } %>
+                                  <!-- Image -->
+                                  <% if(i === 0 ) { %>
+                                  <div class="mb-5">
+                                    <div class="row mb-10">
+                                      <label
+                                        class="col-lg-2 col-form-label fw-semibold fs-6 required"
+                                        >Image
+                                      </label>
+                                      <div class="col-lg-10">
+                                        <div
+                                          class="image-input image-input-outline mb-3"
+                                          data-kt-image-input="true"
+                                          style="
+                                            background-image: url('assets/media/svg/files/blank-image.svg');
+                                          "
+                                        >
+                                          <div
+                                            class="image-input-wrapper w-150px h-150px"
+                                            style="
+                                              background-image: url('<%= metaverse.sectionYourJourneyStartsHere.image %>');
+                                            "
+                                          ></div>
+                                          <label
+                                            class="btn btn-icon btn-circle btn-active-color-primary w-25px h-25px bg-body shadow"
+                                            data-kt-image-input-action="change"
+                                          >
+                                            <i class="ki-duotone ki-pencil fs-7"
+                                              ><span class="path1"></span
+                                              ><span class="path2"></span
+                                            ></i>
+                                            <input
+                                              type="file"
+                                              name="sectionYourJourneyStartsHereImage"
+                                              accept=".png, .jpg, .jpeg, .svg, .webp"
+                                              
+                                            />
+                                            <input
+                                              type="hidden"
+                                              name="avatar_remove"
+                                            />
+                                          </label>
+                                          <span
+                                            class="btn btn-icon btn-circle btn-active-color-primary w-25px h-25px bg-body shadow"
+                                            data-kt-image-input-action="cancel"
+                                          >
+                                            <i class="ki-duotone ki-cross fs-2"
+                                              ><span class="path1"></span
+                                              ><span class="path2"></span
+                                            ></i>
+                                          </span>
+                                          <span
+                                            class="btn btn-icon btn-circle btn-active-color-primary w-25px h-25px bg-body shadow"
+                                            data-kt-image-input-action="remove"
+                                          >
+                                            <i class="ki-duotone ki-cross fs-2"
+                                              ><span class="path1"></span
+                                              ><span class="path2"></span
+                                            ></i>
+                                          </span>
+                                        </div>
+                                      </div>
+                                      <div>
+                                    <small class="text-muted"
+                                      >Size Prefect : 1257 PX x 469 PX</small
+                                    >
+                                  </div>
+                                    </div>
+                                  </div>
+                                  <% } %>
+                                </div>
+                                <!-- END SECTION Your Journey Starts Here -->
+
+                                <!-- SECTION From Login To Ownership -->
+                                <div class="mb-10">
+                                  <h4
+                                    class="text-dark fw-bold border-bottom pb-2 mb-4"
+                                  >
+                                    From Login To Ownership
+                                  </h4>
+                                  <!-- Title -->
+                                  <div class="mb-5">
+                                    <label class="form-label fw-bold"
+                                      >Title (<%= lang.toUpperCase() %>)</label
+                                    >
+                                    <input
+                                      type="text"
+                                      name="sectionFromLoginToOwnership[<%= lang %>][title]"
+                                      class="form-control"
+                                      placeholder="Enter Title"
+                                      value="<%= metaverse.sectionFromLoginToOwnership.title[lang] %>"
+                                    />
+                                  </div>
+                                  <!-- List -->
+                                  <div class="mb-5">
+                                    <label class="form-label fw-bold"
+                                      >List (<%= lang.toUpperCase() %>)</label
+                                    >
+                                    <% for (let i = 0; i < 5; i++) { %>
+                                    <div class="border rounded p-4 mb-7">
+                                      <h5 class="fw-semibold mb-4 text-primary">
+                                        Step <%= i + 1 %>
+                                      </h5>
+                                      <div class="mb-5">
+                                        <label class="form-label fw-bold"
+                                          >Title (<%= lang.toUpperCase()
+                                          %>)</label
+                                        >
+                                        <input
+                                          type="text"
+                                          name="sectionFromLoginToOwnership[<%= lang %>][steps][<%= i %>][title]"
+                                          class="form-control"
+                                          placeholder="Enter Title in <%= lang.toUpperCase() %>"
+                                          value="<%= metaverse.sectionFromLoginToOwnership?.list[i]?.title[lang] %>"
+                                        />
+                                      </div>
+                                    </div>
+                                    <% } %>
+                                  </div>
+                                  <!-- Image -->
+
+                                  <% if(i === 0 ) { %>
+                                  <div class="mb-5">
+                                    <div class="row mb-10">
+                                      <label
+                                        class="col-lg-2 col-form-label fw-semibold fs-6 required"
+                                        >Image
+                                      </label>
+                                      <div class="col-lg-10">
+                                        <div
+                                          class="image-input image-input-outline mb-3"
+                                          data-kt-image-input="true"
+                                          style="
+                                            background-image: url('assets/media/svg/files/blank-image.svg');
+                                          "
+                                        >
+                                          <div
+                                            class="image-input-wrapper w-150px h-150px"
+                                            style="
+                                              background-image: url('<%= metaverse.sectionFromLoginToOwnership.image %>');
+                                            "
+                                          ></div>
+                                          <label
+                                            class="btn btn-icon btn-circle btn-active-color-primary w-25px h-25px bg-body shadow"
+                                            data-kt-image-input-action="change"
+                                          >
+                                            <i class="ki-duotone ki-pencil fs-7"
+                                              ><span class="path1"></span
+                                              ><span class="path2"></span
+                                            ></i>
+                                            <input
+                                              type="file"
+                                              name="sectionFromLoginToOwnershipImage"
+                                              accept=".png, .jpg, .jpeg, .svg, .webp"
+                                             
+                                            />
+                                            <input
+                                              type="hidden"
+                                              name="avatar_remove"
+                                            />
+                                          </label>
+                                          <span
+                                            class="btn btn-icon btn-circle btn-active-color-primary w-25px h-25px bg-body shadow"
+                                            data-kt-image-input-action="cancel"
+                                          >
+                                            <i class="ki-duotone ki-cross fs-2"
+                                              ><span class="path1"></span
+                                              ><span class="path2"></span
+                                            ></i>
+                                          </span>
+                                          <span
+                                            class="btn btn-icon btn-circle btn-active-color-primary w-25px h-25px bg-body shadow"
+                                            data-kt-image-input-action="remove"
+                                          >
+                                            <i class="ki-duotone ki-cross fs-2"
+                                              ><span class="path1"></span
+                                              ><span class="path2"></span
+                                            ></i>
+                                          </span>
+                                        </div>
+                                      </div>
+                                      <div>
+                                        <small class="text-muted"
+                                          >Size Prefect : 572 PX x 567 PX</small
+                                        >
+                                      </div>
+                                    </div>
+                                  </div>
+                                  <% } %>
+                                  <!-- END SECTION From Login To Ownership -->
+                                </div>
+                                <!-- SECTION Video Preview -->
+                                <div class="mb-10">
+                                  <h4
+                                    class="text-dark fw-bold border-bottom pb-2 mb-4"
+                                  >
+                                    Video Preview
+                                  </h4>
+                                  <!-- Title -->
+                                  <div class="mb-5">
+                                    <label class="form-label fw-bold"
+                                      >Title (<%= lang.toUpperCase() %>)</label
+                                    >
+                                    <input
+                                      type="text"
+                                      name="sectionVideoPreview[<%= lang %>][title]"
+                                      class="form-control"
+                                      placeholder="Enter Title"
+                                      value="<%= metaverse.sectionVideoPreview.title[lang] %>"
+                                    />
+                                  </div>
+                                  <!-- Video Preview This Image -->
+                                  <% if(i === 0 ) { %>
+                                  <div class="mb-5">
+                                    <div class="row mb-10">
+                                      <label
+                                        class="col-lg-2 col-form-label fw-semibold fs-6 required"
+                                        >Video Preview Thumbnail
+                                      </label>
+                                      <div class="col-lg-10">
+                                        <div
+                                          class="image-input image-input-outline mb-3"
+                                          data-kt-image-input="true"
+                                          style="
+                                            background-image: url('assets/media/svg/files/blank-image.svg');
+                                          "
+                                        >
+                                          <div
+                                            class="image-input-wrapper w-150px h-150px"
+                                            style="
+                                              background-image: url('<%= metaverse.sectionVideoPreview.thumbnail %>');
+                                            "
+                                          ></div>
+                                          <label
+                                            class="btn btn-icon btn-circle btn-active-color-primary w-25px h-25px bg-body shadow"
+                                            data-kt-image-input-action="change"
+                                          >
+                                            <i class="ki-duotone ki-pencil fs-7"
+                                              ><span class="path1"></span
+                                              ><span class="path2"></span
+                                            ></i>
+                                            <input
+                                              type="file"
+                                              name="sectionVideoPreviewthumbnail"
+                                              accept=".png, .jpg, .jpeg, .svg, .webp"
+                                              
+                                            />
+                                            <input
+                                              type="hidden"
+                                              name="avatar_remove"
+                                            />
+                                          </label>
+                                          <span
+                                            class="btn btn-icon btn-circle btn-active-color-primary w-25px h-25px bg-body shadow"
+                                            data-kt-image-input-action="cancel"
+                                          >
+                                            <i class="ki-duotone ki-cross fs-2"
+                                              ><span class="path1"></span
+                                              ><span class="path2"></span
+                                            ></i>
+                                          </span>
+                                          <span
+                                            class="btn btn-icon btn-circle btn-active-color-primary w-25px h-25px bg-body shadow"
+                                            data-kt-image-input-action="remove"
+                                          >
+                                            <i class="ki-duotone ki-cross fs-2"
+                                              ><span class="path1"></span
+                                              ><span class="path2"></span
+                                            ></i>
+                                          </span>
+                                        </div>
+                                      </div>
+                                      <div>
+                                        <small class="text-muted"
+                                          >Size Prefect : 1310 PX x 469 PX</small
+                                        >
+                                      </div>
+                                    </div>
+                                  </div>
+                                  <!-- Video Link -->
+                                  <div class="mb-5">
+                                    <label class="form-label fw-bold"
+                                      >Video Link (<%= lang.toUpperCase()
+                                      %>)</label
+                                    >
+                                    <input
+                                      type="text"
+                                      name="sectionVideoPreview[videoLink]"
+                                      class="form-control"
+                                      placeholder="Enter Video Link"
+                                      value="<%= metaverse.sectionVideoPreview.videoLink %>"
+                                    />
+                                  </div>
+                                  <% } %>
+                                  
+                                  <!-- END SECTION Video Preview -->
+                                </div>
+                                <!-- SECTION Metaverse Integration -->
+
+                                <div class="mb-10">
+                                  <h4
+                                    class="text-dark fw-bold border-bottom pb-2 mb-4"
+                                  >
+                                    Metaverse Integration
+                                  </h4>
+                                  <!-- Title -->
+                                  <div class="mb-5">
+                                    <label class="form-label fw-bold"
+                                      >Title (<%= lang.toUpperCase() %>)</label
+                                    >
+                                    <input
+                                      type="text"
+                                      name="sectionMetaverseIntegration[<%= lang %>][title]"
+                                      class="form-control"
+                                      placeholder="Enter Title"
+                                      value="<%= metaverse.sectionMetaverseIntegration.title[lang] %>"
+                                    />
+                                  </div>
+                                  <!-- Description -->
+                                  <div class="mb-5">
+                                    <label class="form-label fw-bold"
+                                      >Description (<%= lang.toUpperCase()
+                                      %>)</label
+                                    >
+                                    <input
+                                      type="hidden"
+                                      name="sectionMetaverseIntegration[<%= lang %>][description]"
+                                      id="sectionMetaverseIntegrationDescription_<%= lang %>"
+                                     
+                                    />
+                                    <div
+                                      id="sectionMetaverseIntegrationDescriptionEditor_<%= lang %>"
+                                      class="quill-editor"
+                                    ><%- metaverse.sectionMetaverseIntegration.description[lang] %></div>
+                                  </div>
+                                  <!-- Investor Satisfied Title -->
+                                  <div class="mb-5">
+                                    <label class="form-label fw-bold"
+                                      >Investor Satisfied Title (<%=
+                                      lang.toUpperCase() %>)</label
+                                    >
+                                    <input
+                                      type="text"
+                                      name="sectionMetaverseIntegration[<%= lang %>][investorSatisfiedTitle]"
+                                      class="form-control"
+                                      placeholder="Enter Investor Satisfied Title"
+                                      value="<%= metaverse.sectionMetaverseIntegration?.investorSatisfiedTitle[lang] %>"
+                                    />
+                                  </div>
+                                  <!-- Investor Satisfied Value -->
+                                  <div class="mb-5">
+                                    <label class="form-label fw-bold"
+                                      >Investor Satisfied Value (<%=
+                                      lang.toUpperCase() %>)</label
+                                    >
+                                    <input
+                                      type="text"
+                                      name="sectionMetaverseIntegration[<%= lang %>][investorSatisfiedValue]"
+                                      class="form-control"
+                                      placeholder="Enter Investor Satisfied Value"
+                                      value="<%= metaverse.sectionMetaverseIntegration?.investorSatisfiedValue[lang] %>"
+                                    />
+                                  </div>
+                                  <!-- Investor Behind This Title -->
+                                  <div class="mb-5">
+                                    <label class="form-label fw-bold"
+                                      >Investor Behind This Title (<%=
+                                      lang.toUpperCase() %>)</label
+                                    >
+                                    <input
+                                      type="text"
+                                      name="sectionMetaverseIntegration[<%= lang %>][investorBehindThisTitle]"
+                                      class="form-control"
+                                      placeholder="Enter Investor Behind This Title"
+                                      value="<%= metaverse.sectionMetaverseIntegration?.investorBehindThisTitle[lang] %>"
+                                    />
+                                  </div>
+                                  <!-- Investor Behind This Image -->
+                                  <% if(i === 0 ) { %>
+                                    <div class="mb-5">
+                                    <div class="row mb-10">
+                                      <label
+                                        class="col-lg-2 col-form-label fw-semibold fs-6 required"
+                                        >Designed for Visionary Investors Image
+                                      </label>
+                                      <div class="col-lg-10">
+                                        <div
+                                          class="image-input image-input-outline mb-3"
+                                          data-kt-image-input="true"
+                                          style="
+                                            background-image: url('assets/media/svg/files/blank-image.svg');
+                                          "
+                                        >
+                                          <div
+                                            class="image-input-wrapper w-150px h-150px"
+                                            style="
+                                              background-image: url('<%= metaverse.sectionMetaverseIntegration?.designedForVisionaryInvestorsImage %>');
+                                            "
+                                          ></div>
+                                          <label
+                                            class="btn btn-icon btn-circle btn-active-color-primary w-25px h-25px bg-body shadow"
+                                            data-kt-image-input-action="change"
+                                          >
+                                            <i class="ki-duotone ki-pencil fs-7"
+                                              ><span class="path1"></span
+                                              ><span class="path2"></span
+                                            ></i>
+                                            <input
+                                              type="file"
+                                              name="sectionMetaverseIntegrationDesignedForVisionaryInvestorsImage"
+                                              accept=".png, .jpg, .jpeg, .svg, .webp"
+                                            
+                                            />
+                                            <input
+                                              type="hidden"
+                                              name="avatar_remove"
+                                            />
+                                          </label>
+                                          <span
+                                            class="btn btn-icon btn-circle btn-active-color-primary w-25px h-25px bg-body shadow"
+                                            data-kt-image-input-action="cancel"
+                                          >
+                                            <i class="ki-duotone ki-cross fs-2"
+                                              ><span class="path1"></span
+                                              ><span class="path2"></span
+                                            ></i>
+                                          </span>
+                                          <span
+                                            class="btn btn-icon btn-circle btn-active-color-primary w-25px h-25px bg-body shadow"
+                                            data-kt-image-input-action="remove"
+                                          >
+                                            <i class="ki-duotone ki-cross fs-2"
+                                              ><span class="path1"></span
+                                              ><span class="path2"></span
+                                            ></i>
+                                          </span>
+                                        </div>
+                                      </div>
+                                      <div>
+                                        <small class="text-muted"
+                                          >Size Prefect : 132 PX x 50 PX</small
+                                        >
+                                      </div>
+                                    </div>
+                                  </div>
+                                  <div class="mb-5">
+                                    <div class="row mb-10">
+                                      <label
+                                        class="col-lg-2 col-form-label fw-semibold fs-6 required"
+                                        >Investor Behind This Image 1
+                                      </label>
+                                      <div class="col-lg-10">
+                                        <div
+                                          class="image-input image-input-outline mb-3"
+                                          data-kt-image-input="true"
+                                          style="
+                                            background-image: url('assets/media/svg/files/blank-image.svg');
+                                          "
+                                        >
+                                          <div
+                                            class="image-input-wrapper w-150px h-150px"
+                                            style="
+                                              background-image: url('<%= metaverse.sectionMetaverseIntegration?.investorBehindThisImage1 %>');
+                                            "
+                                          ></div>
+                                          <label
+                                            class="btn btn-icon btn-circle btn-active-color-primary w-25px h-25px bg-body shadow"
+                                            data-kt-image-input-action="change"
+                                          >
+                                            <i class="ki-duotone ki-pencil fs-7"
+                                              ><span class="path1"></span
+                                              ><span class="path2"></span
+                                            ></i>
+                                            <input
+                                              type="file"
+                                              name="sectionMetaverseIntegrationInvestorBehindThisImage1"
+                                              accept=".png, .jpg, .jpeg, .svg, .webp"
+                                            
+                                            />
+                                            <input
+                                              type="hidden"
+                                              name="avatar_remove"
+                                            />
+                                          </label>
+                                          <span
+                                            class="btn btn-icon btn-circle btn-active-color-primary w-25px h-25px bg-body shadow"
+                                            data-kt-image-input-action="cancel"
+                                          >
+                                            <i class="ki-duotone ki-cross fs-2"
+                                              ><span class="path1"></span
+                                              ><span class="path2"></span
+                                            ></i>
+                                          </span>
+                                          <span
+                                            class="btn btn-icon btn-circle btn-active-color-primary w-25px h-25px bg-body shadow"
+                                            data-kt-image-input-action="remove"
+                                          >
+                                            <i class="ki-duotone ki-cross fs-2"
+                                              ><span class="path1"></span
+                                              ><span class="path2"></span
+                                            ></i>
+                                          </span>
+                                        </div>
+                                      </div>
+                                      <div>
+                                        <small class="text-muted"
+                                          >Size Prefect : 201 PX x 33 PX</small
+                                        >
+                                      </div>
+                                    </div>
+                                  </div>
+                                  <div class="mb-5">
+                                    <div class="row mb-10">
+                                      <label
+                                        class="col-lg-2 col-form-label fw-semibold fs-6 required"
+                                        >Investor Behind This Image 2
+                                      </label>
+                                      <div class="col-lg-10">
+                                        <div
+                                          class="image-input image-input-outline mb-3"
+                                          data-kt-image-input="true"
+                                          style="
+                                            background-image: url('assets/media/svg/files/blank-image.svg');
+                                          "
+                                        >
+                                          <div
+                                            class="image-input-wrapper w-150px h-150px"
+                                            style="
+                                              background-image: url('<%= metaverse.sectionMetaverseIntegration?.investorBehindThisImage2 %>');
+                                            "
+                                          ></div>
+                                          <label
+                                            class="btn btn-icon btn-circle btn-active-color-primary w-25px h-25px bg-body shadow"
+                                            data-kt-image-input-action="change"
+                                          >
+                                            <i class="ki-duotone ki-pencil fs-7"
+                                              ><span class="path1"></span
+                                              ><span class="path2"></span
+                                            ></i>
+                                            <input
+                                              type="file"
+                                              name="sectionMetaverseIntegrationInvestorBehindThisImage2"
+                                              accept=".png, .jpg, .jpeg, .svg, .webp"
+                                              
+                                            />
+                                            <input
+                                              type="hidden"
+                                              name="avatar_remove"
+                                            />
+                                          </label>
+                                          <span
+                                            class="btn btn-icon btn-circle btn-active-color-primary w-25px h-25px bg-body shadow"
+                                            data-kt-image-input-action="cancel"
+                                          >
+                                            <i class="ki-duotone ki-cross fs-2"
+                                              ><span class="path1"></span
+                                              ><span class="path2"></span
+                                            ></i>
+                                          </span>
+                                          <span
+                                            class="btn btn-icon btn-circle btn-active-color-primary w-25px h-25px bg-body shadow"
+                                            data-kt-image-input-action="remove"
+                                          >
+                                            <i class="ki-duotone ki-cross fs-2"
+                                              ><span class="path1"></span
+                                              ><span class="path2"></span
+                                            ></i>
+                                          </span>
+                                        </div>
+                                      </div>
+                                       <div>
+                                        <small class="text-muted"
+                                          >Size Prefect : 201 PX x 33 PX</small
+                                        >
+                                      </div>
+                                    </div>
+                                  </div>
+                                  <div class="mb-5">
+                                    <div class="row mb-10">
+                                      <label
+                                        class="col-lg-2 col-form-label fw-semibold fs-6 required"
+                                        >Investor Behind Main Image
+                                      </label>
+                                      <div class="col-lg-10">
+                                        <div
+                                          class="image-input image-input-outline mb-3"
+                                          data-kt-image-input="true"
+                                          style="
+                                            background-image: url('assets/media/svg/files/blank-image.svg');
+                                          "
+                                        >
+                                          <div
+                                            class="image-input-wrapper w-150px h-150px"
+                                            style="
+                                              background-image: url('<%= metaverse.sectionMetaverseIntegration?.image %>');
+                                            "
+                                          ></div>
+                                          <label
+                                            class="btn btn-icon btn-circle btn-active-color-primary w-25px h-25px bg-body shadow"
+                                            data-kt-image-input-action="change"
+                                          >
+                                            <i class="ki-duotone ki-pencil fs-7"
+                                              ><span class="path1"></span
+                                              ><span class="path2"></span
+                                            ></i>
+                                            <input
+                                              type="file"
+                                              name="sectionMetaverseIntegrationImage"
+                                              accept=".png, .jpg, .jpeg, .svg, .webp"
+                                             
+                                            />
+                                            <input
+                                              type="hidden"
+                                              name="avatar_remove"
+                                            />
+                                          </label>
+                                          <span
+                                            class="btn btn-icon btn-circle btn-active-color-primary w-25px h-25px bg-body shadow"
+                                            data-kt-image-input-action="cancel"
+                                          >
+                                            <i class="ki-duotone ki-cross fs-2"
+                                              ><span class="path1"></span
+                                              ><span class="path2"></span
+                                            ></i>
+                                          </span>
+                                          <span
+                                            class="btn btn-icon btn-circle btn-active-color-primary w-25px h-25px bg-body shadow"
+                                            data-kt-image-input-action="remove"
+                                          >
+                                            <i class="ki-duotone ki-cross fs-2"
+                                              ><span class="path1"></span
+                                              ><span class="path2"></span
+                                            ></i>
+                                          </span>
+                                        </div>
+                                      </div>
+                                       <div>
+                                        <small class="text-muted"
+                                          >Size Prefect : 1300 PX x 457
+                                          PX</small
+                                        >
+                                      </div>
+                                    </div>
+                                  </div>
+                                  <% } %>
+                                  <!-- END SECTION Metaverse Integration -->
+                                </div>
+                                <!-- SECTION Ready To Experience The Future -->
+                                <div class="mb-10">
+                                  <h4
+                                    class="text-dark fw-bold border-bottom pb-2 mb-4"
+                                  >
+                                    Ready To Experience The Future
+                                  </h4>
+                                  <!-- Title -->
+                                  <div class="mb-5">
+                                    <label class="form-label fw-bold"
+                                      >Title (<%= lang.toUpperCase() %>)</label
+                                    >
+                                    <input
+                                      type="text"
+                                      name="sectionReadyToExperienceTheFuture[<%= lang %>][title]"
+                                      class="form-control"
+                                      placeholder="Enter Title"
+                                      value="<%= metaverse.sectionReadyToExperienceTheFuture?.title[lang] %>"
+                                    />
+                                  </div>
+                                  <!-- Description -->
+                                  <div class="mb-5">
+                                    <label class="form-label fw-bold"
+                                      >Description (<%= lang.toUpperCase()
+                                      %>)</label
+                                    >
+                                    <input
+                                      type="hidden"
+                                      name="sectionReadyToExperienceTheFuture[<%= lang %>][description]"
+                                      id="sectionReadyToExperienceTheFutureDescription_<%= lang %>"
+                                      value="<%= metaverse.sectionReadyToExperienceTheFuture?.description[lang] %>"
+                                    />
+                                    <div
+                                      id="sectionReadyToExperienceTheFutureDescriptionEditor_<%= lang %>"
+                                      class="quill-editor"
+                                    ><%- metaverse.sectionReadyToExperienceTheFuture.description[lang] %></div>
+                                  </div>
+                                  <!-- Button Title -->
+                                  <div class="mb-5">
+                                    <label class="form-label fw-bold"
+                                      >Button Title (<%= lang.toUpperCase()
+                                      %>)</label
+                                    >
+                                    <input
+                                      type="text"
+                                      name="sectionReadyToExperienceTheFuture[<%= lang %>][buttonTitle]"
+                                      class="form-control"
+                                      placeholder="Enter Button Title"
+                                      value="<%= metaverse.sectionReadyToExperienceTheFuture?.buttonTitle[lang] %>"
+                                    />
+                                  </div>
+                                   <% if(i === 0 ) { %>
+                                  <!-- Button Link -->
+                                  <div class="mb-5">
+                                    <label class="form-label fw-bold"
+                                      >Button Link (<%= lang.toUpperCase()
+                                      %>)</label
+                                    >
+                                    <input
+                                      type="text"
+                                      name="sectionReadyToExperienceTheFuture[buttonLink]"
+                                      class="form-control"
+                                      placeholder="Enter Button Link"
+                                      value="<%= metaverse.sectionReadyToExperienceTheFuture?.buttonLink %>"
+                                    />
+                                  </div>
+                                     <% } %>
+                                  <!-- END SECTION Ready To Experience The Future -->
+                                </div>
+                                <!--  Seo Section -->
+                                <div class="mb-10">
+                                  <h4
+                                    class="text-dark fw-bold border-bottom pb-2 mb-4"
+                                  >
+                                    Seo Section
+                                  </h4>
+                                  <div class="mb-5">
+                                    <label class="form-label fw-bold"
+                                      >Meta Title (<%= lang.toUpperCase()
+                                      %>)</label
+                                    >
+                                    <input
+                                      type="text"
+                                      name="sectionSeo[<%= lang %>][metaTitle]"
+                                      id="metaTitle"
+                                      class="form-control"
+                                      placeholder="Enter Meta Title"
+                                      value="<%= metaverse.sectionSeo?.[lang]?.metaTitle %>"
+                                    />
+                                  </div>
+                                  <div class="mb-5">
+                                    <label class="form-label fw-bold"
+                                      >Meta Description (<%= lang.toUpperCase()
+                                      %>)</label
+                                    >
+                                    <input
+                                      type="text"
+                                      name="sectionSeo[<%= lang %>][metaDescription]"
+                                      id="metaDescription"
+                                      class="form-control"
+                                      placeholder="Enter Meta Description"
+                                      value="<%= metaverse.sectionSeo?.[lang]?.metaDescription %>"
+                                    />
+                                  </div>
+                                  <% if(i === 0 ) { %>
+                                  <div class="mb-5">
+                                    <label class="form-label fw-bold"
+                                      >Link Canonical</label
+                                    >
+                                    <input
+                                      type="text"
+                                      name="sectionSeo[linkCanonical]"
+                                      id="sectionSeoLinkCanonical"
+                                      class="form-control"
+                                      placeholder="Enter link Canonical"
+                                      value="<%= metaverse.sectionSeo?.linkCanonical %>"
+                                    />
+                                  </div>
+                                  <% } %>
+                                </div>
+                                <!---- Metaverse End here---->
+                              </div>
+
+                              <% }) %>
+                            </div>
+                          </div>
+                        </div>
+
+                        <div class="card-footer">
+                          <div class="col-12 d-flex justify-content-end">
+                            <button
+                              id="submitBtn"
+                              type="submit"
+                              class="btn btn-primary me-1 mb-1"
+                            >
+                              <span class="indicator-label">Save</span>
+                              <span class="indicator-progress d-none">
+                                Please wait...
+                                <span
+                                  class="spinner-border spinner-border-sm align-middle ms-2"
+                                ></span>
+                              </span>
+                            </button>
+                          </div>
+                        </div>
+                      </form>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <%- include('../layout/footer.ejs') %>
+  <script src="assets/js/custom/metaverse/editMetaverse.js"></script>
+</body>

@@ -1,0 +1,506 @@
+{
+  "sectionOne": {
+    "en": {
+      "buttonTitle": "Learn More",
+      "steps": [
+        {
+          "postTitle": "01",
+          "title": "Performance",
+          "description": "<p>Next-generation AI acceleration with enhanced memory and bandwidth.</p>"
+        },
+        {
+          "postTitle": "02",
+          "title": "Specifications",
+          "description": "<p>Next-generation AI acceleration with enhanced memory and bandwidth.</p>"
+        },
+        {
+          "postTitle": "03",
+          "title": "Ideal Use",
+          "description": "<p>Next-generation AI acceleration with enhanced memory and bandwidth.</p>"
+        },
+        {
+          "postTitle": "",
+          "title": "",
+          "description": ""
+        }
+      ]
+    },
+    "it": {
+      "buttonTitle": "Scopri di Più",
+      "steps": [
+        {
+          "postTitle": "01",
+          "title": "Prestazioni",
+          "description": "<p>Accelerazione AI di nuova generazione con memoria e larghezza di banda migliorate.</p>"
+        },
+        {
+          "postTitle": "02",
+          "title": "Specifiche",
+          "description": "<p>Accelerazione AI di nuova generazione con memoria e larghezza di banda migliorate.</p>"
+        },
+        {
+          "postTitle": "03",
+          "title": "Utilizzo Ideale",
+          "description": "<p>Accelerazione AI di nuova generazione con memoria e larghezza di banda migliorate.</p>"
+        },
+        {
+          "postTitle": "",
+          "title": "",
+          "description": ""
+        }
+      ]
+    },
+    "zh": {
+      "buttonTitle": "了解更多",
+      "steps": [
+        {
+          "postTitle": "01",
+          "title": "性能",
+          "description": "<p>下一代AI加速，拥有增强的内存和带宽。</p>"
+        },
+        {
+          "postTitle": "02",
+          "title": "规格",
+          "description": "<p>下一代AI加速，拥有增强的内存和带宽。</p>"
+        },
+        {
+          "postTitle": "03",
+          "title": "理想用途",
+          "description": "<p>下一代AI加速，拥有增强的内存和带宽。</p>"
+        },
+        {
+          "postTitle": "",
+          "title": "",
+          "description": ""
+        }
+      ]
+    },
+    "ru": {
+      "buttonTitle": "Узнать больше",
+      "steps": [
+        {
+          "postTitle": "01",
+          "title": "Производительность",
+          "description": "<p>Ускорение ИИ нового поколения с улучшенной памятью и пропускной способностью.</p>"
+        },
+        {
+          "postTitle": "02",
+          "title": "Характеристики",
+          "description": "<p>Ускорение ИИ нового поколения с улучшенной памятью и пропускной способностью.</p>"
+        },
+        {
+          "postTitle": "03",
+          "title": "Идеальное использование",
+          "description": "<p>Ускорение ИИ нового поколения с улучшенной памятью и пропускной способностью.</p>"
+        },
+        {
+          "postTitle": "",
+          "title": "",
+          "description": ""
+        }
+      ]
+    },
+    "ar": {
+      "buttonTitle": "اعرف المزيد",
+      "steps": [
+        {
+          "postTitle": "01",
+          "title": "الأداء",
+          "description": "<p>تسريع الذكاء الاصطناعي من الجيل التالي مع ذاكرة وعرض نطاق ترددي محسنين.</p>"
+        },
+        {
+          "postTitle": "02",
+          "title": "المواصفات",
+          "description": "<p>تسريع الذكاء الاصطناعي من الجيل التالي مع ذاكرة وعرض نطاق ترددي محسنين.</p>"
+        },
+        {
+          "postTitle": "03",
+          "title": "الاستخدام المثالي",
+          "description": "<p>تسريع الذكاء الاصطناعي من الجيل التالي مع ذاكرة وعرض نطاق ترددي محسنين.</p>"
+        },
+        {
+          "postTitle": "",
+          "title": "",
+          "description": ""
+        }
+      ]
+    },
+    "image": "https://centerai.nyc3.digitaloceanspaces.com/uploads/sectionOneImage-1748960343260-217052527.png"
+  },
+  "sectionTwo": {
+    "en": {
+      "smallHeading": "NVIDIA H100",
+      "bigHeading": "Extraordinary Performance, Scalability, and Security",
+      "description": "<p>Powering next-generation AI and HPC workloads for data centers.</p>"
+    },
+    "it": {
+      "smallHeading": "NVIDIA H100",
+      "bigHeading": "Prestazioni Straordinarie, Scalabilità e Sicurezza",
+      "description": "<p>Alimentazione dei carichi di lavoro AI e HPC di nuova generazione per i data center.</p>"
+    },
+    "zh": {
+      "smallHeading": "NVIDIA H100",
+      "bigHeading": "卓越的性能、可扩展性和安全性",
+      "description": "<p>为数据中心提供下一代AI和HPC工作负载支持。</p>"
+    },
+    "ru": {
+      "smallHeading": "NVIDIA H100",
+      "bigHeading": "Исключительная производительность, масштабируемость и безопасность",
+      "description": "<p>Обеспечение работы ИИ и HPC нагрузок нового поколения для дата-центров.</p>"
+    },
+    "ar": {
+      "smallHeading": "NVIDIA H100",
+      "bigHeading": "أداء استثنائي، قابلية التوسع، والأمان",
+      "description": "<p>دعم أحمال العمل للذكاء الاصطناعي وHPC من الجيل التالي لمراكز البيانات.</p>"
+    },
+    "image": "https://centerai.nyc3.digitaloceanspaces.com/uploads/sectionTwoImage-1748960343260-789928437.png"
+  },
+  "sectionThree": {
+    "en": {
+      "smallHeading": "Product Overview",
+      "bigHeading": "NVIDIA H100 Tensor Core GPU",
+      "description": "<p>The NVIDIA H100 Tensor Core GPU delivers groundbreaking performance built on the advanced NVIDIA Hopper™ architecture. Ideal for accelerating complex AI workloads, H100 significantly speeds up large language models (LLMs) by up to 30X, featuring dedicated hardware such as the revolutionary Transformer Engine optimized for trillion-parameter AI models.</p>"
+    },
+    "it": {
+      "smallHeading": "Panoramica del Prodotto",
+      "bigHeading": "NVIDIA H100 Tensor Core GPU",
+      "description": "<p>La GPU NVIDIA H100 Tensor Core offre prestazioni rivoluzionarie basate sull'avanzata architettura NVIDIA Hopper™. Ideale per accelerare carichi di lavoro AI complessi, H100 accelera i modelli linguistici di grandi dimensioni (LLM) fino a 30 volte, con hardware dedicato come il rivoluzionario Transformer Engine ottimizzato per modelli AI con trilioni di parametri.</p>"
+    },
+    "zh": {
+      "smallHeading": "产品概览",
+      "bigHeading": "NVIDIA H100 Tensor Core GPU",
+      "description": "<p>NVIDIA H100 Tensor Core GPU基于先进的NVIDIA Hopper™架构，提供突破性的性能。非常适合加速复杂的AI工作负载，H100可以将大型语言模型（LLM）的速度提升高达30倍，配备专用的硬件，如为万亿参数AI模型优化的革命性Transformer Engine。</p>"
+    },
+    "ru": {
+      "smallHeading": "Обзор продукта",
+      "bigHeading": "NVIDIA H100 Tensor Core GPU",
+      "description": "<p>GPU NVIDIA H100 Tensor Core обеспечивает революционную производительность на основе передовой архитектуры NVIDIA Hopper™. Идеально подходит для ускорения сложных ИИ-нагрузок, H100 значительно ускоряет большие языковые модели (LLM) до 30 раз, включая специализированное оборудование, такое как революционный Transformer Engine, оптимизированный для ИИ-моделей с триллионами параметров.</p>"
+    },
+    "ar": {
+      "smallHeading": "نظرة عامة على المنتج",
+      "bigHeading": "NVIDIA H100 Tensor Core GPU",
+      "description": "<p>توفر وحدة معالجة الرسوميات NVIDIA H100 Tensor Core أداءً مذهلاً بناءً على معمارية NVIDIA Hopper™ المتقدمة. مثالية لتسريع أحمال العمل المعقدة للذكاء الاصطناعي، تعمل H100 على تسريع نماذج اللغة الكبيرة (LLM) بما يصل إلى 30 مرة، وتتميز بأجهزة مخصصة مثل محرك Transformer الثوري المحسن لنماذج الذكاء الاصطناعي ذات التريليونات من المعلمات.</p>"
+    },
+    "imageOne": "https://centerai.nyc3.digitaloceanspaces.com/uploads/sectionThreeImageOne-1748960343283-469309035.png",
+    "imageTwo": "https://centerai.nyc3.digitaloceanspaces.com/uploads/sectionThreeImageTwo-1748960343285-893508236.png"
+  },
+  "sectionFour": {
+    "en": {
+      "smallHeading": "Key Features & Benefits",
+      "bigHeading": "Key Features & Benefits",
+      "description": "<p>The NVIDIA H100 Tensor Core GPU delivers groundbreaking performance built on the advanced NVIDIA Hopper™ architecture.</p>",
+      "steps": [
+        {
+          "keyFeatureTitle": "Transformational AI Training",
+          "description": "<ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Up to 4X Faster Training for GPT-3 (175B parameters) compared to previous generations.</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Fourth-generation Tensor Cores and Transformer Engine (FP8 precision).</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Enhanced GPU-to-GPU communication at 900 GB/s with fourth-generation NVLink and NDR Quantum-2 InfiniBand networking.</li></ol>"
+        },
+        {
+          "keyFeatureTitle": "Real-Time Deep Learning Inference",
+          "description": "<ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Up to 4X Faster Training for GPT-3 (175B parameters) compared to previous generations.</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Fourth-generation Tensor Cores and Transformer Engine (FP8 precision).</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Enhanced GPU-to-GPU communication at 900 GB/s with fourth-generation NVLink and NDR Quantum-2 InfiniBand networking.</li></ol>"
+        },
+        {
+          "keyFeatureTitle": "Exascale High-Performance Computing",
+          "description": "<ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Up to 4X Faster Training for GPT-3 (175B parameters) compared to previous generations.</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Fourth-generation Tensor Cores and Transformer Engine (FP8 precision).</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Enhanced GPU-to-GPU communication at 900 GB/s with fourth-generation NVLink and NDR Quantum-2 InfiniBand networking.</li></ol>"
+        },
+        {
+          "keyFeatureTitle": "Accelerated Data Analytics",
+          "description": "<ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Up to 4X Faster Training for GPT-3 (175B parameters) compared to previous generations.</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Fourth-generation Tensor Cores and Transformer Engine (FP8 precision).</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Enhanced GPU-to-GPU communication at 900 GB/s with fourth-generation NVLink and NDR Quantum-2 InfiniBand networking.</li></ol>"
+        }
+      ]
+    },
+    "it": {
+      "smallHeading": "Caratteristiche e Vantaggi Chiave",
+      "bigHeading": "Caratteristiche e Vantaggi Chiave",
+      "description": "<p>La GPU NVIDIA H100 Tensor Core offre prestazioni rivoluzionarie basate sull'avanzata architettura NVIDIA Hopper™.</p>",
+      "steps": [
+        {
+          "keyFeatureTitle": "Addestramento AI Trasformativo",
+          "description": "<ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Addestramento fino a 4 volte più veloce per GPT-3 (175B parametri) rispetto alle generazioni precedenti.</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Tensor Cores di quarta generazione e Transformer Engine (precisione FP8).</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Comunicazione GPU-to-GPU migliorata a 900 GB/s con NVLink di quarta generazione e rete InfiniBand NDR Quantum-2.</li></ol>"
+        },
+        {
+          "keyFeatureTitle": "Inferenza in Tempo Reale per Deep Learning",
+          "description": "<ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Addestramento fino a 4 volte più veloce per GPT-3 (175B parametri) rispetto alle generazioni precedenti.</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Tensor Cores di quarta generazione e Transformer Engine (precisione FP8).</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Comunicazione GPU-to-GPU migliorata a 900 GB/s con NVLink di quarta generazione e rete InfiniBand NDR Quantum-2.</li></ol>"
+        },
+        {
+          "keyFeatureTitle": "Calcolo ad Alte Prestazioni su Scala Exascale",
+          "description": "<ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Addestramento fino a 4 volte più veloce per GPT-3 (175B parametri) rispetto alle generazioni precedenti.</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Tensor Cores di quarta generazione e Transformer Engine (precisione FP8).</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Comunicazione GPU-to-GPU migliorata a 900 GB/s con NVLink di quarta generazione e rete InfiniBand NDR Quantum-2.</li></ol>"
+        },
+        {
+          "keyFeatureTitle": "Analisi Dati Accelerata",
+          "description": "<ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Addestramento fino a 4 volte più veloce per GPT-3 (175B parametri) rispetto alle generazioni precedenti.</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Tensor Cores di quarta generazione e Transformer Engine (precisione FP8).</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Comunicazione GPU-to-GPU migliorata a 900 GB/s con NVLink di quarta generazione e rete InfiniBand NDR Quantum-2.</li></ol>"
+        }
+      ]
+    },
+    "zh": {
+      "smallHeading": "关键功能与优势",
+      "bigHeading": "关键功能与优势",
+      "description": "<p>NVIDIA H100 Tensor Core GPU基于先进的NVIDIA Hopper™架构，提供突破性的性能。</p>",
+      "steps": [
+        {
+          "keyFeatureTitle": "变革性AI训练",
+          "description": "<ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>相比上一代，GPT-3（175B参数）的训练速度提升高达4倍。</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>第四代Tensor Cores和Transformer Engine（FP8精度）。</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>通过第四代NVLink和NDR Quantum-2 InfiniBand网络，GPU间通信速度提升至900 GB/s。</li></ol>"
+        },
+        {
+          "keyFeatureTitle": "实时深度学习推理",
+          "description": "<ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>相比上一代，GPT-3（175B参数）的训练速度提升高达4倍。</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>第四代Tensor Cores和Transformer Engine（FP8精度）。</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>通过第四代NVLink和NDR Quantum-2 InfiniBand网络，GPU间通信速度提升至900 GB/s。</li></ol>"
+        },
+        {
+          "keyFeatureTitle": "Exascale高性能计算",
+          "description": "<ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>相比上一代，GPT-3（175B参数）的训练速度提升高达4倍。</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>第四代Tensor Cores和Transformer Engine（FP8精度）。</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>通过第四代NVLink和NDR Quantum-2 InfiniBand网络，GPU间通信速度提升至900 GB/s。</li></ol>"
+        },
+        {
+          "keyFeatureTitle": "加速数据分析",
+          "description": "<ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>相比上一代，GPT-3（175B参数）的训练速度提升高达4倍。</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>第四代Tensor Cores和Transformer Engine（FP8精度）。</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>通过第四代NVLink和NDR Quantum-2 InfiniBand网络，GPU间通信速度提升至900 GB/s。</li></ol>"
+        }
+      ]
+    },
+    "ru": {
+      "smallHeading": "Ключевые функции и преимущества",
+      "bigHeading": "Ключевые функции и преимущества",
+      "description": "<p>GPU NVIDIA H100 Tensor Core обеспечивает революционную производительность на основе передовой архитектуры NVIDIA Hopper™.</p>",
+      "steps": [
+        {
+          "keyFeatureTitle": "Трансформационное обучение ИИ",
+          "description": "<ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Обучение до 4 раз быстрее для GPT-3 (175B параметров) по сравнению с предыдущими поколениями.</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Tensor Cores четвертого поколения и Transformer Engine (точность FP8).</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Улучшенная коммуникация между GPU на скорости 900 ГБ/с с NVLink четвертого поколения и сетью InfiniBand NDR Quantum-2.</li></ol>"
+        },
+        {
+          "keyFeatureTitle": "Инференс глубокого обучения в реальном времени",
+          "description": "<ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Обучение до 4 раз быстрее для GPT-3 (175B параметров) по сравнению с предыдущими поколениями.</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Tensor Cores четвертого поколения и Transformer Engine (точность FP8).</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Улучшенная коммуникация между GPU на скорости 900 ГБ/с с NVLink четвертого поколения и сетью InfiniBand NDR Quantum-2.</li></ol>"
+        },
+        {
+          "keyFeatureTitle": "Высокопроизводительные вычисления на уровне эксаскейла",
+          "description": "<ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Обучение до 4 раз быстрее для GPT-3 (175B параметров) по сравнению с предыдущими поколениями.</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Tensor Cores четвертого поколения и Transformer Engine (точность FP8).</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Улучшенная коммуникация между GPU на скорости 900 ГБ/с с NVLink четвертого поколения и сетью InfiniBand NDR Quantum-2.</li></ol>"
+        },
+        {
+          "keyFeatureTitle": "Ускоренная аналитика данных",
+          "description": "<ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Обучение до 4 раз быстрее для GPT-3 (175B параметров) по сравнению с предыдущими поколениями.</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Tensor Cores четвертого поколения и Transformer Engine (точность FP8).</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Улучшенная коммуникация между GPU на скорости 900 ГБ/с с NVLink четвертого поколения и сетью InfiniBand NDR Quantum-2.</li></ol>"
+        }
+      ]
+    },
+    "ar": {
+      "smallHeading": "الميزات والفوائد الرئيسية",
+      "bigHeading": "الميزات والفوائد الرئيسية",
+      "description": "<p>توفر وحدة معالجة الرسوميات NVIDIA H100 Tensor Core أداءً مذهلاً بناءً على معمارية NVIDIA Hopper™ المتقدمة.</p>",
+      "steps": [
+        {
+          "keyFeatureTitle": "تدريب الذكاء الاصطناعي التحويلي",
+          "description": "<ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>تدريب أسرع بما يصل إلى 4 أضعاف لـ GPT-3 (175B معلمات) مقارنة بالأجيال السابقة.</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>الجيل الرابع من Tensor Cores ومحرك Transformer (دقة FP8).</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>تحسين الاتصال بين GPU بسرعة 900 جيجابايت/ثانية مع NVLink من الجيل الرابع وشبكة InfiniBand NDR Quantum-2.</li></ol>"
+        },
+        {
+          "keyFeatureTitle": "الاستدلال في الوقت الحقيقي للتعلم العميق",
+          "description": "<ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>تدريب أسرع بما يصل إلى 4 أضعاف لـ GPT-3 (175B معلمات) مقارنة بالأجيال السابقة.</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>الجيل الرابع من Tensor Cores ومحرك Transformer (دقة FP8).</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>تحسين الاتصال بين GPU بسرعة 900 جيجابايت/ثانية مع NVLink من الجيل الرابع وشبكة InfiniBand NDR Quantum-2.</li></ol>"
+        },
+        {
+          "keyFeatureTitle": "حوسبة عالية الأداء على مستوى Exascale",
+          "description": "<ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>تدريب أسرع بما يصل إلى 4 أضعاف لـ GPT-3 (175B معلمات) مقارنة بالأجيال السابقة.</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>الجيل الرابع من Tensor Cores ومحرك Transformer (دقة FP8).</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>تحسين الاتصال بين GPU بسرعة 900 جيجابايت/ثانية مع NVLink من الجيل الرابع وشبكة InfiniBand NDR Quantum-2.</li></ol>"
+        },
+        {
+          "keyFeatureTitle": "تحليلات البيانات المسرّعة",
+          "description": "<ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>تدريب أسرع بما يصل إلى 4 أضعاف لـ GPT-3 (175B معلمات) مقارنة بالأجيال السابقة.</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>الجيل الرابع من Tensor Cores ومحرك Transformer (دقة FP8).</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>تحسين الاتصال بين GPU بسرعة 900 جيجابايت/ثانية مع NVLink من الجيل الرابع وشبكة InfiniBand NDR Quantum-2.</li></ol>"
+        }
+      ]
+    }
+  },
+  "sectionFive": {
+    "en": {
+      "smallHeading": "Enterprise-Ready",
+      "bigHeading": "Enterprise-Ready Technologies",
+      "description": "<p>The NVIDIA H100 Tensor Core GPU delivers groundbreaking performance built on the advanced NVIDIA Hopper™ architecture.</p>",
+      "steps": [
+        {
+          "keyFeatureTitle": "Multi-Instance GPU (MIG)",
+          "description": "<p><strong>Multi-Instance GPU (MIG)</strong></p><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Dynamically provision GPU resources with granular flexibility.</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Optimize utilization and security across multiple simultaneous workloads.</li></ol>"
+        },
+        {
+          "keyFeatureTitle": "Built-In Confidential Computing",
+          "description": "<p><strong>Built-In Confidential Computing</strong></p><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Dynamically provision GPU resources with granular flexibility.</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Optimize utilization and security across multiple simultaneous workloads.</li></ol><p><br></p>"
+        },
+        {
+          "keyFeatureTitle": "",
+          "description": ""
+        },
+        {
+          "keyFeatureTitle": "",
+          "description": ""
+        }
+      ]
+    },
+    "it": {
+      "smallHeading": "Pronto per l'Impresa",
+      "bigHeading": "Tecnologie Pronte per l'Impresa",
+      "description": "<p>La GPU NVIDIA H100 Tensor Core offre prestazioni rivoluzionarie basate sull'avanzata architettura NVIDIA Hopper™.</p>",
+      "steps": [
+        {
+          "keyFeatureTitle": "GPU Multi-Istanza (MIG)",
+          "description": "<p><strong>GPU Multi-Istanza (MIG)</strong></p><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Allocazione dinamica delle risorse GPU con flessibilità granulare.</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Ottimizza l'utilizzo e la sicurezza su più carichi di lavoro simultanei.</li></ol>"
+        },
+        {
+          "keyFeatureTitle": "Calcolo Confidenziale Integrato",
+          "description": "<p><strong>Calcolo Confidenziale Integrato</strong></p><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Allocazione dinamica delle risorse GPU con flessibilità granulare.</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Ottimizza l'utilizzo e la sicurezza su più carichi di lavoro simultanei.</li></ol><p><br></p>"
+        },
+        {
+          "keyFeatureTitle": "",
+          "description": ""
+        },
+        {
+          "keyFeatureTitle": "",
+          "description": ""
+        }
+      ]
+    },
+    "zh": {
+      "smallHeading": "企业就绪",
+      "bigHeading": "企业就绪技术",
+      "description": "<p>NVIDIA H100 Tensor Core GPU基于先进的NVIDIA Hopper™架构，提供突破性的性能。</p>",
+      "steps": [
+        {
+          "keyFeatureTitle": "多实例GPU (MIG)",
+          "description": "<p><strong>多实例GPU (MIG)</strong></p><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>动态分配GPU资源，具有精细的灵活性。</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>优化多个同时工作负载的利用率和安全性。</li></ol>"
+        },
+        {
+          "keyFeatureTitle": "内置机密计算",
+          "description": "<p><strong>内置机密计算</strong></p><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>动态分配GPU资源，具有精细的灵活性。</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>优化多个同时工作负载的利用率和安全性。</li></ol><p><br></p>"
+        },
+        {
+          "keyFeatureTitle": "",
+          "description": ""
+        },
+        {
+          "keyFeatureTitle": "",
+          "description": ""
+        }
+      ]
+    },
+    "ru": {
+      "smallHeading": "Готово для предприятий",
+      "bigHeading": "Технологии, готовые для предприятий",
+      "description": "<p>GPU NVIDIA H100 Tensor Core обеспечивает революционную производительность на основе передовой архитектуры NVIDIA Hopper™.</p>",
+      "steps": [
+        {
+          "keyFeatureTitle": "Многоэкземплярный GPU (MIG)",
+          "description": "<p><strong>Многоэкземплярный GPU (MIG)</strong></p><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Динамическое распределение ресурсов GPU с гибкостью на уровне гранулярности.</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Оптимизация использования и безопасности при выполнении нескольких одновременных рабочих нагрузок.</li></ol>"
+        },
+        {
+          "keyFeatureTitle": "Встроенные конфиденциальные вычисления",
+          "description": "<p><strong>Встроенные конфиденциальные вычисления</strong></p><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Динамическое распределение ресурсов GPU с гибкостью на уровне гранулярности.</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Оптимизация использования и безопасности при выполнении нескольких одновременных рабочих нагрузок.</li></ol><p><br></p>"
+        },
+        {
+          "keyFeatureTitle": "",
+          "description": ""
+        },
+        {
+          "keyFeatureTitle": "",
+          "description": ""
+        }
+      ]
+    },
+    "ar": {
+      "smallHeading": "جاهز للمؤسسات",
+      "bigHeading": "تقنيات جاهزة للمؤسسات",
+      "description": "<p>توفر وحدة معالجة الرسوميات NVIDIA H100 Tensor Core أداءً مذهلاً بناءً على معمارية NVIDIA Hopper™ المتقدمة.</p>",
+      "steps": [
+        {
+          "keyFeatureTitle": "وحدة معالجة رسوميات متعددة المثيلات (MIG)",
+          "description": "<p><strong>وحدة معالجة رسوميات متعددة المثيلات (MIG)</strong></p><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>تخصيص موارد GPU ديناميكيًا بمرونة دقيقة.</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>تحسين الاستخدام والأمان عبر أحمال العمل المتعددة المتزامنة.</li></ol>"
+        },
+        {
+          "keyFeatureTitle": "الحوسبة السرية المدمجة",
+          "description": "<p><strong>الحوسبة السرية المدمجة</strong></p><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>تخصيص موارد GPU ديناميكيًا بمرونة دقيقة.</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>تحسين الاستخدام والأمان عبر أحمال العمل المتعددة المتزامنة.</li></ol><p><br></p>"
+        },
+        {
+          "keyFeatureTitle": "",
+          "description": ""
+        },
+        {
+          "keyFeatureTitle": "",
+          "description": ""
+        }
+      ]
+    }
+  },
+  "sectionSix": {
+    "en": {
+      "smallHeading": "Specifications",
+      "bigHeading": "NVIDIA H100 Specifications",
+      "description": "<p>Table</p>"
+    },
+    "it": {
+      "smallHeading": "Specifiche",
+      "bigHeading": "Specifiche NVIDIA H100",
+      "description": "<p>Tabella</p>"
+    },
+    "zh": {
+      "smallHeading": "规格",
+      "bigHeading": "NVIDIA H100规格",
+      "description": "<p>表格</p>"
+    },
+    "ru": {
+      "smallHeading": "Характеристики",
+      "bigHeading": "Характеристики NVIDIA H100",
+      "description": "<p>Таблица</p>"
+    },
+    "ar": {
+      "smallHeading": "المواصفات",
+      "bigHeading": "مواصفات NVIDIA H100",
+      "description": "<p>جدول</p>"
+    }
+  },
+  "sectionSeven": {
+    "en": {
+      "smallHeading": "Applications & Use Cases",
+      "bigHeading": "Applications & Use Cases",
+      "description": "<p>Te aliquam noluisse vel epicuri detracto indoctum, et fierent pericula vim.</p>",
+      "titleOne": "Large Language Model (LLM) Training & Inference",
+      "titleTwo": "Data Analytics & Big Data Processing",
+      "titleThree": "High-Performance Computing (HPC)",
+      "titleFour": "Generative AI Applications",
+      "titleFive": "Genomics and Computational Biology"
+    },
+    "it": {
+      "smallHeading": "Applicazioni e Casi d'Uso",
+      "bigHeading": "Applicazioni e Casi d'Uso",
+      "description": "<p>Te aliquam noluisse vel epicuri detracto indoctum, et fierent pericula vim.</p>",
+      "titleOne": "Addestramento e Inferenza di Modelli Linguistici di Grandi Dimensioni (LLM)",
+      "titleTwo": "Analisi Dati ed Elaborazione di Big Data",
+      "titleThree": "Calcolo ad Alte Prestazioni (HPC)",
+      "titleFour": "Applicazioni di AI Generativa",
+      "titleFive": "Genomica e Biologia Computazionale"
+    },
+    "zh": {
+      "smallHeading": "应用与用例",
+      "bigHeading": "应用与用例",
+      "description": "<p>Te aliquam noluisse vel epicuri detracto indoctum, et fierent pericula vim.</p>",
+      "titleOne": "大型语言模型（LLM）训练与推理",
+      "titleTwo": "数据分析与大数据处理",
+      "titleThree": "高性能计算（HPC）",
+      "titleFour": "生成式AI应用",
+      "titleFive": "基因组学与计算生物学"
+    },
+    "ru": {
+      "smallHeading": "Приложения и варианты использования",
+      "bigHeading": "Приложения и варианты использования",
+      "description": "<p>Te aliquam noluisse vel epicuri detracto indoctum, et fierent pericula vim.</p>",
+      "titleOne": "Обучение и инференс больших языковых моделей (LLM)",
+      "titleTwo": "Аналитика данных и обработка больших данных",
+      "titleThree": "Высокопроизводительные вычисления (HPC)",
+      "titleFour": "Приложения генеративного ИИ",
+      "titleFive": "Геномика и вычислительная биология"
+    },
+    "ar": {
+      "smallHeading": "التطبيقات وحالات الاستخدام",
+      "bigHeading": "التطبيقات وحالات الاستخدام",
+      "description": "<p>Te aliquam noluisse vel epicuri detracto indoctum, et fierent pericula vim.</p>",
+      "titleOne": "تدريب واستدلال نموذج اللغة الكبير (LLM)",
+      "titleTwo": "تحليلات البيانات ومعالجة البيانات الكبيرة",
+      "titleThree": "الحوسبة عالية الأداء (HPC)",
+      "titleFour": "تطبيقات الذكاء الاصطناعي التوليدي",
+      "titleFive": "الجينوميات والبيولوجيا الحسابية"
+    }
+  },
+  "_id": "683f0459e246848807fc21a8",
+  "postTitle": "NVIDIA H200 Tensor Core GPU",
+  "postSlug": "nvidia-h200-tensor-core-gpu",
+  "createdAt": "2025-06-03T14:19:05.904Z",
+  "updatedAt": "2025-06-03T14:19:05.904Z",
+  "__v": 0
+}

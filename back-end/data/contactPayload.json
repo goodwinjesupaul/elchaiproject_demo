@@ -1,0 +1,231 @@
+{
+  "sectionPoster": {
+    "en": {
+      "smallHeading": "Contact us",
+      "bigHeading": "Let’s Connect",
+      "description": "<p>Have questions, partnership ideas, or listing requests? Reach out.</p>"
+    },
+    "it": {
+      "smallHeading": "Contattaci",
+      "bigHeading": "Connettiamoci",
+      "description": "<p>Hai domande, idee per una collaborazione o richieste di inserimento? Contattaci.</p>"
+    },
+    "zh": {
+      "smallHeading": "联系我们",
+      "bigHeading": "让我们联系起来",
+      "description": "<p>有问题、合作想法或上架请求？请联系我们。</p>"
+    },
+    "ru": {
+      "smallHeading": "Свяжитесь с нами",
+      "bigHeading": "Давайте свяжемся",
+      "description": "<p>Есть вопросы, предложения о сотрудничестве или запросы на размещение? Свяжитесь с нами.</p>"
+    },
+    "ar": {
+      "smallHeading": "اتصل بنا",
+      "bigHeading": "دعنا نتواصل",
+      "description": "<p>هل لديك أسئلة، أفكار شراكة، أو طلبات للإدراج؟ تواصل معنا.</p>"
+    }
+  },
+  "sectionForm": {
+    "en": {
+      "name": "Your Full Name",
+      "email": "Your Email Address",
+      "subject": "Select subject",
+      "message": "Message",
+      "buttonTitle": "Send message"
+    },
+    "it": {
+      "name": "Il tuo nome completo",
+      "email": "Il tuo indirizzo email",
+      "subject": "Seleziona l'oggetto",
+      "message": "Messaggio",
+      "buttonTitle": "Invia messaggio"
+    },
+    "zh": {
+      "name": "您的全名",
+      "email": "您的电子邮箱地址",
+      "subject": "选择主题",
+      "message": "信息 / 留言",
+      "buttonTitle": "发送消息"
+    },
+    "ru": {
+      "name": "Ваше полное имя",
+      "email": "Ваш адрес электронной почты",
+      "subject": "Выберите тему",
+      "message": "Сообщение",
+      "buttonTitle": "Отправить сообщение"
+    },
+    "ar": {
+      "name": "اسمك الكامل",
+      "email": "عنوان بريدك الإلكتروني",
+      "subject": "اختر الموضوع",
+      "message": "رسالة",
+      "buttonTitle": "إرسال الرسالة"
+    },
+    "image": "https://theuniverseye.s3.me-central-1.amazonaws.com/uploads/sectionFormImage-1753969715479-771663634.webp"
+  },
+  "sectionJoinTheNextEraOfAssetInvestment": {
+    "en": {
+      "bigHeading": "Join the Next Era of Asset Investment",
+      "description": "<p>Step into the Universe Eye—where digital meets tangible, and possibilities are limitless.</p>",
+      "buttonTitle1": "Enter the Metaverse",
+      "buttonLink1": "https://theuniverseye.com/explore-metaverse",
+      "buttonTitle2": "Contact Our Team",
+      "buttonLink2": "https://theuniverseye.com/contact-us"
+    },
+    "it": {
+      "bigHeading": "Unisciti alla Prossima Era di Investimenti in Asset",
+      "description": "<p>Entra in The Universe Eye—dove il digitale incontra il tangibile e le possibilità sono illimitate.</p>",
+      "buttonTitle1": "Entra nel Metaverso",
+      "buttonLink1": "https://theuniverseye.com/explore-metaverse",
+      "buttonTitle2": "Contatta il Nostro Team",
+      "buttonLink2": "https://theuniverseye.com/contact-us"
+    },
+    "zh": {
+      "bigHeading": "加入资产投资的下一个时代",
+      "description": "<p>踏入宇宙之眼——数字与实体交汇，可能性无限。</p>",
+      "buttonTitle1": "进入元宇宙",
+      "buttonLink1": "https://theuniverseye.com/explore-metaverse",
+      "buttonTitle2": "联系我们的团队",
+      "buttonLink2": "https://theuniverseye.com/contact-us"
+    },
+    "ru": {
+      "bigHeading": "Присоединяйтесь к Следующей Эре Инвестиций в Активы",
+      "description": "<p>Войдите в Глаз Вселенной — где цифровое встречается с осязаемым, а возможности безграничны.</p>",
+      "buttonTitle1": "Войдите в Метавселенную",
+      "buttonLink1": "https://theuniverseye.com/explore-metaverse",
+      "buttonTitle2": "Свяжитесь с Нашей Командой",
+      "buttonLink2": "https://theuniverseye.com/contact-us"
+    },
+    "ar": {
+      "bigHeading": "انضم إلى العصر القادم لاستثمار الأصول",
+      "description": "<p>ادخل إلى عين الكون—حيث يلتقي الرقمي بالمادي، والإمكانيات لا حدود لها.</p>",
+      "buttonTitle1": "ادخل إلى الميتافيرس",
+      "buttonLink1": "https://theuniverseye.com/explore-metaverse",
+      "buttonTitle2": "تواصل مع فريقنا",
+      "buttonLink2": "https://theuniverseye.com/contact-us"
+    }
+  },
+  "sectionInfo": {
+    "en": {
+      "addressTitle": "Location",
+      "address": "<p>Level 15, WeWork Hub71</p><p>Al Khatem Tower, ADGM Square</p><p>Al Maryah Island, Abu Dhabi, UAE</p>",
+      "emailTitle": "Email Address",
+      "email": "<p>info@theuniverseye.com</p><p>contact@theuniverseye.com</p>",
+      "phoneTitle": "Phone Numbers",
+      "phone": "<p>+971 50 108 0066</p>"
+    },
+    "it": {
+      "addressTitle": "Posizione",
+      "address": "<p>Livello 15, WeWork Hub71</p><p>Torre Al Khatem, Piazza ADGM</p><p>Isola Al Maryah, Abu Dhabi, Emirati Arabi Uniti</p>",
+      "emailTitle": "Indirizzo Email",
+      "email": "<p>info@theuniverseye.com</p><p>contact@theuniverseye.com</p>",
+      "phoneTitle": "Numeri di Telefono",
+      "phone": "<p>+971 50 108 0066</p>"
+    },
+    "zh": {
+      "addressTitle": "地点",
+      "address": "<p>15层，WeWork Hub71</p><p>Al Khatem塔，ADGM广场</p><p>阿布扎比，阿尔马里亚岛，阿拉伯联合酋长国</p>",
+      "emailTitle": "电子邮件地址",
+      "email": "<p>info@theuniverseye.com</p><p>contact@theuniverseye.com</p>",
+      "phoneTitle": "电话号码",
+      "phone": "<p>+971 50 108 0066</p>"
+    },
+    "ru": {
+      "addressTitle": "Местоположение",
+      "address": "<p>15-й этаж, WeWork Hub71</p><p>Башня Аль-Хатем, Площадь ADGM</p><p>Остров Аль-Марья, Абу-Даби, ОАЭ</p>",
+      "emailTitle": "Адрес электронной почты",
+      "email": "<p>info@theuniverseye.com</p><p>contact@theuniverseye.com</p>",
+      "phoneTitle": "Номера телефонов",
+      "phone": "<p>+971 50 108 0066</p>"
+    },
+    "ar": {
+      "addressTitle": "الموقع",
+      "address": "<p>الطابق 15، وي وورك هب71</p><p>برج الخاتم، ساحة ADGM</p><p>جزيرة المارية، أبوظبي، الإمارات العربية المتحدة</p>",
+      "emailTitle": "عنوان البريد الإلكتروني",
+      "email": "<p>info@theuniverseye.com</p><p>contact@theuniverseye.com</p>",
+      "phoneTitle": "أرقام الهاتف",
+      "phone": "<p>+971 50 108 0066</p>"
+    },
+    "addressicon": "https://theuniverseye.s3.me-central-1.amazonaws.com/uploads/addressiconImage-1752258644720-710325675.png",
+    "phoneicon": "https://theuniverseye.s3.me-central-1.amazonaws.com/uploads/phoneiconImage-1752258644720-651114482.png",
+    "emailicon": "https://theuniverseye.s3.me-central-1.amazonaws.com/uploads/emailiconImage-1752258644720-663372127.png"
+  },
+  "sectionFormSubject": [
+    {
+      "en": { "title": "Creating" },
+      "it": { "title": "Creazione" },
+      "zh": { "title": "创建" },
+      "ru": { "title": "Создание" },
+      "ar": { "title": "الإنشاء" },
+      "_id": "688b7435ab1ced9eade70bb6"
+    },
+    {
+      "en": { "title": "Buying" },
+      "it": { "title": "Acquisto" },
+      "zh": { "title": "购买" },
+      "ru": { "title": "Покупка" },
+      "ar": { "title": "الشراء" },
+      "_id": "688b7435ab1ced9eade70bb7"
+    },
+    {
+      "en": { "title": "Selling" },
+      "it": { "title": "Vendita" },
+      "zh": { "title": "出售" },
+      "ru": { "title": "Продажа" },
+      "ar": { "title": "البيع" },
+      "_id": "688b7435ab1ced9eade70bb8"
+    },
+    {
+      "en": { "title": "Partner" },
+      "it": { "title": "Partner" },
+      "zh": { "title": "合作伙伴" },
+      "ru": { "title": "Партнер" },
+      "ar": { "title": "شريك" },
+      "_id": "688b7435ab1ced9eade70bb9"
+    },
+    {
+      "en": { "title": "Developers" },
+      "it": { "title": "Sviluppatori" },
+      "zh": { "title": "开发者" },
+      "ru": { "title": "Разработчики" },
+      "ar": { "title": "المطورون" },
+      "_id": "688b7435ab1ced9eade70bba"
+    },
+    {
+      "en": { "title": "Getting Started" },
+      "it": { "title": "Iniziare" },
+      "zh": { "title": "开始使用" },
+      "ru": { "title": "Начало работы" },
+      "ar": { "title": "البدء" },
+      "_id": "688b7435ab1ced9eade70bbb"
+    }
+  ],
+  "sectionSeo": {
+    "en": {
+      "metaTitle": "Contact Us | The Universe Eye - Digital Marketplace",
+      "metaDescription": "The Universe Eye - Digital Marketplace"
+    },
+    "it": {
+      "metaTitle": "Contattaci | The Universe Eye - Mercato Digitale",
+      "metaDescription": "Entra in contatto con The Universe Eye per domande, collaborazioni o richieste di inserimento. Contattaci oggi per esplorare il futuro della proprietà digitale."
+    },
+    "zh": {
+      "metaTitle": "联系我们 | 宇宙之眼 - 数字市场",
+      "metaDescription": "与宇宙之眼联系，提出问题、合作想法或上架请求。今天联系我们，探索数字所有权的未来。"
+    },
+    "ru": {
+      "metaTitle": "Свяжитесь с нами | Глаз Вселенной - Цифровой Рынок",
+      "metaDescription": "Свяжитесь с Глазом Вселенной для вопросов, предложений о сотрудничестве или запросов на размещение. Обратитесь к нам сегодня, чтобы исследовать будущее цифровой собственности."
+    },
+    "ar": {
+      "metaTitle": "اتصل بنا | عين الكون - السوق الرقمية",
+      "metaDescription": "تواصل مع عين الكون للأسئلة، أفكار الشراكة، أو طلبات الإدراج. اتصل بنا اليوم لاستكشاف مستقبل الملكية الرقمية."
+    },
+    "linkCanonical": ""
+  },
+  "_id": "6849349da5141188ecd65077",
+  "createdAt": "2025-06-11T07:47:41.084Z",
+  "updatedAt": "2025-08-01T07:26:25.086Z",
+  "__v": 0
+}

@@ -1,0 +1,12 @@
+require("./aboutPageWorker");
+require("./generalDataWorker");
+require("./homePageWorker");
+require("./investorPageWorker");
+require("./solutionPageWorker");
+require("./solutionPostPageWorker");
+require("./technolgyPostPageWorker");
+require("./technolgyPageWorker");
+require("./termPolicyPageWorker");
+require("./blogPageWorker");
+require("./blogPostPageWorker");
+require("./contactPageWorker");

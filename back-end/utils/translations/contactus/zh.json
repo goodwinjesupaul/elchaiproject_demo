@@ -1,0 +1,58 @@
+{
+  "poster": {
+    "title": "联系我们",
+    "contentMain": "保持联系",
+    "contentDesc": "通过与我们先进的AI数据中心合作，解锁卓越的增长机会。",
+    "mainImage": "https://centeraivision.s3.eu-north-1.amazonaws.com/en/images/contactPoster.svg"
+  },
+  "form": {
+    "title": "联系我们",
+    "contentMain": "我们很乐意聆听您的意见。请填写此表格。",
+    "input": {
+      "name": {
+        "label": "姓名",
+        "placeholder": "输入您的姓名"
+      },
+      "email": {
+        "label": "邮箱",
+        "placeholder": "输入您的邮箱"
+      },
+      "phone": {
+        "label": "电话号码",
+        "placeholder": "输入您的电话"
+      },
+      "message": {
+        "label": "我们如何帮助您？",
+        "placeholder": "请简单介绍一下您的项目..."
+      }
+    },
+    "checkbox": "我已阅读并接受Quality Restoration的条款和条件以及隐私政策",
+    "button": "发送消息"
+  },
+  "socialContact": [
+    {
+      "title": "地址",
+      "desc": "8502 Preston Rd. Inglewood, Maine 98380",
+      "image": "https://centeraivision.s3.eu-north-1.amazonaws.com/en/images/contactUs/contact1.svg"
+    },
+    {
+      "title": "电话号码",
+      "desc": "(907) 555-0101",
+      "image": "https://centeraivision.s3.eu-north-1.amazonaws.com/en/images/contactUs/contact2.svg"
+    },
+    {
+      "title": "电子邮件地址",
+      "desc": "info@centeraivision.com",
+      "image": "https://centeraivision.s3.eu-north-1.amazonaws.com/en/images/contactUs/contact3.svg"
+    }
+  ],
+  "seo": {
+    "title": "Center AI Vision | 赋能下一代人工智能基础设施",
+    "metadescription": "Center AI Vision | 赋能下一代人工智能基础设施",
+    "linkcanonical": "https://www.centeraivision.com",
+    "metaogtitle": "Center AI Vision | 赋能下一代人工智能基础设施",
+    "metaogurl": "https://www.centeraivision.com",
+    "metaogdescription": "Center AI Vision | 赋能下一代人工智能基础设施",
+    "metaogimage": "https://www.centeraivision.com/zh/images/logo/mainLogo.svg"
+  }
+}

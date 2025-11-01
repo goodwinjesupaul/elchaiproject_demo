@@ -1,0 +1,113 @@
+{
+  "logoSection": {
+    "en": {
+      "description": "<p>Step into the Universe Eye—where digital meets tangible, and possibilities are limitless.</p>"
+    },
+    "it": {
+      "description": "<p>Entra in The Universe Eye, dove il digitale incontra il tangibile e le possibilità sono illimitate.</p>"
+    },
+    "zh": {
+      "description": "<p>踏入宇宙之眼——数字与现实交汇，可能性无限。</p>"
+    },
+    "ru": {
+      "description": "<p>Войдите в Глаз Вселенной — место, где цифровое встречается с осязаемым, а возможности безграничны.</p>"
+    },
+    "ar": {
+      "description": "<p>ادخل إلى عين الكون — حيث يلتقي الرقمي بالملموس، والإمكانيات لا حدود لها.</p>"
+    },
+    "image": "https://theuniverseye.s3.me-central-1.amazonaws.com/uploads/logoSectionimage-1752343557254-433847711.png"
+  },
+  "linkSection": {
+    "en": {
+      "Title1": "Quick Links",
+      "Title2": "Follow Us"
+    },
+    "it": {
+      "Title1": "Link Rapidi",
+      "Title2": "Seguici"
+    },
+    "zh": {
+      "Title1": "快速链接",
+      "Title2": "关注我们"
+    },
+    "ru": {
+      "Title1": "Быстрые ссылки",
+      "Title2": "Следите за нами"
+    },
+    "ar": {
+      "Title1": "روابط سريعة",
+      "Title2": "تابعنا"
+    }
+  },
+  "bottomSection": {
+    "en": {
+      "copyright": "<p>© 2025 The Universe Eye - All rights reserved</p>",
+      "privacyPolicyTitle": "Terms & Conditions",
+      "termsOfUseTitle": "Cookie & Privacy",
+      "privacyPolicylink": "#",
+      "termsOfUselink": "#"
+    },
+    "it": {
+      "copyright": "<p>© 2025 The Universe Eye - Tutti i diritti riservati</p>",
+      "privacyPolicyTitle": "Termini e Condizioni",
+      "termsOfUseTitle": "Cookie e Privacy",
+      "privacyPolicylink": "#",
+      "termsOfUselink": "#"
+    },
+    "zh": {
+      "copyright": "<p>© 2025 宇宙之眼 - 保留所有权利</p>",
+      "privacyPolicyTitle": "条款与条件",
+      "termsOfUseTitle": "Cookie和隐私",
+      "privacyPolicylink": "#",
+      "termsOfUselink": "#"
+    },
+    "ru": {
+      "copyright": "<p>© 2025 Глаз Вселенной - Все права защищены</p>",
+      "privacyPolicyTitle": "Условия и положения",
+      "termsOfUseTitle": "Политика в отношении файлов cookie и конфиденциальности",
+      "privacyPolicylink": "#",
+      "termsOfUselink": "#"
+    },
+    "ar": {
+      "copyright": "<p>© 2025 عين الكون - جميع الحقوق محفوظة</p>",
+      "privacyPolicyTitle": "الشروط والأحكام",
+      "termsOfUseTitle": "ملفات تعريف الارتباط والخصوصية",
+      "privacyPolicylink": "#",
+      "termsOfUselink": "#"
+    }
+  },
+  "letsGetLatestOurNFTupdate": {
+    "en": {
+      "smallHeading": "Let’s get latest Our NFT update",
+      "description": "<p>sign up to uor regular newsletter for news insight new product releases &amp; more</p>",
+      "inputplaceholder": "input email address",
+      "buttonTitle": "get in touch"
+    },
+    "it": {
+      "smallHeading": "Scopri gli ultimi aggiornamenti sui nostri NFT",
+      "description": "<p>iscriviti alla nostra newsletter regolare per notizie, approfondimenti, nuove uscite di prodotti e altro ancora</p>",
+      "inputplaceholder": "inserisci l'indirizzo email",
+      "buttonTitle": "contattaci"
+    },
+    "zh": {
+      "smallHeading": "获取我们最新的NFT更新",
+      "description": "<p>订阅我们的定期新闻简讯，获取新闻洞察、新产品发布等更多内容</p>",
+      "inputplaceholder": "输入电子邮件地址",
+      "buttonTitle": "联系我们"
+    },
+    "ru": {
+      "smallHeading": "Получайте последние обновления наших NFT",
+      "description": "<p>подпишитесь на нашу регулярную рассылку для получения новостей, аналитики, новых выпусков продуктов и многого другого</p>",
+      "inputplaceholder": "введите адрес электронной почты",
+      "buttonTitle": "свяжитесь с нами"
+    },
+    "ar": {
+      "smallHeading": "لنحصل على أحدث تحديثات NFT الخاصة بنا",
+      "description": "<p>اشترك في نشرتنا الإخبارية الدورية للحصول على الأخبار، والرؤى، وإصدارات المنتجات الجديدة والمزيد</p>",
+      "inputplaceholder": "أدخل عنوان البريد الإلكتروني",
+      "buttonTitle": "تواصل معنا"
+    }
+  },
+  "_id": "6872a3df0b8fff7374e7a918",
+  "__v": 0
+}

@@ -1,0 +1,52 @@
+{
+  "en": {
+    "home": "Home",
+    "aboutUs": "About Us",
+    "howitworks": "How It Works",
+    "exploremetaverse": "Explore Metaverse",
+    "explorenft": "Explore NFT",
+    "blog": "Blog",
+    "contactus": "Contact Us",
+    "logoPath": "https://centeraivision.s3.eu-north-1.amazonaws.com/uploads/centerai-logo.svg"
+  },
+  "it": {
+    "home": "Home",
+    "aboutUs": "Chi Siamo",
+    "howitworks": "Come Funziona",
+    "exploremetaverse": "Esplora il Metaverso",
+    "explorenft": "Esplora NFT",
+    "blog": "Blog",
+    "contactus": "Contattaci",
+    "logoPath": "https://centeraivision.s3.eu-north-1.amazonaws.com/uploads/centerai-logo.svg"
+  },
+  "zh": {
+    "home": "首页",
+    "aboutUs": "关于我们",
+    "howitworks": "工作原理",
+    "exploremetaverse": "探索元宇宙",
+    "explorenft": "探索 NFT",
+    "blog": "博客",
+    "contactus": "联系我们",
+    "logoPath": "https://centeraivision.s3.eu-north-1.amazonaws.com/uploads/centerai-logo.svg"
+  },
+  "ru": {
+    "home": "Главная",
+    "aboutUs": "О нас",
+    "howitworks": "Как это работает",
+    "exploremetaverse": "Исследовать метавселенную",
+    "explorenft": "Исследовать NFT",
+    "blog": "Блог",
+    "contactus": "Связаться с нами",
+    "logoPath": "https://centeraivision.s3.eu-north-1.amazonaws.com/uploads/centerai-logo.svg"
+  },
+  "ar": {
+    "home": "الرئيسية",
+    "aboutUs": "من نحن",
+    "howitworks": "كيف تعمل",
+    "exploremetaverse": "استكشاف الميتافيرس",
+    "explorenft": "استكشاف الرموز غير القابلة للاستبدال",
+    "blog": "المدونة",
+    "contactus": "اتصل بنا",
+    "logoPath": "https://centeraivision.s3.eu-north-1.amazonaws.com/uploads/centerai-logo.svg"
+  }
+}

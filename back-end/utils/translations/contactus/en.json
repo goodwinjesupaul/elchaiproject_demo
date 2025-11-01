@@ -1,0 +1,58 @@
+{
+  "poster": {
+    "title": "Contact Us",
+    "contentMain": "Get In Touch",
+    "contentDesc": "Unlock exceptional growth opportunities by partnering with our advanced AI data centers.",
+    "mainImage": "https://centeraivision.s3.eu-north-1.amazonaws.com/en/images/contactPoster.svg"
+  },
+  "form": {
+    "title": "Contact Us",
+    "contentMain": "We’d love to hear from you. Please fill out this form.",
+    "input": {
+      "name": {
+        "label": "Name",
+        "placeholder": "Enter your name"
+      },
+      "email": {
+        "label": "Email",
+        "placeholder": "Enter your email"
+      },
+      "phone": {
+        "label": "Phone number",
+        "placeholder": "Enter your phone"
+      },
+      "message": {
+        "label": "How can we help?",
+        "placeholder": "Tell us a little about the project..."
+      }
+    },
+    "checkbox": "I have read and accept Quality Restoration’s Terms & Conditions and Privacy Policy",
+    "button": "Send Message"
+  },
+  "socialContact": [
+    {
+      "title": "Address",
+      "desc": "8502 Preston Rd. Inglewood, Maine 98380",
+      "image": "https://centeraivision.s3.eu-north-1.amazonaws.com/en/images/contactUs/contact1.svg"
+    },
+    {
+      "title": "Phone Number",
+      "desc": "(907) 555-0101",
+      "image": "https://centeraivision.s3.eu-north-1.amazonaws.com/en/images/contactUs/contact2.svg"
+    },
+    {
+      "title": "Email Address",
+      "desc": "info@centeraivision.com",
+      "image": "https://centeraivision.s3.eu-north-1.amazonaws.com/en/images/contactUs/contact3.svg"
+    }
+  ],
+  "seo": {
+    "title": "Center AI Vision | Empowering the Next Generation of AI Infrastructure",
+    "metadescription": "Center AI Vision | Empowering the Next Generation of AI Infrastructure",
+    "linkcanonical": "https://www.centeraivision.com",
+    "metaogtitle": "Center AI Vision | Empowering the Next Generation of AI Infrastructure",
+    "metaogurl": "https://www.centeraivision.com",
+    "metaogdescription": "Center AI Vision | Empowering the Next Generation of AI Infrastructure",
+    "metaogimage": "https://www.centeraivision.comhttps://centeraivision.s3.eu-north-1.amazonaws.com/en/images/logo/mainLogo.svg"
+  }
+}

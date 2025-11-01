@@ -1,0 +1,557 @@
+<%- include('../layout/header.ejs') %>
+
+<body
+  id="kt_app_body"
+  data-kt-app-header-fixed="true"
+  data-kt-app-header-fixed-mobile="true"
+  data-kt-app-sidebar-enabled="true"
+  data-kt-app-sidebar-fixed="true"
+  data-kt-app-sidebar-hoverable="true"
+  data-kt-app-sidebar-push-toolbar="true"
+  data-kt-app-sidebar-push-footer="true"
+  data-kt-app-toolbar-enabled="true"
+  data-kt-app-aside-enabled="true"
+  data-kt-app-aside-fixed="true"
+  data-kt-app-aside-push-toolbar="true"
+  data-kt-app-aside-push-footer="true"
+  class="app-default"
+>
+  <div class="d-flex flex-column flex-root app-root" id="kt_app_root">
+    <div class="app-page flex-column flex-column-fluid" id="kt_app_page">
+      <%- include('../layout/navbar.ejs') %>
+      <div class="app-wrapper flex-column flex-row-fluid" id="kt_app_wrapper">
+        <%- include('../layout/sidebar.ejs') %>
+        <div class="app-main flex-column flex-row-fluid" id="kt_app_main">
+          <div class="d-flex flex-column flex-column-fluid">
+            <div id="kt_app_toolbar" class="app-toolbar pt-5">
+              <div
+                id="kt_app_toolbar_container"
+                class="app-container container-fluid d-flex align-items-stretch"
+              >
+                <div
+                  class="app-toolbar-wrapper d-flex flex-stack flex-wrap gap-4 w-100"
+                >
+                  <div class="page-title d-flex flex-column gap-1 me-3 mb-2">
+                    <ul
+                      class="breadcrumb breadcrumb-separatorless fw-semibold mb-6"
+                    >
+                      <li class="breadcrumb-item text-gray-700 fw-bold lh-1">
+                        <a href="/setting-seo" class="text-gray-500">
+                          <i
+                            class="ki-duotone ki-element-11 fs-1 text-gray-900"
+                          >
+                            <span class="path1"></span
+                            ><span class="path2"></span
+                            ><span class="path3"></span
+                            ><span class="path4"></span>
+                          </i>
+                        </a>
+                      </li>
+                      <li class="breadcrumb-item">
+                        <i
+                          class="ki-duotone ki-right fs-4 text-gray-700 mx-n1"
+                        ></i>
+                      </li>
+                      <li class="breadcrumb-item text-gray-900 fw-bold lh-1">
+                        SEO
+                      </li>
+                      <li class="breadcrumb-item">
+                        <i
+                          class="ki-duotone ki-right fs-4 text-gray-700 mx-n1"
+                        ></i>
+                      </li>
+                      <li class="breadcrumb-item text-gray-500 lh-1">
+                        Update SEO
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div id="kt_app_content" class="app-content flex-column-fluid">
+              <div
+                id="kt_app_content_container"
+                class="app-container container-fluid"
+              >
+                <div class="row">
+                  <% if(typeof message !== 'undefined'){ %>
+                  <div
+                    class="alert alert-success alert-dismissible"
+                    role="alert"
+                  >
+                    <%= message %>
+                    <button
+                      type="button"
+                      class="btn-close"
+                      data-bs-dismiss="alert"
+                      aria-label="Close"
+                    ></button>
+                  </div>
+                  <% } %> <% if(flash.error.length > 0){ %>
+                  <div
+                    class="alert alert-danger alert-dismissible"
+                    role="alert"
+                  >
+                    <%= flash.error %>
+                    <button
+                      type="button"
+                      class="btn-close"
+                      data-bs-dismiss="alert"
+                      aria-label="Close"
+                    ></button>
+                  </div>
+                  <% } %>
+
+                  <div class="col-md-12">
+                    <div class="card mb-5 mb-xl-10">
+                      <div class="card-header border-0">
+                        <div class="card-title m-0">
+                          <h3 class="fw-bold m-0">Update General SEO</h3>
+                        </div>
+                      </div>
+
+                      <form
+                      id="validateForm"
+                        class="form form-vertical"
+                        method="post"
+                        enctype="multipart/form-data"
+                      >
+                        <div class="card-body border-top p-9">
+                          <!-- Language Tabs -->
+                          <div class="mb-10">
+                            <label class="fs-5 fw-semibold mb-2"
+                              >Select Language</label
+                            >
+                            <nav>
+                              <ul
+                                class="nav nav-tabs mb-3 nav-fill"
+                                id="languageTabs"
+                              >
+                                <% languages.forEach((lang, i) => { %>
+                                <li class="nav-item">
+                                  <button
+                                    class="nav-link <%= i === 0 ? 'active' : '' %>"
+                                    data-bs-toggle="tab"
+                                    data-bs-target="#lang-<%= lang %>"
+                                    type="button"
+                                    role="tab"
+                                    aria-controls="lang-<%= lang %>"
+                                    aria-selected="<%= i === 0 ? 'true' : 'false' %>"
+                                  >
+                                    <%= lang.toUpperCase() %>
+                                  </button>
+                                </li>
+                                <% }) %>
+                              </ul>
+                            </nav>
+
+                            <div class="tab-content">
+                              <% languages.forEach((lang, i) => { %>
+                              <div
+                                class="tab-pane fade <%= i === 0 ? 'show active' : '' %>"
+                                id="lang-<%= lang %>"
+                                role="tabpanel"
+                              >
+                                <!-- Top Header Section -->
+                                <h4 class="fw-bold text-dark mb-5">
+                                  General SEO
+                                </h4>
+                               
+                                <div class="mb-5">
+                                  <label class="form-label fw-bold"
+                                    >Meta title (<%= lang.toUpperCase()
+                                    %>)</label
+                                  >
+                                    <textarea
+                                    name="generalSeo[<%= lang %>][title]"
+                                    class="form-control"
+                                    rows="8"
+                                    placeholder="Enter Meta title in <%= lang.toUpperCase() %>"
+                                  >
+<%=seoData?.generalSeo?.[lang]?.title || '' %></textarea
+                                  >
+                                  </textarea>
+                                </div>
+                                
+                               <div class="mb-5">
+                                  <label class="form-label fw-bold"
+                                    >Meta description (<%= lang.toUpperCase()
+                                    %>)</label
+                                  >
+                                    <textarea
+                                    name="generalSeo[<%= lang %>][metadescription]"
+                                    class="form-control"
+                                    rows="8"
+                                    placeholder="Enter Meta description in <%= lang.toUpperCase() %>"
+                                  >
+<%=seoData?.generalSeo?.[lang]?.metadescription || '' %></textarea
+                                  >
+                                  </textarea>
+                                </div>
+                                <div class="mb-5">
+                                  <label class="form-label fw-bold"
+                                    >Link Canonical (<%= lang.toUpperCase()
+                                    %>)</label
+                                  >
+                                    <textarea
+                                    name="generalSeo[<%= lang %>][linkcanonical]"
+                                    class="form-control"
+                                    rows="8"
+                                    placeholder="Enter Link Canonical in <%= lang.toUpperCase() %>"
+                                  >
+<%=seoData?.generalSeo?.[lang]?.linkcanonical || '' %></textarea
+                                  >
+                                  </textarea>
+                                </div>
+                                <div class="mb-5">
+                                  <label class="form-label fw-bold"
+                                    >Meta OG Title (<%= lang.toUpperCase()
+                                    %>)</label
+                                  >
+                                    <textarea
+                                    name="generalSeo[<%= lang %>][metaogtitle]"
+                                    class="form-control"
+                                    rows="8"
+                                    placeholder="Enter meta OG title in <%= lang.toUpperCase() %>"
+                                  >
+<%=seoData?.generalSeo?.[lang]?.metaogtitle || '' %></textarea
+                                  >
+                                  </textarea>
+                                </div>
+                              
+                                 <div class="mb-5">
+                                  <label class="form-label fw-bold"
+                                    >Meta OG Description (<%= lang.toUpperCase()
+                                    %>)</label
+                                  >
+                                    <textarea
+                                    name="generalSeo[<%= lang %>][metaogdescription]"
+                                    class="form-control"
+                                    rows="8"
+                                    placeholder="Enter meta OG Description in <%= lang.toUpperCase() %>"
+                                  >
+<%=seoData?.generalSeo?.[lang]?.metaogdescription || '' %></textarea
+                                  >
+                                  </textarea>
+                                </div>
+
+                                <% if(i === 0 ) { %>
+                                <h4 class="fw-bold text-dark mt-10 mb-5">
+                                  No Translatable Section
+                                </h4>
+
+                                <div class="row mb-10">
+                                  <label
+                                    class="col-lg-2 col-form-label fw-semibold fs-6 required"
+                                    >Meta OG Image</label
+                                  >
+                                  <div class="col-lg-10">
+                                    <div
+                                      class="image-input image-input-outline mb-3"
+                                      data-kt-image-input="true"
+                                      style="
+                                        background-image: url('assets/media/svg/files/blank-image.svg');
+                                      "
+                                    >
+                                      <div
+                                        class="image-input-wrapper w-150px h-150px"
+                                        style="
+                                          background-image: url('<%= seoData && seoData.metaogimage ? seoData.metaogimage : "" %>');
+                                        "
+                                      ></div>
+                                      <label
+                                        class="btn btn-icon btn-circle btn-active-color-primary w-25px h-25px bg-body shadow"
+                                        data-kt-image-input-action="change"
+                                      >
+                                        <i class="ki-duotone ki-pencil fs-7"
+                                          ><span class="path1"></span
+                                          ><span class="path2"></span
+                                        ></i>
+                                        <input
+                                          type="file"
+                                          name="metaogimage"
+                                          accept=".png, .jpg, .jpeg, .svg, .webp"
+                                        />
+                                        <input
+                                          type="hidden"
+                                          name="metaogimage_remove"
+                                        />
+                                      </label>
+                                      <span
+                                        class="btn btn-icon btn-circle btn-active-color-primary w-25px h-25px bg-body shadow"
+                                        data-kt-image-input-action="cancel"
+                                      >
+                                        <i class="ki-duotone ki-cross fs-2"
+                                          ><span class="path1"></span
+                                          ><span class="path2"></span
+                                        ></i>
+                                      </span>
+                                      <span
+                                        class="btn btn-icon btn-circle btn-active-color-primary w-25px h-25px bg-body shadow"
+                                        data-kt-image-input-action="remove"
+                                      >
+                                        <i class="ki-duotone ki-cross fs-2"
+                                          ><span class="path1"></span
+                                          ><span class="path2"></span
+                                        ></i>
+                                      </span>
+                                    </div>
+                                  </div>
+                                </div>
+                                <% } %>
+                                 <% if(i === 0 ) { %>
+                                <h4 class="fw-bold text-dark mt-10 mb-5">
+                                  Web Site Logo
+                                </h4>
+
+                                <div class="row mb-10">
+                                  <label
+                                    class="col-lg-2 col-form-label fw-semibold fs-6 required"
+                                    >Logo</label
+                                  >
+                                  <div class="col-lg-10">
+                                    <div
+                                      class="image-input image-input-outline mb-3"
+                                      data-kt-image-input="true"
+                                      style="
+                                        background-image: url('assets/media/svg/files/blank-image.svg');
+                                      "
+                                    >
+                                      <div
+                                        class="image-input-wrapper w-150px h-150px"
+                                        style="
+                                          background-image: url('<%= seoData && seoData.sitelogoimage ? seoData.sitelogoimage : "" %>');
+                                        "
+                                      ></div>
+                                      <label
+                                        class="btn btn-icon btn-circle btn-active-color-primary w-25px h-25px bg-body shadow"
+                                        data-kt-image-input-action="change"
+                                      >
+                                        <i class="ki-duotone ki-pencil fs-7"
+                                          ><span class="path1"></span
+                                          ><span class="path2"></span
+                                        ></i>
+                                        <input
+                                          type="file"
+                                          name="sitelogoimage"
+                                          accept=".png, .jpg, .jpeg, .svg, .webp"
+                                        />
+                                        <input
+                                          type="hidden"
+                                          name="sitelogoimage_remove"
+                                        />
+                                      </label>
+                                      <span
+                                        class="btn btn-icon btn-circle btn-active-color-primary w-25px h-25px bg-body shadow"
+                                        data-kt-image-input-action="cancel"
+                                      >
+                                        <i class="ki-duotone ki-cross fs-2"
+                                          ><span class="path1"></span
+                                          ><span class="path2"></span
+                                        ></i>
+                                      </span>
+                                      <span
+                                        class="btn btn-icon btn-circle btn-active-color-primary w-25px h-25px bg-body shadow"
+                                        data-kt-image-input-action="remove"
+                                      >
+                                        <i class="ki-duotone ki-cross fs-2"
+                                          ><span class="path1"></span
+                                          ><span class="path2"></span
+                                        ></i>
+                                      </span>
+                                    </div>
+                                  </div>
+                                </div>
+                                <h4 class="fw-bold text-dark mt-10 mb-5">
+                                  Web Site Favicon
+                                </h4>
+
+                                <div class="row mb-10">
+                                  <label
+                                    class="col-lg-2 col-form-label fw-semibold fs-6 required"
+                                    >Favicon</label
+                                  >
+                                  <div class="col-lg-10">
+                                    <div
+                                      class="image-input image-input-outline mb-3"
+                                      data-kt-image-input="true"
+                                      style="
+                                        background-image: url('assets/media/svg/files/blank-image.svg');
+                                      "
+                                    >
+                                      <div
+                                        class="image-input-wrapper w-150px h-150px"
+                                        style="
+                                          background-image: url('<%= seoData && seoData.sitefaviconimage ? seoData.sitefaviconimage : "" %>');
+                                        "
+                                      ></div>
+                                      <label
+                                        class="btn btn-icon btn-circle btn-active-color-primary w-25px h-25px bg-body shadow"
+                                        data-kt-image-input-action="change"
+                                      >
+                                        <i class="ki-duotone ki-pencil fs-7"
+                                          ><span class="path1"></span
+                                          ><span class="path2"></span
+                                        ></i>
+                                        <input
+                                          type="file"
+                                          name="sitefaviconimage"
+                                          accept=".png, .jpg, .jpeg, .svg, .webp"
+                                        />
+                                        <input
+                                          type="hidden"
+                                          name="sitefaviconimage_remove"
+                                        />
+                                      </label>
+                                      <span
+                                        class="btn btn-icon btn-circle btn-active-color-primary w-25px h-25px bg-body shadow"
+                                        data-kt-image-input-action="cancel"
+                                      >
+                                        <i class="ki-duotone ki-cross fs-2"
+                                          ><span class="path1"></span
+                                          ><span class="path2"></span
+                                        ></i>
+                                      </span>
+                                      <span
+                                        class="btn btn-icon btn-circle btn-active-color-primary w-25px h-25px bg-body shadow"
+                                        data-kt-image-input-action="remove"
+                                      >
+                                        <i class="ki-duotone ki-cross fs-2"
+                                          ><span class="path1"></span
+                                          ><span class="path2"></span
+                                        ></i>
+                                      </span>
+                                    </div>
+                                  </div>
+                                </div>
+                                <% } %>
+                              </div>
+                              <% }) %>
+                            </div>
+                          </div>
+                        </div>
+
+                        <div class="card-footer">
+                          <div class="col-12 d-flex justify-content-end">
+                            <button
+                            id="submitBtn"
+                              type="submit"
+                              onclick="submitAllQuillData()"
+                              class="btn btn-primary me-3 mb-1"
+                            >
+                              Save
+                            </button>
+                          </div>
+                        </div>
+                      </form>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div
+              id="kt_app_footer"
+              class="app-footer align-items-center justify-content-center justify-content-md-between flex-column flex-md-row py-3"
+            ></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+<script>
+    var flashSuccess = "<%= flash.success.length > 0 ? flash.success : '' %>";
+    var flashError = "<%= flash.error.length > 0 ? flash.error : '' %>";
+  </script>
+    <%- include('../layout/footer.ejs') %>
+  <!-- Quill Editor CSS & JS -->  
+  <script>
+     $(document).ready(function () {
+      $.validator.setDefaults({
+        ignore: [], // Important to validate hidden inputs (like those from Quill)
+      });
+      const validator = $("#validateForm").validate({
+        rules: {
+          "generalSeo[en][title]": {
+            required: true,
+          },
+          "generalSeo[en][metadescription]": {
+            required: true,
+          },
+         "generalSeo[en][metaogtitle]": {
+            required: true,
+          },
+          "generalSeo[en][metaogdescription]": {
+            required: true,
+          },
+        },
+        submitHandler: function (form) {
+          updateHiddenInputs(); // Your function if needed
+          form.submit();
+        },
+      });
+      // ✅ Submit button click handler
+      $("#submitBtn").click(function () {
+        // ✅ Force validate all fields
+        if ($("#validateForm").valid()) {
+          $("#validateForm").submit();
+        }
+      });
+    });
+    document.addEventListener("DOMContentLoaded", function () {
+      const languages = ["en", "it", "zh", "ru", "ar"];
+      const editors = [];
+
+      // Initialize all Quill editors
+      function initializeEditors() {
+        // Section One Editors
+        languages.forEach((lang) => {
+          const editorId = `firstSectionEditor_${lang}`;
+          const inputId = `firstSectionDescription_${lang}`;
+          const quill = new Quill(`#${editorId}`, {
+            theme: "snow",
+            modules: {
+              toolbar: [
+                ["bold", "italic", "underline"],
+                ["link"],
+                ["clean"],
+              ],
+            },
+          });
+          editors.push({ quill, inputId });
+        });
+       }
+
+       // Update hidden inputs before form submission
+      function updateHiddenInputs() {
+        editors.forEach((editor) => {
+          let html = editor.quill.root.innerHTML.trim();
+          // Normalize empty value
+          if (html === "<p><br></p>" || html === "<p><br></p>\n") {
+            html = ""; // Treat as empty
+          }
+          document.getElementById(editor.inputId).value = html;
+        });
+        return true; // Continue with form submission
+      }
+
+      // Initialize editors
+      initializeEditors();
+
+      // Handle form submission
+      document.querySelector("form").addEventListener("submit", function (e) {
+        if (!updateHiddenInputs()) {
+          e.preventDefault();
+        }
+      });
+
+      // Also update on button click (as fallback)
+      // window.submitAllQuillData = function () {
+      //   updateHiddenInputs();
+      //   document.querySelector("form").submit();
+      // };
+    });
+  </script>
+ 
+
+</body>

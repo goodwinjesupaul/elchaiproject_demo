@@ -1,0 +1,320 @@
+{
+  "sectionPoster": {
+    "en": {
+      "smallHeading": "About The Universe Eye",
+      "bigHeading": "Reimagining Ownership in a Borderless World",
+      "description": "<p>The Universe Eye is a next-generation digital marketplace revolutionizing how people invest in real-world assets. We connect global investors to tokenized ownership opportunities in real estate, AI infrastructure, wellness, automotive, and more leveraging blockchain, NFTs, and immersive metaverse technologies.</p><p><br></p><p>Supported by regulatory compliance and enterprise-grade security, we’re creating a borderless ecosystem where virtual access unlocks tangible real-world value.</p>"
+    },
+    "it": {
+      "smallHeading": "Informazioni su The Universe Eye",
+      "bigHeading": "Reimmaginare la Proprietà in un Mondo senza Confini",
+      "description": "<p>The Universe Eye è un mercato digitale di nuova generazione che rivoluziona il modo in cui le persone investono in asset del mondo reale. Colleghiamo investitori globali a opportunità di proprietà tokenizzate in immobili, infrastrutture AI, benessere, automotive e altro ancora, sfruttando blockchain, NFT e tecnologie immersive del metaverso.</p><p><br></p><p>Supportati da conformità normativa e sicurezza di livello aziendale, stiamo creando un ecosistema senza confini dove l'accesso virtuale sblocca un valore tangibile nel mondo reale.</p>"
+    },
+    "zh": {
+      "smallHeading": "关于宇宙之眼",
+      "bigHeading": "在无国界世界中重新构想所有权",
+      "description": "<p>宇宙之眼是一个下一代数字市场，正在革命性地改变人们投资现实世界资产的方式。我们将全球投资者与房地产、人工智能基础设施、健康、汽车等领域的代币化所有权机会连接起来，利用区块链、NFT和沉浸式元宇宙技术。</p><p><br></p><p>在监管合规性和企业级安全性的支持下，我们正在创建一个无国界的生态系统，虚拟访问可解锁现实世界的有形价值。</p>"
+    },
+    "ru": {
+      "smallHeading": "О Глазе Вселенной",
+      "bigHeading": "Переосмысление владения в мире без границ",
+      "description": "<p>Глаз Вселенной — это цифровой рынок нового поколения, который радикально меняет подход к инвестициям в реальные активы. Мы соединяем глобальных инвесторов с возможностями токенизированного владения в недвижимости, инфраструктуре ИИ, велнесе, автомобилях и других областях, используя блокчейн, NFT и иммерсивные технологии метавселенной.</p><p><br></p><p>При поддержке соблюдения нормативных требований и безопасности корпоративного уровня мы создаем экосистему без границ, где виртуальный доступ открывает реальную ценность в физическом мире.</p>"
+    },
+    "ar": {
+      "smallHeading": "حول عين الكون",
+      "bigHeading": "إعادة تصور الملكية في عالم بلا حدود",
+      "description": "<p>عين الكون هي سوق رقمي من الجيل القادم يُحدث ثورة في كيفية استثمار الناس في الأصول الواقعية. نحن نربط المستثمرين العالميين بفرص الملكية المُرمّزة في العقارات، البنية التحتية للذكاء الاصطناعي، العافية، السيارات وغيرها، مستفيدين من تقنيات البلوك تشين، NFTs، وتقنيات الميتافيرس الغامرة.</p><p><br></p><p>بدعم من الامتثال التنظيمي والأمان على مستوى المؤسسات، نحن نخلق نظامًا بيئيًا بلا حدود حيث يفتح الوصول الافتراضي قيمة ملموسة في العالم الحقيقي.</p>"
+    }
+  },
+  "sectionWhoWeAre": {
+    "en": {
+      "smallHeading": "Who We Are",
+      "bigHeading": "Where Blockchain Meets Real-World Value",
+      "description": "<p>The Universe Eye is a digital-first asset marketplace enabling users to invest in real-world infrastructure through NFT-based ownership. From real estate and AI data centers to mining, wellness, and automotive assets, we bridge digital access with physical value.</p><p><br></p><p>Built on blockchain, backed by compliance, and brought to life in the metaverse, we’re transforming how the world owns, trades, and experiences high-value assets.</p>"
+    },
+    "it": {
+      "smallHeading": "Chi Siamo",
+      "bigHeading": "Dove la Blockchain Incontra il Valore del Mondo Reale",
+      "description": "<p>The Universe Eye è un mercato di asset digitale che consente agli utenti di investire in infrastrutture del mondo reale attraverso la proprietà basata su NFT. Da immobili e centri dati AI a miniere, benessere e asset automobilistici, colleghiamo l'accesso digitale con il valore fisico.</p><p><br></p><p>Costruito su blockchain, supportato dalla conformità e portato in vita nel metaverso, stiamo trasformando il modo in cui il mondo possiede, scambia e vive asset di alto valore.</p>"
+    },
+    "zh": {
+      "smallHeading": "我们是谁",
+      "bigHeading": "区块链与现实世界价值的交汇处",
+      "description": "<p>宇宙之眼是一个以数字为先的资产市场，使用户能够通过基于NFT的所有权投资于现实世界的基础设施。从房地产和人工智能数据中心到采矿、健康和汽车资产，我们将数字访问与物理价值连接起来。</p><p><br></p><p>基于区块链构建，受到合规性支持，并在元宇宙中焕发生机，我们正在改变全球拥有、交易和体验高价值资产的方式。</p>"
+    },
+    "ru": {
+      "smallHeading": "Кто мы такие",
+      "bigHeading": "Где блокчейн встречается с реальной ценностью",
+      "description": "<p>Глаз Вселенной — это цифровой рынок активов, позволяющий пользователям инвестировать в реальную инфраструктуру через владение на основе NFT. От недвижимости и центров данных ИИ до добычи, велнеса и автомобильных активов, мы связываем цифровой доступ с физической ценностью.</p><p><br></p><p>Созданный на блокчейне, поддерживаемый соблюдением нормативов и воплощенный в метавселенной, мы трансформируем то, как мир владеет, торгует и взаимодействует с высокодоходными активами.</p>"
+    },
+    "ar": {
+      "smallHeading": "من نحن",
+      "bigHeading": "حيث تلتقي البلوك تشين بالقيمة الواقعية",
+      "description": "<p>عين الكون هي سوق أصول رقمية تُمكّن المستخدمين من الاستثمار في البنية التحتية الواقعية من خلال الملكية القائمة على NFT. من العقارات ومراكز بيانات الذكاء الاصطناعي إلى التعدين، العافية، وأصول السيارات، نحن نربط الوصول الرقمي بالقيمة المادية.</p><p><br></p><p>مبنية على البلوك تشين، مدعومة بالامتثال، ومُجسدة في الميتافيرس، نحن نُغيّر طريقة امتلاك العالم، تداوله، وتجربته للأصول عالية القيمة.</p>"
+    },
+    "image": "https://theuniverseye.s3.me-central-1.amazonaws.com/uploads/sectionWhoWeAreImage-1753795808235-379076887.jpg"
+  },
+  "sectionOurEdge": {
+    "en": {
+      "smallHeading": "Our Edge",
+      "bigHeading": "The Universe Eye Advantage",
+      "steps": [
+        {
+          "title": "01.",
+          "description": "<p>Abu Dhabi-based with global ambitions</p>"
+        },
+        {
+          "title": "02.",
+          "description": "<p>Real assets, real value, digital control</p>"
+        },
+        {
+          "title": "03.",
+          "description": "<p>Future-ready Metaverse integrations</p>"
+        }
+      ]
+    },
+    "it": {
+      "smallHeading": "Il Nostro Vantaggio",
+      "bigHeading": "Il Vantaggio di The Universe Eye",
+      "steps": [
+        {
+          "title": "01.",
+          "description": "<p>Con sede ad Abu Dhabi con ambizioni globali</p>"
+        },
+        {
+          "title": "02.",
+          "description": "<p>Asset reali, valore reale, controllo digitale</p>"
+        },
+        {
+          "title": "03.",
+          "description": "<p>Integrazioni Metaverso pronte per il futuro</p>"
+        }
+      ]
+    },
+    "zh": {
+      "smallHeading": "我们的优势",
+      "bigHeading": "宇宙之眼的优势",
+      "steps": [
+        {
+          "title": "01.",
+          "description": "<p>总部位于阿布扎比，拥有全球雄心</p>"
+        },
+        {
+          "title": "02.",
+          "description": "<p>真实资产，真实价值，数字控制</p>"
+        },
+        {
+          "title": "03.",
+          "description": "<p>面向未来的元宇宙整合</p>"
+        }
+      ]
+    },
+    "ru": {
+      "smallHeading": "Наше преимущество",
+      "bigHeading": "Преимущество Глаза Вселенной",
+      "steps": [
+        {
+          "title": "01.",
+          "description": "<p>Базируется в Абу-Даби с глобальными амбициями</p>"
+        },
+        {
+          "title": "02.",
+          "description": "<p>Реальные активы, реальная ценность, цифровой контроль</p>"
+        },
+        {
+          "title": "03.",
+          "description": "<p>Интеграции с метавселенной, готовые к будущему</p>"
+        }
+      ]
+    },
+    "ar": {
+      "smallHeading": "ميزتنا",
+      "bigHeading": "ميزة عين الكون",
+      "steps": [
+        {
+          "title": "01.",
+          "description": "<p>مقرها أبوظبي مع طموحات عالمية</p>"
+        },
+        {
+          "title": "02.",
+          "description": "<p>أصول حقيقية، قيمة حقيقية، تحكم رقمي</p>"
+        },
+        {
+          "title": "03.",
+          "description": "<p>تكاملات الميتافيرس الجاهزة للمستقبل</p>"
+        }
+      ]
+    }
+  },
+  "sectionOurVision": {
+    "en": {
+      "smallHeading": "Our Vision",
+      "bigHeading": "Defining the Future of Tangible Investments",
+      "description": "<p>To lead the evolution of digital marketplaces by transforming how humans interact with, own, and experience assets globally.</p>",
+      "buttonTitle1": "Explore the Marketplace",
+      "buttonLink1": "https://theuniverseye.com/explore-metaverse",
+      "buttonTitle2": "How It Works ",
+      "buttonLink2": "https://theuniverseye.com/how-it-works"
+    },
+    "it": {
+      "smallHeading": "La Nostra Visione",
+      "bigHeading": "Definire il Futuro degli Investimenti Tangibili",
+      "description": "<p>Guidare l'evoluzione dei mercati digitali trasformando il modo in cui gli esseri umani interagiscono, possiedono e vivono gli asset a livello globale.</p>",
+      "buttonTitle1": "Esplora il Mercato",
+      "buttonLink1": "https://theuniverseye.com/explore-metaverse",
+      "buttonTitle2": "Come Funziona",
+      "buttonLink2": "https://theuniverseye.com/how-it-works"
+    },
+    "zh": {
+      "smallHeading": "我们的愿景",
+      "bigHeading": "定义有形投资的未来",
+      "description": "<p>通过改变人类在全球范围内与资产的互动、拥有和体验方式，引领数字市场的演变。</p>",
+      "buttonTitle1": "探索市场",
+      "buttonLink1": "https://theuniverseye.com/explore-metaverse",
+      "buttonTitle2": "工作原理",
+      "buttonLink2": "https://theuniverseye.com/how-it-works"
+    },
+    "ru": {
+      "smallHeading": "Наше видение",
+      "bigHeading": "Определение будущего осязаемых инвестиций",
+      "description": "<p>Возглавить эволюцию цифровых рынков, трансформируя то, как люди взаимодействуют с активами, владеют ими и переживают их по всему миру.</p>",
+      "buttonTitle1": "Исследуйте рынок",
+      "buttonLink1": "https://theuniverseye.com/explore-metaverse",
+      "buttonTitle2": "Как это работает",
+      "buttonLink2": "https://theuniverseye.com/how-it-works"
+    },
+    "ar": {
+      "smallHeading": "رؤيتنا",
+      "bigHeading": "تحديد مستقبل الاستثمارات الملموسة",
+      "description": "<p>قيادة تطور الأسواق الرقمية من خلال تغيير طريقة تفاعل البشر مع الأصول، امتلاكها، وتجربتها على مستوى العالم.</p>",
+      "buttonTitle1": "استكشف السوق",
+      "buttonLink1": "https://theuniverseye.com/explore-metaverse",
+      "buttonTitle2": "كيف يعمل",
+      "buttonLink2": "https://theuniverseye.com/how-it-works"
+    },
+    "image": "https://theuniverseye.s3.me-central-1.amazonaws.com/uploads/sectionOurVisionImage-1753796049529-457731518.jpg"
+  },
+  "sectionOurValues": {
+    "en": {
+      "smallHeading": "Our Values",
+      "bigHeading": "The Principles Powering Our Platform",
+      "steps": [
+        { "title": "01.", "description": "<p>Trust Through Transparency</p>" },
+        { "title": "02.", "description": "<p>Innovation With Purpose</p>" },
+        { "title": "03.", "description": "<p>Secure, Ethical Investing</p>" }
+      ]
+    },
+    "it": {
+      "smallHeading": "I Nostri Valori",
+      "bigHeading": "I Principi che Alimentano la Nostra Piattaforma",
+      "steps": [
+        {
+          "title": "01.",
+          "description": "<p>Fiducia attraverso la Trasparenza</p>"
+        },
+        { "title": "02.", "description": "<p>Innovazione con Scopo</p>" },
+        { "title": "03.", "description": "<p>Investimenti Sicuri ed Etici</p>" }
+      ]
+    },
+    "zh": {
+      "smallHeading": "我们的价值观",
+      "bigHeading": "驱动我们平台的原则",
+      "steps": [
+        { "title": "01.", "description": "<p>通过透明建立信任</p>" },
+        { "title": "02.", "description": "<p>有目的的创新</p>" },
+        { "title": "03.", "description": "<p>安全、道德的投资</p>" }
+      ]
+    },
+    "ru": {
+      "smallHeading": "Наши ценности",
+      "bigHeading": "Принципы, питающие нашу платформу",
+      "steps": [
+        { "title": "01.", "description": "<p>Доверие через прозрачность</p>" },
+        { "title": "02.", "description": "<p>Инновации с целью</p>" },
+        {
+          "title": "03.",
+          "description": "<p>Безопасные и этичные инвестиции</p>"
+        }
+      ]
+    },
+    "ar": {
+      "smallHeading": "قيمنا",
+      "bigHeading": "المبادئ التي تدعم منصتنا",
+      "steps": [
+        { "title": "01.", "description": "<p>الثقة من خلال الشفافية</p>" },
+        { "title": "02.", "description": "<p>الابتكار بغرض</p>" },
+        { "title": "03.", "description": "<p>استثمارات آمنة وأخلاقية</p>" }
+      ]
+    }
+  },
+  "sectionFooter": {
+    "en": {
+      "bigHeading": "Ready to Explore the Future of Ownership?",
+      "description": "<p>Step into the Universe Eye—where digital meets tangible, and possibilities are limitless.</p>",
+      "buttonTitle1": "Enter the Metaverse",
+      "buttonLink1": "https://theuniverseye.com/explore-metaverse",
+      "buttonTitle2": "Contact Our Team",
+      "buttonLink2": "https://theuniverseye.com/contact-us"
+    },
+    "it": {
+      "bigHeading": "Pronto a Esplorare il Futuro della Proprietà?",
+      "description": "<p>Entra in The Universe Eye—dove il digitale incontra il tangibile e le possibilità sono illimitate.</p>",
+      "buttonTitle1": "Entra nel Metaverso",
+      "buttonLink1": "https://theuniverseye.com/explore-metaverse",
+      "buttonTitle2": "Contatta il Nostro Team",
+      "buttonLink2": "https://theuniverseye.com/contact-us"
+    },
+    "zh": {
+      "bigHeading": "准备探索所有权的未来？",
+      "description": "<p>踏入宇宙之眼——数字与实体交汇，可能性无限。</p>",
+      "buttonTitle1": "进入元宇宙",
+      "buttonLink1": "https://theuniverseye.com/explore-metaverse",
+      "buttonTitle2": "联系我们的团队",
+      "buttonLink2": "https://theuniverseye.com/contact-us"
+    },
+    "ru": {
+      "bigHeading": "Готовы исследовать будущее владения?",
+      "description": "<p>Войдите в Глаз Вселенной — где цифровое встречается с осязаемым, а возможности безграничны.</p>",
+      "buttonTitle1": "Войдите в Метавселенную",
+      "buttonLink1": "https://theuniverseye.com/explore-metaverse",
+      "buttonTitle2": "Свяжитесь с нашей командой",
+      "buttonLink2": "https://theuniverseye.com/contact-us"
+    },
+    "ar": {
+      "bigHeading": "هل أنت مستعد لاستكشاف مستقبل الملكية؟",
+      "description": "<p>ادخل إلى عين الكون—حيث يلتقي الرقمي بالمادي، والإمكانيات لا حدود لها.</p>",
+      "buttonTitle1": "ادخل إلى الميتافيرس",
+      "buttonLink1": "https://theuniverseye.com/explore-metaverse",
+      "buttonTitle2": "تواصل مع فريقنا",
+      "buttonLink2": "https://theuniverseye.com/contact-us"
+    },
+    "image": "https://theuniverseye.s3.me-central-1.amazonaws.com/uploads/sectionFooterImage-1752171451131-762099597.png"
+  },
+  "sectionSeo": {
+    "en": {
+      "metaTitle": "About | The Universe Eye",
+      "metaDescription": "About | The Universe Eye"
+    },
+    "it": {
+      "metaTitle": "Informazioni | The Universe Eye",
+      "metaDescription": "Informazioni | The Universe Eye"
+    },
+    "zh": {
+      "metaTitle": "关于 | 宇宙之眼",
+      "metaDescription": "关于 | 宇宙之眼"
+    },
+    "ru": {
+      "metaTitle": "О нас | Глаз Вселенной",
+      "metaDescription": "О нас | Глаз Вселенной"
+    },
+    "ar": {
+      "metaTitle": "حول | عين الكون",
+      "metaDescription": "حول | عين الكون"
+    },
+    "linkCanonical": ""
+  },
+  "_id": "686fffdd0b8fff7374e7a915",
+  "__v": 0,
+  "createdAt": "2025-07-10T18:01:01.714Z",
+  "updatedAt": "2025-08-01T07:26:25.050Z"
+}

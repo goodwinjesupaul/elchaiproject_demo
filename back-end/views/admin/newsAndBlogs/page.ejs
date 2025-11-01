@@ -1,0 +1,517 @@
+<%- include('../layout/header.ejs') %>
+
+<body
+  id="kt_app_body"
+  data-kt-app-header-fixed="true"
+  data-kt-app-header-fixed-mobile="true"
+  data-kt-app-sidebar-enabled="true"
+  data-kt-app-sidebar-fixed="true"
+  data-kt-app-sidebar-hoverable="true"
+  data-kt-app-sidebar-push-toolbar="true"
+  data-kt-app-sidebar-push-footer="true"
+  data-kt-app-toolbar-enabled="true"
+  data-kt-app-aside-enabled="true"
+  data-kt-app-aside-fixed="true"
+  data-kt-app-aside-push-toolbar="true"
+  data-kt-app-aside-push-footer="true"
+  class="app-default"
+>
+  <div class="d-flex flex-column flex-root app-root" id="kt_app_root">
+    <div class="app-page flex-column flex-column-fluid" id="kt_app_page">
+      <%- include('../layout/navbar.ejs') %>
+      <div class="app-wrapper flex-column flex-row-fluid" id="kt_app_wrapper">
+        <%- include('../layout/sidebar.ejs') %>
+        <div class="app-main flex-column flex-row-fluid" id="kt_app_main">
+          <div class="d-flex flex-column flex-column-fluid">
+            <div id="kt_app_toolbar" class="app-toolbar pt-5">
+              <div
+                class="app-container container-fluid d-flex align-items-stretch"
+              >
+                <div
+                  class="app-toolbar-wrapper d-flex flex-stack flex-wrap gap-4 w-100"
+                >
+                  <div class="page-title d-flex flex-column gap-1 me-3 mb-2">
+                    <ul
+                      class="breadcrumb breadcrumb-separatorless fw-semibold mb-6"
+                    >
+                      <li class="breadcrumb-item text-gray-700 fw-bold lh-1">
+                        <a href="#" class="text-gray-500">
+                          <i
+                            class="ki-duotone ki-element-11 fs-1 text-gray-900"
+                          >
+                            <span class="path1"></span>
+                            <span class="path2"></span>
+                            <span class="path3"></span>
+                            <span class="path4"></span>
+                          </i>
+                        </a>
+                      </li>
+                      <li class="breadcrumb-item">
+                        <i
+                          class="ki-duotone ki-right fs-4 text-gray-700 mx-n1"
+                        ></i>
+                      </li>
+                      <li class="breadcrumb-item text-gray-900 fw-bold lh-1">
+                        Pages
+                      </li>
+                      <li class="breadcrumb-item">
+                        <i
+                          class="ki-duotone ki-right fs-4 text-gray-700 mx-n1"
+                        ></i>
+                      </li>
+                      <li class="breadcrumb-item text-gray-500 lh-1">
+                        Edit News & Blogs
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div id="kt_app_content" class="app-content flex-column-fluid">
+              <div
+                id="kt_app_content_container"
+                class="app-container container-fluid"
+              >
+                <div class="row">
+                  <% if(typeof message !== 'undefined'){ %>
+                  <div
+                    class="alert alert-success alert-dismissible"
+                    role="alert"
+                  >
+                    <%= message %>
+                    <button
+                      type="button"
+                      class="btn-close"
+                      data-bs-dismiss="alert"
+                      aria-label="Close"
+                    ></button>
+                  </div>
+                  <% } %> <% if(flash.error.length > 0){ %>
+                  <div
+                    class="alert alert-danger alert-dismissible"
+                    role="alert"
+                  >
+                    <%= flash.error %>
+                    <button
+                      type="button"
+                      class="btn-close"
+                      data-bs-dismiss="alert"
+                      aria-label="Close"
+                    ></button>
+                  </div>
+                  <% } %>
+
+                  <div class="col-md-12">
+                    <div class="card mb-5 mb-xl-10">
+                      <div class="card-header border-0">
+                        <div class="card-title m-0">
+                          <h3 class="fw-bold m-0">Edit News & Blogs Page</h3>
+                        </div>
+                      </div>
+                      <form
+                        id="validateForm"
+                        class="form form-vertical"
+                        method="post"
+                        enctype="multipart/form-data"
+                      >
+                        <div class="card-body border-top p-9">
+                          <!-- Language Tabs -->
+                          <div class="mb-10">
+                            <label class="fs-5 fw-semibold mb-2"
+                              >Select Language</label
+                            >
+                            <nav>
+                              <ul
+                                class="nav nav-tabs mb-3 nav-fill"
+                                id="languageTabs"
+                              >
+                                <% languages.forEach((lang, i) => { %>
+                                <li class="nav-item">
+                                  <button
+                                    class="nav-link <%= i === 0 ? 'active' : '' %>"
+                                    data-bs-toggle="tab"
+                                    data-bs-target="#lang-<%= lang %>"
+                                    type="button"
+                                    role="tab"
+                                    aria-controls="lang-<%= lang %>"
+                                    aria-selected="<%= i === 0 ? 'true' : 'false' %>"
+                                  >
+                                    <%= lang.toUpperCase() %>
+                                  </button>
+                                </li>
+                                <% }) %>
+                              </ul>
+                            </nav>
+
+                            <div class="tab-content">
+                              <% languages.forEach((lang, i) => { %>
+                              <div
+                                class="tab-pane fade <%= i === 0 ? 'show active' : '' %>"
+                                id="lang-<%= lang %>"
+                                role="tabpanel"
+                              >
+                                <!-- Top Header Section -->
+                                <h4 class="fw-bold text-dark mb-5">
+                                  Top Header Section
+                                </h4>
+                                <!-- For Section One -->
+                                <div class="mb-5">
+                                  <label class="form-label fw-bold"
+                                    >Small Heading (<%= lang.toUpperCase()
+                                    %>)</label
+                                  >
+                                  <input
+                                    type="text"
+                                    name="topHeader[<%= lang %>][smallHeading]"
+                                    class="form-control"
+                                    value="<%= newsBlogs?.topHeader?.[lang]?.smallHeading || '' %>"
+                                  />
+                                </div>
+
+                                <div class="mb-5">
+                                  <label class="form-label fw-bold"
+                                    >Big Heading (<%= lang.toUpperCase()
+                                    %>)</label
+                                  >
+                                  <input
+                                    type="text"
+                                    name="topHeader[<%= lang %>][bigHeading]"
+                                    class="form-control"
+                                    value="<%= newsBlogs?.topHeader?.[lang]?.bigHeading || '' %>"
+                                  />
+                                </div>
+
+                                <div class="mb-5">
+                                  <label class="form-label fw-bold"
+                                    >Search Button Title (<%= lang.toUpperCase()
+                                    %>)</label
+                                  >
+                                  <input
+                                    type="text"
+                                    name="topHeader[<%= lang %>][buttonTitle]"
+                                    class="form-control"
+                                    value="<%= newsBlogs?.topHeader?.[lang]?.buttonTitle || '' %>"
+                                  />
+                                </div>
+                                <div class="mb-5">
+                                  <label class="form-label fw-bold"
+                                    >Search Placeholder Title (<%=
+                                    lang.toUpperCase() %>)</label
+                                  >
+                                  <input
+                                    type="text"
+                                    name="topHeader[<%= lang %>][placeholderTitle]"
+                                    class="form-control"
+                                    value="<%= newsBlogs?.topHeader?.[lang]?.placeholderTitle || '' %>"
+                                  />
+                                </div>
+                                <h4 class="fw-bold text-dark mb-5">
+                                  News Carousel
+                                </h4>
+                                <!-- For Section One -->
+                                <div class="mb-5">
+                                  <label class="form-label fw-bold"
+                                    >Small Heading (<%= lang.toUpperCase()
+                                    %>)</label
+                                  >
+                                  <input
+                                    type="text"
+                                    name="newsHeading[<%= lang %>][smallHeading]"
+                                    class="form-control"
+                                    value="<%= newsBlogs?.newsHeading?.[lang]?.smallHeading || '' %>"
+                                  />
+                                </div>
+
+                                <div class="mb-5">
+                                  <label class="form-label fw-bold"
+                                    >Page Big Heading (<%= lang.toUpperCase()
+                                    %>)</label
+                                  >
+                                  <input
+                                    type="text"
+                                    name="newsHeading[<%= lang %>][bigHeading]"
+                                    class="form-control"
+                                    value="<%= newsBlogs?.newsHeading?.[lang]?.bigHeading || '' %>"
+                                  />
+                                </div>
+                                <div class="mb-5">
+                                  <label class="form-label fw-bold"
+                                    >Description (<%= lang.toUpperCase()
+                                    %>)</label
+                                  >
+
+                                  <!-- Hidden input to store the HTML content from Quill -->
+                                  <input
+                                    type="hidden"
+                                    name="newsHeading[<%= lang %>][description]"
+                                    id="newsHeadingDescription_<%= lang %>[description]"
+                                  />
+
+                                  <!-- Quill editor container -->
+                                  <div
+                                    id="newsHeadingEditor_<%= lang %>"
+                                    class="quill-editor"
+                                  >
+                                    <%-
+                                    newsBlogs?.newsHeading?.[lang]?.description
+                                    ||'' %>
+                                  </div>
+                                </div>
+                                <h4 class="fw-bold text-dark mb-5">
+                                  Page Heading
+                                </h4>
+                                <!-- For Section One -->
+                                <div class="mb-5">
+                                  <label class="form-label fw-bold"
+                                    >Page Small Heading (<%= lang.toUpperCase()
+                                    %>)</label
+                                  >
+                                  <input
+                                    type="text"
+                                    name="pageHeading[<%= lang %>][smallHeading]"
+                                    class="form-control"
+                                    value="<%= newsBlogs?.pageHeading?.[lang]?.smallHeading || '' %>"
+                                  />
+                                </div>
+
+                                <div class="mb-5">
+                                  <label class="form-label fw-bold"
+                                    >Page Big Heading (<%= lang.toUpperCase()
+                                    %>)</label
+                                  >
+                                  <input
+                                    type="text"
+                                    name="pageHeading[<%= lang %>][bigHeading]"
+                                    class="form-control"
+                                    value="<%= newsBlogs?.pageHeading?.[lang]?.bigHeading || '' %>"
+                                  />
+                                </div>
+
+                                <!--  Seo Section -->
+
+                                <div class="mb-10">
+                                  <h4
+                                    class="text-dark fw-bold border-bottom pb-2 mb-4"
+                                  >
+                                    Seo Section
+                                  </h4>
+                                  <div class="mb-5">
+                                    <label class="form-label fw-bold"
+                                      >Meta Title (<%= lang.toUpperCase()
+                                      %>)</label
+                                    >
+                                    <input
+                                      type="text"
+                                      name="metaTitle[<%= lang %>]"
+                                      id="metaTitle"
+                                      value="<%=newsBlogs?.sectionSeo?.[lang]?.metaTitle || '' %>"
+                                      class="form-control"
+                                      placeholder="Enter Meta Title"
+                                    />
+                                  </div>
+                                  <div class="mb-5">
+                                    <label class="form-label fw-bold"
+                                      >Meta Description (<%= lang.toUpperCase()
+                                      %>)</label
+                                    >
+                                    <input
+                                      type="text"
+                                      name="metaDescription[<%= lang %>]"
+                                      id="metaDescription"
+                                      value="<%=newsBlogs?.sectionSeo?.[lang]?.metaDescription || '' %>"
+                                      class="form-control"
+                                      placeholder="Enter Meta Description"
+                                    />
+                                  </div>
+                                  <% if(i === 0 ) { %>
+                                  <div class="mb-5">
+                                    <label class="form-label fw-bold"
+                                      >Link Canonical</label
+                                    >
+                                    <input
+                                      type="text"
+                                      name="linkCanonical"
+                                      id="linkCanonical"
+                                      value="<%=newsBlogs?.sectionSeo?.linkCanonical || '' %>"
+                                      class="form-control"
+                                      placeholder="Enter link Canonical"
+                                    />
+                                  </div>
+                                  <% } %>
+                                </div>
+                                <!--  End Seo Section -->
+
+                                <!---- Section Topheader End here---->
+                              </div>
+
+                              <% }) %>
+                            </div>
+                          </div>
+                        </div>
+
+                        <div class="card-footer">
+                          <div class="col-12 d-flex justify-content-end">
+                            <button
+                              id="submitBtn"
+                              type="submit"
+                              class="btn btn-primary me-3 mb-1"
+                              onclick="submitAllQuillData()"
+                            >
+                              Save News & Blogs Page
+                            </button>
+                          </div>
+                        </div>
+                      </form>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div
+              id="kt_app_footer"
+              class="app-footer align-items-center justify-content-center justify-content-md-between flex-column flex-md-row py-3"
+            ></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script>
+    var flashSuccess = "<%= flash.success.length > 0 ? flash.success : '' %>";
+    var flashError = "<%= flash.error.length > 0 ? flash.error : '' %>";
+  </script>
+  <%- include('../layout/footer.ejs') %>
+  <script>
+    $(document).ready(function () {
+      $.validator.setDefaults({
+        ignore: [], // Important to validate hidden inputs (like those from Quill)
+      });
+      const validator = $("#validateForm").validate({
+        rules: {
+          "topHeader[en][smallHeading]": {
+            required: true,
+          },
+          "topHeader[en][bigHeading]": {
+            required: true,
+          },
+          "topHeader[en][buttonTitle]": {
+            required: true,
+          },
+          "topHeader[en][placeholderTitle]": {
+            required: true,
+          },
+          "newsHeading[en][smallHeading]": {
+            required: true,
+          },
+          "newsHeading[en][bigHeading]": {
+            required: true,
+          },
+          "newsHeading[en][description]": {
+            required: true,
+          },
+          "pageHeading[en][smallHeading]": {
+            required: true,
+          },
+          "pageHeading[en][bigHeading]": {
+            required: true,
+          },
+        },
+        submitHandler: function (form) {
+          updateHiddenInputs(); // Your function if needed
+          form.submit();
+        },
+      });
+      // ✅ Submit button click handler
+      $("#submitBtn").click(function () {
+        // ✅ Force validate all fields
+        if ($("#validateForm").valid()) {
+          $("#validateForm").submit();
+        }
+      });
+    });
+    document.addEventListener("DOMContentLoaded", function () {
+      const toolbarOptions = [
+        ["bold", "italic", "underline", "strike"], // toggled buttons
+        ["blockquote", "code-block"],
+        ["link", "formula"],
+
+        [{ header: 1 }, { header: 2 }], // custom button values
+        [{ list: "ordered" }, { list: "bullet" }, { list: "check" }],
+        [{ script: "sub" }, { script: "super" }], // superscript/subscript
+
+        [{ direction: "rtl" }], // text direction
+
+        [{ size: ["small", false, "large", "huge"] }], // custom dropdown
+        [{ header: [1, 2, 3, 4, 5, 6, false] }],
+
+        [{ color: [] }, { background: [] }], // dropdown with defaults from theme
+
+        [{ align: [] }],
+
+        ["clean"], // remove formatting button
+      ];
+      const languages = ["en", "it", "zh", "ru", "ar"];
+      const editors = [];
+
+      // Initialize all Quill editors
+      function initializeEditors() {
+        // Section Topheader Step Editors
+        languages.forEach((lang) => {
+          const editorId = `newsHeadingEditor_${lang}`;
+          const inputId = `newsHeadingDescription_${lang}[description]`;
+          const quill = new Quill(`#${editorId}`, {
+            theme: "snow",
+            modules: {
+              toolbar: toolbarOptions,
+            },
+          });
+          editors.push({ quill, inputId });
+        });
+
+        // Section Footer Editors
+        languages.forEach((lang) => {
+          const editorId = `sectionFooterEditor_${lang}`;
+          const inputId = `sectionFooterDescription_${lang}`;
+          const quill = new Quill(`#${editorId}`, {
+            theme: "snow",
+            modules: {
+              toolbar: toolbarOptions,
+            },
+          });
+          editors.push({ quill, inputId });
+        });
+      }
+
+      // Update hidden inputs before form submission
+      function updateHiddenInputs() {
+        editors.forEach((editor) => {
+          let html = editor.quill.root.innerHTML.trim();
+          // Normalize empty value
+          if (html === "<p><br></p>" || html === "<p><br></p>\n") {
+            html = ""; // Treat as empty
+          }
+          document.getElementById(editor.inputId).value = html;
+        });
+        return true; // Continue with form submission
+      }
+
+      // Initialize editors
+      initializeEditors();
+
+      // Handle form submission
+      document.querySelector("form").addEventListener("submit", function (e) {
+        if (!updateHiddenInputs()) {
+          e.preventDefault();
+        }
+      });
+
+      // Also update on button click (as fallback)
+      // window.submitAllQuillData = function () {
+      //   updateHiddenInputs();
+      //   document.querySelector("form").submit();
+      // };
+    });
+  </script>
+</body>

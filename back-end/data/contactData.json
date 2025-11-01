@@ -1,0 +1,80 @@
+{
+  "topHeader": {
+    "en": {
+      "smallHeading": "Contact Us",
+      "bigHeading": "Get In Touch",
+      "description": "Unlock exceptional growth opportunities by partnering with our advanced AI data centers"
+    },
+    "it": {
+      "smallHeading": "Contattaci",
+      "bigHeading": "Entra in Contatto",
+      "description": "Sblocca opportunità di crescita eccezionali collaborando con i nostri data center AI avanzati"
+    },
+    "zh": {
+      "smallHeading": "联系我们",
+      "bigHeading": "与我们联系",
+      "description": "通过与我们先进的AI数据中心合作，解锁非凡的增长机会"
+    },
+    "ru": {
+      "smallHeading": "Свяжитесь с нами",
+      "bigHeading": "Обратитесь к нам",
+      "description": "Разблокируйте исключительные возможности роста, сотрудничая с нашими передовыми центрами данных ИИ"
+    },
+    "ar": {
+      "smallHeading": "اتصل بنا",
+      "bigHeading": "تواصل معنا",
+      "description": "أفضل الفرص الاستثنائية للنمو بالتعاون مع مراكز بيانات الذكاء الاصطناعي المتقدمة الخاصة بنا"
+    }
+  },
+  "sectionForm": {
+    "en": {
+      "smallHeading": "Contact Us",
+      "bigHeading": "We’d love to hear from you. Please fill out this form.",
+      "terms": "I have read and accept Quality Restoration’s Terms & Conditions and Privacy Policy"
+    },
+    "it": {
+      "smallHeading": "Contattaci",
+      "bigHeading": "Ci piacerebbe avere tue notizie. Compila questo modulo.",
+      "terms": "Ho letto e accetto i Termini e Condizioni e l'Informativa sulla Privacy di Quality Restoration"
+    },
+    "zh": {
+      "smallHeading": "联系我们",
+      "bigHeading": "我们很乐意收到您的消息。请填写此表格。",
+      "terms": "我已阅读并接受 Quality Restoration 的条款和条件以及隐私政策"
+    },
+    "ru": {
+      "smallHeading": "Свяжитесь с нами",
+      "bigHeading": "Нам будет приятно услышать от вас. Пожалуйста, заполните эту форму.",
+      "terms": "Я прочитал и принимаю Условия и положения и Политику конфиденциальности Quality Restoration"
+    },
+    "ar": {
+      "smallHeading": "اتصل بنا",
+      "bigHeading": "نود سماع منك. يرجى ملء هذا النموذج.",
+      "terms": "لقد قرأت وأوافق على شروط وأحكام وسياسة الخصوصية لـ Quality Restoration"
+    },
+    "script": ""
+  },
+  "sectionSeo": {
+    "en": {
+      "metaTitle": "Contact Us | Center AI Vision – AI Solutions & Support",
+      "metaDescription": "Get in touch with Center AI Vision for AI-driven solutions, consultations, and support. Contact us today to discuss your AI project needs and transform your vision into reality."
+    },
+    "it": {
+      "metaTitle": "Contattaci | Center AI Vision – Soluzioni e Supporto AI",
+      "metaDescription": "Entra in contatto con Center AI Vision per soluzioni guidate dall'IA, consulenze e supporto. Contattaci oggi per discutere delle tue esigenze di progetto AI e trasformare la tua visione in realtà."
+    },
+    "zh": {
+      "metaTitle": "联系我们 | Center AI Vision – AI解决方案与支持",
+      "metaDescription": "与Center AI Vision联系，获取AI驱动的解决方案、咨询和支持。今天联系我们，讨论您的AI项目需求，并将您的愿景变为现实。"
+    },
+    "ru": {
+      "metaTitle": "Свяжитесь с нами | Center AI Vision – Решения и Поддержка ИИ",
+      "metaDescription": "Свяжитесь с Center AI Vision для решений, основанных на ИИ, консультаций и поддержки. Обратитесь к нам сегодня, чтобы обсудить ваши потребности в проектах ИИ и превратить ваше видение в реальность."
+    },
+    "ar": {
+      "metaTitle": "اتصل بنا | Center AI Vision – حلول ودعم الذكاء الاصطناعي",
+      "metaDescription": "تواصل مع Center AI Vision للحصول على حلول مدعومة بالذكاء الاصطناعي، استشارات، ودعم. اتصل بنا اليوم لمناقشة احتياجات مشروعك في الذكاء الاصطناعي وتحويل رؤيتك إلى واقع."
+    },
+    "linkCanonical": ""
+  }
+}

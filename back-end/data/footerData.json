@@ -1,0 +1,48 @@
+{
+  "firstSection": {
+    "en": {
+      "mainDisc": "Welcome to our website!",
+      "footerButton": "Get Started"
+    },
+    "it": {
+      "mainDisc": "Benvenuto sul nostro sito!",
+      "footerButton": "Inizia"
+    },
+    "zh": {
+      "mainDisc": "欢迎来到我们的网站！",
+      "footerButton": "开始"
+    },
+    "ru": {
+      "mainDisc": "Добро пожаловать на наш сайт!",
+      "footerButton": "Начать"
+    },
+    "ar": {
+      "mainDisc": "مرحبًا بك في موقعنا!",
+      "footerButton": "ابدأ"
+    }
+  },
+  "secondSection": {
+    "en": {
+      "copyright": "© 2025 MyCompany"
+    },
+    "it": {
+      "copyright": "© 2025 LaMiaAzienda"
+    },
+    "zh": {
+      "copyright": "© 2025 我的公司"
+    },
+    "ru": {
+      "copyright": "© 2025 МояКомпания"
+    },
+    "ar": {
+      "copyright": "© 2025 شركتي"
+    }
+  },
+  "image": "footer-logo.png",
+  "footerLink": "https://example.com/footer",
+  "addressDet": "123 Business Street, City, Country",
+  "emailDet": "info@example.com",
+  "numberPhoneDet": "+123456789",
+  "privacyPolicylink": "https://example.com/privacy-policy",
+  "termsOfUselink": "https://example.com/terms-of-use"
+}

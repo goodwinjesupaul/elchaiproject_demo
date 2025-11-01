@@ -1,0 +1,52 @@
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>New Contact Query</title>
+    <style>
+      body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f3f4f6; margin: 0; padding: 20px; color: #333; }
+      .container { max-width: 600px; margin: auto; background: #fff;
+      border-radius: 10px; overflow: hidden; box-shadow: 0 8px 16px
+      rgba(0,0,0,0.1); } .header { background: linear-gradient(90deg, #4f46e5,
+      #3b82f6); color: #fff; padding: 20px; text-align: center; } .header h2 {
+      margin: 0; font-size: 24px; } .content { padding: 20px; } .detail {
+      margin-bottom: 15px; } .label { font-weight: 600; color: #4f46e5; }
+      .message { background-color: #f9fafb; padding: 15px; border-left: 4px
+      solid #4f46e5; border-radius: 6px; font-style: italic; color: #374151; }
+      .footer { background: #f3f4f6; text-align: center; padding: 15px;
+      font-size: 0.9em; color: #6b7280; }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="header">
+        <h2>📬 New Contact Query Received</h2>
+      </div>
+      <div class="content">
+        <div class="detail">
+          <span class="label">Name:</span>
+          {{name}}
+        </div>
+        <div class="detail">
+          <span class="label">Email:</span>
+          {{email}}
+        </div>
+        <div class="detail">
+          <span class="label">Subject:</span>
+          {{subject}}
+        </div>
+
+        <div class="detail">
+          <span class="label">Message:</span>
+          <div class="message">
+            {{message}}
+          </div>
+        </div>
+      </div>
+      <div class="footer">
+        This is an automated message from your website contact form. Please
+        review and respond accordingly.
+      </div>
+    </div>
+  </body>
+</html>

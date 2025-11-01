@@ -1,0 +1,671 @@
+{
+  "sectionPoster": {
+    "en": {
+      "smallHeading": "How It Works",
+      "bigHeading": "From Discovery to Ownership - Digitally Engineered",
+      "description": "<p>The Universe Eye connects real assets into digital investments. Browse verified listings, explore in 3D, buy through NFTs, and unlock ownership powered by smart contracts.</p>"
+    },
+    "it": {
+      "smallHeading": "Come Funziona",
+      "bigHeading": "Dalla Scoperta alla Proprietà - Ingegnerizzato Digitalmente",
+      "description": "<p>The Universe Eye collega gli asset reali agli investimenti digitali. Sfoglia elenchi verificati, esplora in 3D, acquista tramite NFT e sblocca la proprietà alimentata da contratti intelligenti.</p>"
+    },
+    "zh": {
+      "smallHeading": "工作原理",
+      "bigHeading": "从发现到拥有 - 数字工程化",
+      "description": "<p>宇宙之眼将现实资产连接到数字投资中。浏览经过验证的列表，以3D方式探索，通过NFT购买，并解锁由智能合约驱动的所有权。</p>"
+    },
+    "ru": {
+      "smallHeading": "Как Это Работает",
+      "bigHeading": "От Открытия к Владению - Цифровая Инженерия",
+      "description": "<p>Глаз Вселенной связывает реальные активы с цифровыми инвестициями. Просматривайте проверенные списки, исследуйте в 3D, покупайте через NFT и открывайте владение, поддерживаемое смарт-контрактами.</p>"
+    },
+    "ar": {
+      "smallHeading": "كيف يعمل",
+      "bigHeading": "من الاكتشاف إلى الملكية - مصمم رقميًا",
+      "description": "<p>عين الكون تربط الأصول الحقيقية بالاستثمارات الرقمية. تصفح القوائم الموثقة، استكشف بتقنية ثلاثية الأبعاد، اشترِ عبر NFTs، واطلق العنان للملكية المدعومة بالعقود الذكية.</p>"
+    }
+  },
+  "sectionWhoItWorks": {
+    "en": {
+      "smallHeading": "How It Works",
+      "bigHeading": "Simple. Transparent. Secure.",
+      "description": "<p>Our marketplace specializes in trading tokenized representations of premium physical and digital assets:</p>",
+      "buttonTitle1": "Explore the Marketplace",
+      "buttonLink1": "https://theuniverseye.com/explore-metaverse",
+      "buttonTitle2": "Contact Our Team",
+      "buttonLink2": "https://theuniverseye.com/contact-us",
+      "steps": [
+        {
+          "title": "Discover Assets",
+          "description": "<p>Browse verified listings of tokenized physical assets.</p>"
+        },
+        {
+          "title": "Enter the Metaverse",
+          "description": "<p>Enter the Metaverse to view assets in immersive 3D.</p>"
+        },
+        {
+          "title": "Buy or Exchange via NFTs",
+          "description": "<p>Own or trade via NFTs with full on-chain proof.</p>"
+        },
+        {
+          "title": "Automated Smart Contracts",
+          "description": "<p>Smart contracts automate secure, seamless execution.</p>"
+        }
+      ]
+    },
+    "it": {
+      "smallHeading": "Come Funziona",
+      "bigHeading": "Semplice. Trasparente. Sicuro.",
+      "description": "<p>Il nostro mercato è specializzato nel trading di rappresentazioni tokenizzate di asset fisici e digitali premium:</p>",
+      "buttonTitle1": "Esplora il Mercato",
+      "buttonLink1": "https://theuniverseye.com/explore-metaverse",
+      "buttonTitle2": "Contatta il Nostro Team",
+      "buttonLink2": "https://theuniverseye.com/contact-us",
+      "steps": [
+        {
+          "title": "Scopri gli Asset",
+          "description": "<p>Sfoglia elenchi verificati di asset fisici tokenizzati.</p>"
+        },
+        {
+          "title": "Entra nel Metaverso",
+          "description": "<p>Accedi al Metaverso per visualizzare gli asset in 3D immersivo.</p>"
+        },
+        {
+          "title": "Acquista o Scambia tramite NFT",
+          "description": "<p>Possiedi o scambia tramite NFT con prova completa on-chain.</p>"
+        },
+        {
+          "title": "Contratti Intelligenti Automatizzati",
+          "description": "<p>I contratti intelligenti automatizzano un'esecuzione sicura e senza soluzione di continuità.</p>"
+        }
+      ]
+    },
+    "zh": {
+      "smallHeading": "工作原理",
+      "bigHeading": "简单。透明。安全。",
+      "description": "<p>我们的市场专注于交易高端物理和数字资产的代币化表示：</p>",
+      "buttonTitle1": "探索市场",
+      "buttonLink1": "https://theuniverseye.com/explore-metaverse",
+      "buttonTitle2": "联系我们的团队",
+      "buttonLink2": "https://theuniverseye.com/contact-us",
+      "steps": [
+        {
+          "title": "发现资产",
+          "description": "<p>浏览经过验证的代币化物理资产列表。</p>"
+        },
+        {
+          "title": "进入元宇宙",
+          "description": "<p>进入元宇宙以沉浸式3D方式查看资产。</p>"
+        },
+        {
+          "title": "通过NFT购买或交换",
+          "description": "<p>通过NFT拥有或交易，具备完整的链上证明。</p>"
+        },
+        {
+          "title": "自动化智能合约",
+          "description": "<p>智能合约自动化安全、无缝的执行。</p>"
+        }
+      ]
+    },
+    "ru": {
+      "smallHeading": "Как Это Работает",
+      "bigHeading": "Просто. Прозрачно. Безопасно.",
+      "description": "<p>Наш рынок специализируется на торговле токенизированными представлениями премиальных физических и цифровых активов:</p>",
+      "buttonTitle1": "Исследуйте Рынок",
+      "buttonLink1": "https://theuniverseye.com/explore-metaverse",
+      "buttonTitle2": "Свяжитесь с Нашей Командой",
+      "buttonLink2": "https://theuniverseye.com/contact-us",
+      "steps": [
+        {
+          "title": "Откройте Активы",
+          "description": "<p>Просматривайте проверенные списки токенизированных физических активов.</p>"
+        },
+        {
+          "title": "Войдите в Метавселенную",
+          "description": "<p>Войдите в Метавселенную, чтобы просмотреть активы в иммерсивном 3D.</p>"
+        },
+        {
+          "title": "Покупайте или Обменивайте через NFT",
+          "description": "<p>Владейте или торгуйте через NFT с полной цепной доказательностью.</p>"
+        },
+        {
+          "title": "Автоматизированные Смарт-Контракты",
+          "description": "<p>Смарт-контракты автоматизируют безопасное и бесперебойное выполнение.</p>"
+        }
+      ]
+    },
+    "ar": {
+      "smallHeading": "كيف يعمل",
+      "bigHeading": "بسيط. شفاف. آمن.",
+      "description": "<p>سوقنا متخصص في تداول التمثيلات المرمزة للأصول المادية والرقمية الفاخرة:</p>",
+      "buttonTitle1": "استكشف السوق",
+      "buttonLink1": "https://theuniverseye.com/explore-metaverse",
+      "buttonTitle2": "تواصل مع فريقنا",
+      "buttonLink2": "https://theuniverseye.com/contact-us",
+      "steps": [
+        {
+          "title": "اكتشف الأصول",
+          "description": "<p>تصفح القوائم الموثقة للأصول المادية المرمزة.</p>"
+        },
+        {
+          "title": "ادخل إلى الميتافيرس",
+          "description": "<p>ادخل إلى الميتافيرس لعرض الأصول بتقنية ثلاثية الأبعاد غامرة.</p>"
+        },
+        {
+          "title": "شراء أو تبادل عبر NFTs",
+          "description": "<p>امتلك أو تداول عبر NFTs مع إثبات كامل على السلسلة.</p>"
+        },
+        {
+          "title": "العقود الذكية الآلية",
+          "description": "<p>العقود الذكية تؤتمت التنفيذ الآمن والسلس.</p>"
+        }
+      ]
+    }
+  },
+  "sectionJoinTheNextEraOfAssetInvestment": {
+    "en": {
+      "bigHeading": "Join the Next Era of Asset Investment",
+      "description": "<p>Step into the Universe Eye-where digital meets tangible, and possibilities are limitless.</p>",
+      "buttonTitle1": "Enter the Metaverse",
+      "buttonLink1": "https://theuniverseye.com/explore-metaverse",
+      "buttonTitle2": "Contact Our Team",
+      "buttonLink2": "https://theuniverseye.com/contact-us"
+    },
+    "it": {
+      "bigHeading": "Unisciti alla Prossima Era di Investimenti in Asset",
+      "description": "<p>Entra in The Universe Eye, dove il digitale incontra il tangibile e le possibilità sono illimitate.</p>",
+      "buttonTitle1": "Entra nel Metaverso",
+      "buttonLink1": "https://theuniverseye.com/explore-metaverse",
+      "buttonTitle2": "Contatta il Nostro Team",
+      "buttonLink2": "https://theuniverseye.com/contact-us"
+    },
+    "zh": {
+      "bigHeading": "加入资产投资的下一个时代",
+      "description": "<p>踏入宇宙之眼——数字与实体交汇，可能性无限。</p>",
+      "buttonTitle1": "进入元宇宙",
+      "buttonLink1": "https://theuniverseye.com/explore-metaverse",
+      "buttonTitle2": "联系我们的团队",
+      "buttonLink2": "https://theuniverseye.com/contact-us"
+    },
+    "ru": {
+      "bigHeading": "Присоединяйтесь к Следующей Эре Инвестиций в Активы",
+      "description": "<p>Войдите в Глаз Вселенной, где цифровое встречается с осязаемым, а возможности безграничны.</p>",
+      "buttonTitle1": "Войдите в Метавселенную",
+      "buttonLink1": "https://theuniverseye.com/explore-metaverse",
+      "buttonTitle2": "Свяжитесь с Нашей Командой",
+      "buttonLink2": "https://theuniverseye.com/contact-us"
+    },
+    "ar": {
+      "bigHeading": "انضم إلى العصر القادم لاستثمار الأصول",
+      "description": "<p>ادخل إلى عين الكون—حيث يلتقي الرقمي بالمادي، والإمكانيات لا حدود لها.</p>",
+      "buttonTitle1": "ادخل إلى الميتافيرس",
+      "buttonLink1": "https://theuniverseye.com/explore-metaverse",
+      "buttonTitle2": "تواصل مع فريقنا",
+      "buttonLink2": "https://theuniverseye.com/contact-us"
+    }
+  },
+  "sectionProcessOfBuying": {
+    "en": {
+      "smallHeading": "Process Of Buying",
+      "bigHeading": "Process of buying",
+      "description": "<p>Our marketplace specializes in trading tokenized representations of premium physical and digital assets:</p>",
+      "steps": [
+        {
+          "title": "Enter the Universe",
+          "description": "<ol><li data-list=\"ordered\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Log in with your email or wallet.&nbsp;</li><li data-list=\"ordered\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Step into our immersive metaverse - featuring real estate, vehicles, mining, wellness, and AI infrastructure.</li></ol>"
+        },
+        {
+          "title": "Explore Asset Zones",
+          "description": "<ol><li data-list=\"ordered\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Navigate sector-based environments.&nbsp;</li><li data-list=\"ordered\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Villas, data centers, collectibles, and supercars are all visually represented and fully interactive.</li></ol>"
+        },
+        {
+          "title": "Inspect and Select",
+          "description": "<p>Click any asset to view complete NFT data: specs, pricing, ownership availability, and revenue potential.</p>"
+        },
+        {
+          "title": "Checkout ",
+          "description": "<p>Select:</p><p><strong>OpenSea</strong> – if the NFT is available on the public marketplace</p><p><strong>In-House Gateway</strong> – for direct checkout via card or crypto wallet</p>"
+        },
+        {
+          "title": "Confirm Purchase",
+          "description": "<p>Smart contracts manage transfer, payment, and secure on-chain asset confirmation.</p>"
+        },
+        {
+          "title": "Own It On-Chain",
+          "description": "<p>You receive:</p><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>A blockchain-certified NFT</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>A signed digital contract</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Instant visibility in your metaverse dashboard</li></ol>"
+        }
+      ]
+    },
+    "it": {
+      "smallHeading": "Processo di Acquisto",
+      "bigHeading": "Processo di acquisto",
+      "description": "<p>Il nostro mercato è specializzato nel trading di rappresentazioni tokenizzate di asset fisici e digitali premium:</p>",
+      "steps": [
+        {
+          "title": "Entra nell'Universo",
+          "description": "<ol><li data-list=\"ordered\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Accedi con la tua email o portafoglio.&nbsp;</li><li data-list=\"ordered\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Entra nel nostro metaverso immersivo - con immobili, veicoli, estrazione mineraria, benessere e infrastrutture AI.</li></ol>"
+        },
+        {
+          "title": "Esplora le Zone di Asset",
+          "description": "<ol><li data-list=\"ordered\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Naviga in ambienti basati su settori.&nbsp;</li><li data-list=\"ordered\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Ville, centri dati, oggetti da collezione e supercar sono tutti rappresentati visivamente e completamente interattivi.</li></ol>"
+        },
+        {
+          "title": "Ispeziona e Seleziona",
+          "description": "<p>Clicca su qualsiasi asset per visualizzare i dati NFT completi: specifiche, prezzi, disponibilità di proprietà e potenziale di reddito.</p>"
+        },
+        {
+          "title": "Checkout",
+          "description": "<p>Seleziona:</p><p><strong>OpenSea</strong> – se l'NFT è disponibile sul mercato pubblico</p><p><strong>Gateway Interno</strong> – per il checkout diretto tramite carta o portafoglio crypto</p>"
+        },
+        {
+          "title": "Conferma l'Acquisto",
+          "description": "<p>I contratti intelligenti gestiscono il trasferimento, il pagamento e la conferma sicura dell'asset on-chain.</p>"
+        },
+        {
+          "title": "Possiedilo On-Chain",
+          "description": "<p>Ricevi:</p><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Un NFT certificato dalla blockchain</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Un contratto digitale firmato</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Visibilità istantanea nel tuo dashboard del metaverso</li></ol>"
+        }
+      ]
+    },
+    "zh": {
+      "smallHeading": "购买流程",
+      "bigHeading": "购买流程",
+      "description": "<p>我们的市场专注于交易高端物理和数字资产的代币化表示：</p>",
+      "steps": [
+        {
+          "title": "进入宇宙",
+          "description": "<ol><li data-list=\"ordered\"><span class=\"ql-ui\" contenteditable=\"false\"></span>使用您的电子邮件或钱包登录。&nbsp;</li><li data-list=\"ordered\"><span class=\"ql-ui\" contenteditable=\"false\"></span>踏入我们沉浸式的元宇宙 - 涵盖房地产、车辆、采矿、健康和人工智能基础设施。</li></ol>"
+        },
+        {
+          "title": "探索资产区域",
+          "description": "<ol><li data-list=\"ordered\"><span class=\"ql-ui\" contenteditable=\"false\"></span>导航基于行业的环境。&nbsp;</li><li data-list=\"ordered\"><span class=\"ql-ui\" contenteditable=\"false\"></span>别墅、数据中心、收藏品和超级跑车都以视觉方式呈现并完全可交互。</li></ol>"
+        },
+        {
+          "title": "检查并选择",
+          "description": "<p>点击任何资产以查看完整的NFT数据：规格、定价、所有权可用性和收入潜力。</p>"
+        },
+        {
+          "title": "结账",
+          "description": "<p>选择：</p><p><strong>OpenSea</strong> – 如果NFT在公开市场上可用</p><p><strong>内部网关</strong> – 通过卡或加密钱包直接结账</p>"
+        },
+        {
+          "title": "确认购买",
+          "description": "<p>智能合约管理转移、支付和安全的链上资产确认。</p>"
+        },
+        {
+          "title": "链上拥有",
+          "description": "<p>您将收到：</p><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>一个区块链认证的NFT</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>一份签署的数字合同</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>在您的元宇宙仪表板中即时可见</li></ol>"
+        }
+      ]
+    },
+    "ru": {
+      "smallHeading": "Процесс Покупки",
+      "bigHeading": "Процесс покупки",
+      "description": "<p>Наш рынок специализируется на торговле токенизированными представлениями премиальных физических и цифровых активов:</p>",
+      "steps": [
+        {
+          "title": "Войдите во Вселенную",
+          "description": "<ol><li data-list=\"ordered\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Войдите, используя вашу электронную почту или кошелек.&nbsp;</li><li data-list=\"ordered\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Погрузитесь в нашу иммерсивную метавселенную - с недвижимостью, транспортными средствами, добычей, велнесом и инфраструктурой ИИ.</li></ol>"
+        },
+        {
+          "title": "Исследуйте Зоны Активов",
+          "description": "<ol><li data-list=\"ordered\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Навигация по средам, основанным на секторах.&nbsp;</li><li data-list=\"ordered\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Виллы, центры данных, коллекционные предметы и суперкары визуально представлены и полностью интерактивны.</li></ol>"
+        },
+        {
+          "title": "Проверяйте и Выбирайте",
+          "description": "<p>Нажмите на любой актив, чтобы просмотреть полные данные NFT: характеристики, цены, доступность владения и потенциал дохода.</p>"
+        },
+        {
+          "title": "Оформление Покупки",
+          "description": "<p>Выберите:</p><p><strong>OpenSea</strong> – если NFT доступен на публичном рынке</p><p><strong>Внутренний Шлюз</strong> – для прямого оформления через карту или криптокошелек</p>"
+        },
+        {
+          "title": "Подтвердите Покупку",
+          "description": "<p>Смарт-контракты управляют передачей, платежом и безопасным подтверждением активов на цепочке.</p>"
+        },
+        {
+          "title": "Владейте На Цепочке",
+          "description": "<p>Вы получаете:</p><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Сертифицированный блокчейном NFT</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Подписанный цифровой контракт</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Мгновенная видимость в вашем дашборде метавселенной</li></ol>"
+        }
+      ]
+    },
+    "ar": {
+      "smallHeading": "عملية الشراء",
+      "bigHeading": "عملية الشراء",
+      "description": "<p>سوقنا متخصص في تداول التمثيلات المرمزة للأصول المادية والرقمية الفاخرة:</p>",
+      "steps": [
+        {
+          "title": "ادخل إلى الكون",
+          "description": "<ol><li data-list=\"ordered\"><span class=\"ql-ui\" contenteditable=\"false\"></span>قم بتسجيل الدخول باستخدام بريدك الإلكتروني أو محفظتك.&nbsp;</li><li data-list=\"ordered\"><span class=\"ql-ui\" contenteditable=\"false\"></span>ادخل إلى ميتافيرسنا الغامر - يضم العقارات، المركبات، التعدين، العافية، والبنية التحتية للذكاء الاصطناعي.</li></ol>"
+        },
+        {
+          "title": "استكشف مناطق الأصول",
+          "description": "<ol><li data-list=\"ordered\"><span class=\"ql-ui\" contenteditable=\"false\"></span>تنقل عبر بيئات قائمة على القطاعات.&nbsp;</li><li data-list=\"ordered\"><span class=\"ql-ui\" contenteditable=\"false\"></span>الفيلات، مراكز البيانات، المقتنيات، والسيارات الفائقة كلها ممثلة بصريًا وتفاعلية بالكامل.</li></ol>"
+        },
+        {
+          "title": "افحص واختر",
+          "description": "<p>انقر على أي أصل لعرض بيانات NFT الكاملة: المواصفات، التسعير، توافر الملكية، وإمكانية الإيرادات.</p>"
+        },
+        {
+          "title": "الدفع",
+          "description": "<p>اختر:</p><p><strong>OpenSea</strong> – إذا كان NFT متاحًا في السوق العام</p><p><strong>بوابة داخلية</strong> – للدفع المباشر عبر البطاقة أو محفظة العملات المشفرة</p>"
+        },
+        {
+          "title": "تأكيد الشراء",
+          "description": "<p>العقود الذكية تدير النقل، الدفع، وتأكيد الأصول الآمن على السلسلة.</p>"
+        },
+        {
+          "title": "امتلكه على السلسلة",
+          "description": "<p>ستتلقى:</p><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>NFT معتمد من البلوك تشين</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>عقد رقمي موقع</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>رؤية فورية في لوحة تحكم الميتافيرس الخاصة بك</li></ol>"
+        }
+      ]
+    }
+  },
+  "sectionTechnologyFlow": {
+    "en": {
+      "smallHeading": "Technology Flow",
+      "bigHeading": "Powering the Platform: Digitally Engineered for Real-World Impact",
+      "description": "<p>The Universe Eye combines immersive 3D experiences with blockchain-secured ownership. Here’s how our system works:</p>",
+      "steps": [
+        {
+          "title": "NFT Minting Engine",
+          "description": "<p>Converts verified physical assets into tradable NFTs using the ERC-1400 standard.</p>"
+        },
+        {
+          "title": "Automated Smart Contracts",
+          "description": "<p>Manages issuance, transfer, dividends, governance, and liquidation — with no manual intervention, ensuring trustless execution</p>"
+        },
+        {
+          "title": " Asset Verification Protocol",
+          "description": "<p>Continuously syncs physical asset performance via APIs (e.g., property rental data, GPU output), ensuring token value integrity.</p>"
+        },
+        {
+          "title": "3D Metaverse Rendering Pipeline",
+          "description": "<p>Visualizes tokenized assets inside immersive environments using Unity + Three.js — with full interaction and transaction capability</p>"
+        },
+        {
+          "title": "Regulatory & Compliance Layer",
+          "description": "<p>Built-in KYC/AML (Jumio), sanctions screening (Refinitiv), accredited investor logic, and FSRA-aligned compliance engine for institutional readiness</p>"
+        }
+      ]
+    },
+    "it": {
+      "smallHeading": "Flusso Tecnologico",
+      "bigHeading": "Alimentare la Piattaforma: Ingegnerizzato Digitalmente per un Impatto nel Mondo Reale",
+      "description": "<p>The Universe Eye combina esperienze 3D immersive con la proprietà garantita dalla blockchain. Ecco come funziona il nostro sistema:</p>",
+      "steps": [
+        {
+          "title": "Motore di Creazione NFT",
+          "description": "<p>Converte asset fisici verificati in NFT negoziabili utilizzando lo standard ERC-1400.</p>"
+        },
+        {
+          "title": "Contratti Intelligenti Automatizzati",
+          "description": "<p>Gestisce emissione, trasferimento, dividendi, governance e liquidazione — senza interventi manuali, garantendo un'esecuzione senza fiducia.</p>"
+        },
+        {
+          "title": "Protocollo di Verifica degli Asset",
+          "description": "<p>Sincronizza continuamente le prestazioni degli asset fisici tramite API (ad esempio, dati di affitto immobiliare, output GPU), garantendo l'integrità del valore del token.</p>"
+        },
+        {
+          "title": "Pipeline di Rendering 3D del Metaverso",
+          "description": "<p>Visualizza asset tokenizzati all'interno di ambienti immersivi utilizzando Unity + Three.js — con piena capacità di interazione e transazione.</p>"
+        },
+        {
+          "title": "Strato di Conformità Normativa",
+          "description": "<p>Incorporato KYC/AML (Jumio), screening delle sanzioni (Refinitiv), logica per investitori accreditati e motore di conformità allineato con FSRA per la prontezza istituzionale.</p>"
+        }
+      ]
+    },
+    "zh": {
+      "smallHeading": "技术流程",
+      "bigHeading": "为平台赋能：为现实世界影响而设计的数字工程",
+      "description": "<p>宇宙之眼结合沉浸式3D体验与区块链保障的所有权。以下是我们系统的运作方式：</p>",
+      "steps": [
+        {
+          "title": "NFT铸造引擎",
+          "description": "<p>使用ERC-1400标准将经过验证的物理资产转换为可交易的NFT。</p>"
+        },
+        {
+          "title": "自动化智能合约",
+          "description": "<p>管理发行、转移、股息、治理和清算 — 无需人工干预，确保无信任执行。</p>"
+        },
+        {
+          "title": "资产验证协议",
+          "description": "<p>通过API（例如，物业租赁数据、GPU输出）持续同步物理资产性能，确保代币价值完整性。</p>"
+        },
+        {
+          "title": "3D元宇宙渲染管道",
+          "description": "<p>使用Unity + Three.js在沉浸式环境中可视化代币化资产 — 具备完整的交互和交易能力。</p>"
+        },
+        {
+          "title": "监管与合规层",
+          "description": "<p>内置KYC/AML（Jumio）、制裁筛选（Refinitiv）、认证投资者逻辑和与FSRA一致的合规引擎，以确保机构准备就绪。</p>"
+        }
+      ]
+    },
+    "ru": {
+      "smallHeading": "Технологический Поток",
+      "bigHeading": "Питание Платформы: Цифровая Инженерия для Реального Воздействия",
+      "description": "<p>Глаз Вселенной сочетает иммерсивные 3D-опыты с владением, защищенным блокчейном. Вот как работает наша система:</p>",
+      "steps": [
+        {
+          "title": "Движок Создания NFT",
+          "description": "<p>Преобразует проверенные физические активы в торгуемые NFT с использованием стандарта ERC-1400.</p>"
+        },
+        {
+          "title": "Автоматизированные Смарт-Контракты",
+          "description": "<p>Управляет выпуском, передачей, дивидендами, управлением и ликвидацией — без ручного вмешательства, обеспечивая бездоверительное выполнение.</p>"
+        },
+        {
+          "title": "Протокол Проверки Активов",
+          "description": "<p>Непрерывно синхронизирует производительность физических активов через API (например, данные об аренде недвижимости, выход GPU), обеспечивая целостность стоимости токена.</p>"
+        },
+        {
+          "title": "Конвейер Рендеринга 3D Метавселенной",
+          "description": "<p>Визуализирует токенизированные активы в иммерсивных средах с использованием Unity + Three.js — с полной возможностью взаимодействия и транзакций.</p>"
+        },
+        {
+          "title": "Уровень Регулирования и Соответствия",
+          "description": "<p>Встроенные KYC/AML (Jumio), проверка санкций (Refinitiv), логика для аккредитованных инвесторов и двигатель соответствия, выровненный с FSRA для институциональной готовности.</p>"
+        }
+      ]
+    },
+    "ar": {
+      "smallHeading": "تدفق التكنولوجيا",
+      "bigHeading": "تشغيل المنصة: مصمم رقميًا لتأثير في العالم الحقيقي",
+      "description": "<p>عين الكون تجمع بين تجارب ثلاثية الأبعاد غامرة وملكية مضمونة بالبلوك تشين. إليك كيف يعمل نظامنا:</p>",
+      "steps": [
+        {
+          "title": "محرك صك NFT",
+          "description": "<p>يحول الأصول المادية الموثقة إلى NFTs قابلة للتداول باستخدام معيار ERC-1400.</p>"
+        },
+        {
+          "title": "العقود الذكية الآلية",
+          "description": "<p>تدير الإصدار، النقل، الأرباح، الحوكمة، والتصفية — بدون تدخل يدوي، مما يضمن التنفيذ بدون ثقة.</p>"
+        },
+        {
+          "title": "بروتوكول التحقق من الأصول",
+          "description": "<p>يزامن باستمرار أداء الأصول المادية عبر واجهات برمجة التطبيقات (مثل بيانات إيجار العقارات، إخراج GPU)، مما يضمن سلامة قيمة الرمز.</p>"
+        },
+        {
+          "title": "خط أنابيب عرض الميتافيرس ثلاثي الأبعاد",
+          "description": "<p>يعرض الأصول المرمزة داخل بيئات غامرة باستخدام Unity + Three.js — مع قدرة كاملة على التفاعل والمعاملات.</p>"
+        },
+        {
+          "title": "طبقة التنظيم والامتثال",
+          "description": "<p>مدمج مع KYC/AML (Jumio)، فحص العقوبات (Refinitiv)، منطق المستثمر المعتمد، ومحرك امتثال متوافق مع FSRA للاستعداد المؤسسي.</p>"
+        }
+      ]
+    },
+    "image": "https://theuniverseye.s3.me-central-1.amazonaws.com/uploads/sectionTechnologyFlowImage-1753798192917-881412622.jpg"
+  },
+  "sectionWhyItWorks": {
+    "en": {
+      "smallHeading": "Why It Works",
+      "bigHeading": "Why Our Model Works",
+      "description": "<p>We're not just digital—We're efficient, secure, and globally scalable.</p>",
+      "steps": [
+        {
+          "title": "No Physical Limits",
+          "description": "<p>Invest in real assets worldwide—100% digitally, anytime, from anywhere.</p>"
+        },
+        {
+          "title": "Faster Due Diligence",
+          "description": "<p>Each NFT includes pre-verified assets, documents, and ownership terms.</p>"
+        },
+        {
+          "title": "Built-In Liquidity",
+          "description": "<p>Easily sell or trade tokenized assets on OpenSea or within the platform.</p>"
+        }
+      ]
+    },
+    "it": {
+      "smallHeading": "Perché Funziona",
+      "bigHeading": "Perché il Nostro Modello Funziona",
+      "description": "<p>Non siamo solo digitali—siamo efficienti, sicuri e scalabili a livello globale.</p>",
+      "steps": [
+        {
+          "title": "Nessun Limite Fisico",
+          "description": "<p>Investi in asset reali in tutto il mondo—100% digitalmente, in qualsiasi momento, da qualsiasi luogo.</p>"
+        },
+        {
+          "title": "Due Diligence Più Veloce",
+          "description": "<p>Ogni NFT include asset pre-verificati, documenti e termini di proprietà.</p>"
+        },
+        {
+          "title": "Liquidità Integrata",
+          "description": "<p>Vendi o scambia facilmente asset tokenizzati su OpenSea o all'interno della piattaforma.</p>"
+        }
+      ]
+    },
+    "zh": {
+      "smallHeading": "为何有效",
+      "bigHeading": "我们的模型为何有效",
+      "description": "<p>我们不仅仅是数字化的——我们高效、安全且具有全球可扩展性。</p>",
+      "steps": [
+        {
+          "title": "无物理限制",
+          "description": "<p>在全球范围内投资于现实资产——100%数字化，随时随地。</p>"
+        },
+        {
+          "title": "更快的尽职调查",
+          "description": "<p>每个NFT包括预验证的资产、文件和所有权条款。</p>"
+        },
+        {
+          "title": "内置流动性",
+          "description": "<p>在OpenSea或平台内轻松出售或交易代币化资产。</p>"
+        }
+      ]
+    },
+    "ru": {
+      "smallHeading": "Почему Это Работает",
+      "bigHeading": "Почему Наша Модель Работает",
+      "description": "<p>Мы не просто цифровые — мы эффективны, безопасны и масштабируемы на глобальном уровне.</p>",
+      "steps": [
+        {
+          "title": "Без Физических Ограничений",
+          "description": "<p>Инвестируйте в реальные активы по всему миру — 100% цифровым способом, в любое время и из любого места.</p>"
+        },
+        {
+          "title": "Более Быстрая Проверка",
+          "description": "<p>Каждый NFT включает предварительно проверенные активы, документы и условия владения.</p>"
+        },
+        {
+          "title": "Встроенная Ликвидность",
+          "description": "<p>Легко продавайте или торгуйте токенизированными активами на OpenSea или внутри платформы.</p>"
+        }
+      ]
+    },
+    "ar": {
+      "smallHeading": "لماذا يعمل",
+      "bigHeading": "لماذا يعمل نموذجنا",
+      "description": "<p>نحن لسنا مجرد رقميين—نحن فعالون، آمنون، وقابلون للتوسع عالميًا.</p>",
+      "steps": [
+        {
+          "title": "لا حدود مادية",
+          "description": "<p>استثمر في أصول حقيقية في جميع أنحاء العالم—100% رقميًا، في أي وقت ومن أي مكان.</p>"
+        },
+        {
+          "title": "تدقيق أسرع",
+          "description": "<p>كل NFT يتضمن أصولًا موثقة مسبقًا، ووثائق، وشروط الملكية.</p>"
+        },
+        {
+          "title": "سيولة مدمجة",
+          "description": "<p>بيع أو تداول الأصول المرمزة بسهولة على OpenSea أو داخل المنصة.</p>"
+        }
+      ]
+    },
+    "image": "https://theuniverseye.s3.me-central-1.amazonaws.com/uploads/sectionWhyItWorksImage-1753798232267-943914611.jpg"
+  },
+  "sectionFooter": {
+    "en": {
+      "bigHeading": "Ready to Explore the Future of Ownership?",
+      "description": "<p>Step into the Universe Eye—where digital meets tangible, and possibilities are limitless.</p>",
+      "buttonTitle1": "Enter the Metaverse",
+      "buttonLink1": "https://theuniverseye.com/explore-metaverse",
+      "buttonTitle2": "Contact Our Team",
+      "buttonLink2": "https://theuniverseye.com/contact-us"
+    },
+    "it": {
+      "bigHeading": "Pronto a Esplorare il Futuro della Proprietà?",
+      "description": "<p>Entra in The Universe Eye—dove il digitale incontra il tangibile e le possibilità sono illimitate.</p>",
+      "buttonTitle1": "Entra nel Metaverso",
+      "buttonLink1": "https://theuniverseye.com/explore-metaverse",
+      "buttonTitle2": "Contatta il Nostro Team",
+      "buttonLink2": "https://theuniverseye.com/contact-us"
+    },
+    "zh": {
+      "bigHeading": "准备探索所有权的未来？",
+      "description": "<p>踏入宇宙之眼——数字与实体交汇，可能性无限。</p>",
+      "buttonTitle1": "进入元宇宙",
+      "buttonLink1": "https://theuniverseye.com/explore-metaverse",
+      "buttonTitle2": "联系我们的团队",
+      "buttonLink2": "https://theuniverseye.com/contact-us"
+    },
+    "ru": {
+      "bigHeading": "Готовы Исследовать Будущее Владения?",
+      "description": "<p>Войдите в Глаз Вселенной — где цифровое встречается с осязаемым, а возможности безграничны.</p>",
+      "buttonTitle1": "Войдите в Метавселенную",
+      "buttonLink1": "https://theuniverseye.com/explore-metaverse",
+      "buttonTitle2": "Свяжитесь с Нашей Командой",
+      "buttonLink2": "https://theuniverseye.com/contact-us"
+    },
+    "ar": {
+      "bigHeading": "هل أنت مستعد لاستكشاف مستقبل الملكية؟",
+      "description": "<p>ادخل إلى عين الكون—حيث يلتقي الرقمي بالمادي، والإمكانيات لا حدود لها.</p>",
+      "buttonTitle1": "ادخل إلى الميتافيرس",
+      "buttonLink1": "https://theuniverseye.com/explore-metaverse",
+      "buttonTitle2": "تواصل مع فريقنا",
+      "buttonLink2": "https://theuniverseye.com/contact-us"
+    },
+    "image": "https://theuniverseye.s3.me-central-1.amazonaws.com/uploads/sectionFooterImage-1752221116326-193195466.png"
+  },
+  "sectionSeo": {
+    "en": {
+      "metaTitle": "How It Work | From Discovery to Ownership—Digitally Engineered",
+      "metaDescription": "From Discovery to Ownership—Digitally Engineered"
+    },
+    "it": {
+      "metaTitle": "Come Funziona | Dalla Scoperta alla Proprietà—Ingegnerizzato Digitalmente",
+      "metaDescription": "Dalla Scoperta alla Proprietà—Ingegnerizzato Digitalmente"
+    },
+    "zh": {
+      "metaTitle": "工作原理 | 从发现到拥有—数字工程化",
+      "metaDescription": "从发现到拥有—数字工程化"
+    },
+    "ru": {
+      "metaTitle": "Как Это Работает | От Открытия к Владению—Цифровая Инженерия",
+      "metaDescription": "От Открытия к Владению—Цифровая Инженерия"
+    },
+    "ar": {
+      "metaTitle": "كيف يعمل | من الاكتشاف إلى الملكية—مصمم رقميًا",
+      "metaDescription": "من الاكتشاف إلى الملكية—مصمم رقميًا"
+    },
+    "linkCanonical": ""
+  },
+  "_id": "6870c37b0b8fff7374e7a916",
+  "__v": 0,
+  "createdAt": "2025-07-11T07:55:39.388Z",
+  "updatedAt": "2025-08-01T07:26:25.052Z"
+}

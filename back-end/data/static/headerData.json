@@ -1,0 +1,52 @@
+{
+  "en": {
+    "home": "Home",
+    "solutions": "Solutions",
+    "technology": "Technology",
+    "investorRelations": "Investor Relations",
+    "aboutUs": "About Us",
+    "newsInsights": "News & Insights",
+    "headerButton": "Contact Sales",
+    "logoPath": "https://centerai.nyc3.cdn.digitaloceanspaces.com/uploads/centerai-logo.svg"
+  },
+  "it": {
+    "home": "Home",
+    "solutions": "Soluzioni",
+    "technology": "Tecnologia",
+    "investorRelations": "Relazioni con gli investitori",
+    "aboutUs": "Chi siamo",
+    "newsInsights": "Notizie e approfondimenti",
+    "headerButton": "Contatta le vendite",
+    "logoPath": "https://centerai.nyc3.cdn.digitaloceanspaces.com/uploads/centerai-logo.svg"
+  },
+  "zh": {
+    "home": "首页",
+    "solutions": "解决方案",
+    "technology": "技术",
+    "investorRelations": "投资者关系",
+    "aboutUs": "关于我们",
+    "newsInsights": "新闻与见解",
+    "headerButton": "联系销售",
+    "logoPath": "https://centerai.nyc3.cdn.digitaloceanspaces.com/uploads/centerai-logo.svg"
+  },
+  "ru": {
+    "home": "Главная",
+    "solutions": "Решения",
+    "technology": "Технологии",
+    "investorRelations": "Инвесторам",
+    "aboutUs": "О нас",
+    "newsInsights": "Новости и аналитика",
+    "headerButton": "Связаться с отделом продаж",
+    "logoPath": "https://centerai.nyc3.cdn.digitaloceanspaces.com/uploads/centerai-logo.svg"
+  },
+  "ar": {
+    "home": "الرئيسية",
+    "solutions": "الحلول",
+    "technology": "التقنية",
+    "investorRelations": "علاقات المستثمرين",
+    "aboutUs": "من نحن",
+    "newsInsights": "الأخبار والرؤى",
+    "headerButton": "اتصل بالمبيعات",
+    "logoPath": "https://centerai.nyc3.cdn.digitaloceanspaces.com/uploads/centerai-logo.svg"
+  }
+}

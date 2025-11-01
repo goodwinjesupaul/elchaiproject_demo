@@ -1,0 +1,58 @@
+{
+  "poster": {
+    "title": "Свяжитесь с нами",
+    "contentMain": "Обратитесь к нам",
+    "contentDesc": "Откройте исключительные возможности роста, сотрудничая с нашими передовыми дата-центрами ИИ.",
+    "mainImage": "https://centeraivision.s3.eu-north-1.amazonaws.com/en/images/contactPoster.svg"
+  },
+  "form": {
+    "title": "Свяжитесь с нами",
+    "contentMain": "Нам было бы приятно услышать от вас. Пожалуйста, заполните эту форму.",
+    "input": {
+      "name": {
+        "label": "Имя",
+        "placeholder": "Введите ваше имя"
+      },
+      "email": {
+        "label": "Электронная почта",
+        "placeholder": "Введите ваш email"
+      },
+      "phone": {
+        "label": "Номер телефона",
+        "placeholder": "Введите ваш телефон"
+      },
+      "message": {
+        "label": "Чем мы можем помочь?",
+        "placeholder": "Расскажите немного о проекте..."
+      }
+    },
+    "checkbox": "Я прочитал и принимаю Условия и положения и Политику конфиденциальности Quality Restoration",
+    "button": "Отправить сообщение"
+  },
+  "socialContact": [
+    {
+      "title": "Адрес",
+      "desc": "8502 Preston Rd. Inglewood, Maine 98380",
+      "image": "https://centeraivision.s3.eu-north-1.amazonaws.com/en/images/contactUs/contact1.svg"
+    },
+    {
+      "title": "Номер телефона",
+      "desc": "(907) 555-0101",
+      "image": "https://centeraivision.s3.eu-north-1.amazonaws.com/en/images/contactUs/contact2.svg"
+    },
+    {
+      "title": "Электронный адрес",
+      "desc": "info@centeraivision.com",
+      "image": "https://centeraivision.s3.eu-north-1.amazonaws.com/en/images/contactUs/contact3.svg"
+    }
+  ],
+  "seo": {
+    "title": "Center AI Vision | Расширение возможностей следующего поколения инфраструктуры ИИ",
+    "metadescription": "Center AI Vision | Расширение возможностей следующего поколения инфраструктуры ИИ",
+    "linkcanonical": "https://www.centeraivision.com",
+    "metaogtitle": "Center AI Vision | Расширение возможностей следующего поколения инфраструктуры ИИ",
+    "metaogurl": "https://www.centeraivision.com",
+    "metaogdescription": "Center AI Vision | Расширение возможностей следующего поколения инфраструктуры ИИ",
+    "metaogimage": "https://www.centeraivision.com/ru/images/logo/mainLogo.svg"
+  }
+}

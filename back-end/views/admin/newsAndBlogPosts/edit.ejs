@@ -1,0 +1,748 @@
+<%- include('../layout/header.ejs') %>
+
+<body
+  id="kt_app_body"
+  data-kt-app-header-fixed="true"
+  data-kt-app-header-fixed-mobile="true"
+  data-kt-app-sidebar-enabled="true"
+  data-kt-app-sidebar-fixed="true"
+  data-kt-app-sidebar-hoverable="true"
+  data-kt-app-sidebar-push-toolbar="true"
+  data-kt-app-sidebar-push-footer="true"
+  data-kt-app-toolbar-enabled="true"
+  data-kt-app-aside-enabled="true"
+  data-kt-app-aside-fixed="true"
+  data-kt-app-aside-push-toolbar="true"
+  data-kt-app-aside-push-footer="true"
+  class="app-default"
+>
+  <div class="d-flex flex-column flex-root app-root" id="kt_app_root">
+    <div class="app-page flex-column flex-column-fluid" id="kt_app_page">
+      <%- include('../layout/navbar.ejs') %>
+      <div class="app-wrapper flex-column flex-row-fluid" id="kt_app_wrapper">
+        <%- include('../layout/sidebar.ejs') %>
+        <div class="app-main flex-column flex-row-fluid" id="kt_app_main">
+          <div class="d-flex flex-column flex-column-fluid">
+            <div id="kt_app_toolbar" class="app-toolbar pt-5">
+              <div
+                class="app-container container-fluid d-flex align-items-stretch"
+              >
+                <div
+                  class="app-toolbar-wrapper d-flex flex-stack flex-wrap gap-4 w-100"
+                >
+                  <div class="page-title d-flex flex-column gap-1 me-3 mb-2">
+                    <ul
+                      class="breadcrumb breadcrumb-separatorless fw-semibold mb-6"
+                    >
+                      <li class="breadcrumb-item text-gray-700 fw-bold lh-1">
+                        <a href="#" class="text-gray-500">
+                          <i
+                            class="ki-duotone ki-element-11 fs-1 text-gray-900"
+                          >
+                            <span class="path1"></span>
+                            <span class="path2"></span>
+                            <span class="path3"></span>
+                            <span class="path4"></span>
+                          </i>
+                        </a>
+                      </li>
+                      <li class="breadcrumb-item">
+                        <i
+                          class="ki-duotone ki-right fs-4 text-gray-700 mx-n1"
+                        ></i>
+                      </li>
+                      <li class="breadcrumb-item text-gray-900 fw-bold lh-1">
+                        Pages
+                      </li>
+                      <li class="breadcrumb-item">
+                        <i
+                          class="ki-duotone ki-right fs-4 text-gray-700 mx-n1"
+                        ></i>
+                      </li>
+                      <li class="breadcrumb-item text-gray-500 lh-1">
+                        Edit News & Blogs Post
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div id="kt_app_content" class="app-content flex-column-fluid">
+              <div
+                id="kt_app_content_container"
+                class="app-container container-fluid"
+              >
+                <div class="row">
+                  <% if(typeof message !== 'undefined'){ %>
+                  <div
+                    class="alert alert-success alert-dismissible"
+                    role="alert"
+                  >
+                    <%= message %>
+                    <button
+                      type="button"
+                      class="btn-close"
+                      data-bs-dismiss="alert"
+                      aria-label="Close"
+                    ></button>
+                  </div>
+                  <% } %> <% if(flash.error.length > 0){ %>
+                  <div
+                    class="alert alert-danger alert-dismissible"
+                    role="alert"
+                  >
+                    <%= flash.error %>
+                    <button
+                      type="button"
+                      class="btn-close"
+                      data-bs-dismiss="alert"
+                      aria-label="Close"
+                    ></button>
+                  </div>
+                  <% } %>
+
+                  <div class="col-md-12">
+                    <div class="card mb-5 mb-xl-10">
+                      <div class="card-header border-0">
+                        <div class="card-title m-0">
+                          <h3 class="fw-bold m-0">Edit Post</h3>
+                        </div>
+                      </div>
+                      <form class="form form-vertical" method="post" enctype="multipart/form-data">
+                        <input type="hidden" id="id" name="id" value="<%= post?._id%>" >
+                        <div class="card-body border-top p-9">
+                          <!-- Language Tabs -->
+                          <div class="mb-10">
+                            <label class="fs-5 fw-semibold mb-2">Select Language</label>
+                            <nav>
+                              <ul class="nav nav-tabs mb-3 nav-fill" id="languageTabs">
+                                <% ['en', 'it', 'zh', 'ru', 'ar'].forEach((lang, i) => { %>
+                                <li class="nav-item">
+                                  <button
+                                    class="nav-link <%= i === 0 ? 'active' : '' %>"
+                                    data-bs-toggle="tab"
+                                    data-bs-target="#lang-<%= lang %>"
+                                    type="button"
+                                    role="tab"
+                                    aria-controls="lang-<%= lang %>"
+                                    aria-selected="<%= i === 0 ? 'true' : 'false' %>"
+                                  >
+                                    <%= lang.toUpperCase() %>
+                                  </button>
+                                </li>
+                                <% }) %>
+                              </ul>
+                            </nav>
+                      
+                            <div class="tab-content">
+                              <% ['en', 'it', 'zh', 'ru', 'ar'].forEach((lang, i) => { %>
+                              <div
+                                class="tab-pane fade <%= i === 0 ? 'show active' : '' %>"
+                                id="lang-<%= lang %>"
+                                role="tabpanel"
+                              >
+                                <!-- Section One -->
+                                <h4 class="fw-bold text-dark mt-10 mb-5">Section One</h4>
+                                
+                                <div class="mb-5">
+                                  <label class="form-label fw-bold"
+                                    >Post Title(<%= lang.toUpperCase()
+                                    %>)</label
+                                  >
+                                  <input
+                                    type="text"
+                                    name="postTitle[<%= lang %>][postTitle]"
+                                    id="postTitle_<%= lang %>"
+                                    class="form-control"
+                                     value="<%=post?.postTitle?.[lang]?.postTitle || '' %>"
+                                    placeholder="Enter Post Title"
+                                  />
+                                  
+                                </div>
+                                <% if(i === 0) { %>
+                                 <div class="mb-5">
+                                  <label class="form-label fw-bold">Post Slug</label>
+                                  <input
+                                    type="text"
+                                    name="postSlug"
+                                    id="postSlug"
+                                    class="form-control"
+                                    value="<%= post?.postSlug || '' %>"
+                                    placeholder="Enter Post Slug"
+                                  />
+                                </div>
+
+                               <div class="mb-5">
+                                <label class="form-label fw-bold">News Type</label>
+                                <select name="type" class="form-control">
+                                  <option disabled <%= !post?.type ? 'selected' : '' %>>Select Post Type</option>
+                                  <option value="blog" <%= post?.type === 'blog' ? 'selected' : '' %>>Blog</option>
+                                  <option value="news" <%= post?.type === 'news' ? 'selected' : '' %>>News</option>
+                                </select>
+                              </div>
+
+                                <div class="mb-5">
+                                  <label class="form-label fw-bold">Author</label>
+                                  <select name="author" class="form-control">
+                                    <option disabled <%= !post?.author ? 'selected' : '' %>>Select Post Author</option>
+                                    <% if (allAuthors && allAuthors.length) { %>
+                                      <% allAuthors.forEach(function(a) { %>
+                                        <option value="<%= a._id %>" <%= post?.author?.toString() === a._id.toString() ? 'selected' : '' %>>
+                                          <%= a.name %>
+                                        </option>
+                                      <% }) %>
+                                    <% } %>
+                                  </select>
+                                </div>
+                      
+                             <%}%>
+                                
+                                <div class="mb-5">
+                                  <label class="form-label fw-bold">Short Description (<%= lang.toUpperCase() %>)</label>
+                                  <input
+                                    type="hidden"
+                                    name="sectionOne[<%= lang %>][shortDescription]"
+                                    id="sectionOneShortDescription_<%= lang %>"
+                                  />
+                                  <div
+                                    id="sectionOneShortEditor_<%= lang %>"
+                                    class="quill-editor"
+                                  ><%-post?.sectionOne?.[lang]?.shortDescription || '' %></div>
+                                </div>
+                                <div class="mb-5">
+                                  <label class="form-label fw-bold">Description (<%= lang.toUpperCase() %>)</label>
+                                  <input
+                                    type="hidden"
+                                    name="sectionOne[<%= lang %>][description]"
+                                    id="sectionOneDescription_<%= lang %>"
+                                  />
+                                  <div
+                                    id="sectionOneEditor_<%= lang %>"
+                                    class="quill-editor"
+                                  ><%-post?.sectionOne?.[lang]?.description || '' %></div>
+                                </div>
+
+                                  <% if(i === 0) { %>
+                                <div class="mb-5">
+                                  <div class="row mb-10">
+                                    <label
+                                      class="col-lg-2 col-form-label fw-semibold fs-6"
+                                      >Section One Image</label
+                                    >
+                                    <div class="col-lg-10">
+                                      <div
+                                        class="image-input image-input-outline mb-3"
+                                        data-kt-image-input="true"
+                                        style="
+                                          background-image: url('assets/media/svg/files/blank-image.svg');
+                                        "
+                                      >
+                                        <div
+                                          class="image-input-wrapper w-150px h-150px"
+                                          style="
+                                            background-image: url('<%= post?.mainImage %>');
+                                          "
+                                        ></div>
+                                        <label
+                                          class="btn btn-icon btn-circle btn-active-color-primary w-25px h-25px bg-body shadow"
+                                          data-kt-image-input-action="change"
+                                        >
+                                          <i class="ki-duotone ki-pencil fs-7">
+                                            <span class="path1"></span>
+                                            <span class="path2"></span>
+                                          </i>
+                                          <input
+                                            type="file"
+                                            name="mainImage"
+                                            accept=".png, .jpg, .jpeg, .svg, .webp"
+                                          />
+                                          <input
+                                            type="hidden"
+                                            name="mainImage_remove"
+                                          />
+                                        </label>
+                                        <span
+                                          class="btn btn-icon btn-circle btn-active-color-primary w-25px h-25px bg-body shadow"
+                                          data-kt-image-input-action="cancel"
+                                        >
+                                          <i class="ki-duotone ki-cross fs-2">
+                                            <span class="path1"></span>
+                                            <span class="path2"></span>
+                                          </i>
+                                        </span>
+                                        <span
+                                          class="btn btn-icon btn-circle btn-active-color-primary w-25px h-25px bg-body shadow"
+                                          data-kt-image-input-action="remove"
+                                        >
+                                          <i class="ki-duotone ki-cross fs-2">
+                                            <span class="path1"></span>
+                                            <span class="path2"></span>
+                                          </i>
+                                        </span>
+                                      </div>
+                                    </div>
+                                  </div>
+                                </div>
+                                <% } %>
+                                   <!-- Section Footer -->
+                                 <h4 class="fw-bold text-dark mt-10 mb-5">
+                                  Section Footer
+                                </h4>
+                                <div class="mb-5">
+                                  <label class="form-label fw-bold"
+                                    >Small Heading (<%= lang.toUpperCase()
+                                    %>)</label
+                                  >
+                                  <input
+                                    type="text"
+                                    name="sectionFooterSmallHeading[<%= lang %>]"
+                                    class="form-control"
+                                    value="<%=post?.sectionFooter?.[lang]?.smallHeading || '' %>"
+                                    placeholder="Enter Small Heading in <%= lang.toUpperCase() %>"
+                                  />
+                                </div>
+                                <div class="mb-5">
+                                  <label class="form-label fw-bold"
+                                    >Big Heading (<%= lang.toUpperCase()
+                                    %>)</label
+                                  >
+                                  <input
+                                    type="text"
+                                    name="sectionFooterBigHeading[<%= lang %>]"
+                                    class="form-control"
+                                    value="<%=post?.sectionFooter?.[lang]?.bigHeading || '' %>"
+                                    placeholder="Enter Big Heading in <%= lang.toUpperCase() %>"
+                                  />
+                                </div>
+
+                                <div class="mb-5">
+                                  <label class="form-label fw-bold"
+                                    >Description (<%= lang.toUpperCase()
+                                    %>)</label
+                                  >
+                                  <input
+                                    type="hidden"
+                                    name="sectionFooterDescription[<%= lang %>]"
+                                    id="sectionFooterDescription_<%= lang %>"
+                                  />
+                                  <div
+                                    id="sectionFooterEditor_<%= lang %>"
+                                    class="quill-editor"
+                                  >
+                                    <%-
+                                    post?.sectionFooter?.[lang]?.description ||
+                                    '' %>
+                                  </div>
+                                </div>
+                                <div class="mb-5">
+                                  <label class="form-label fw-bold"
+                                    >Button Title (<%= lang.toUpperCase()
+                                    %>)</label
+                                  >
+                                  <input
+                                    type="text"
+                                    name="sectionFooterButtonTitle[<%= lang %>]"
+                                    class="form-control"
+                                    value="<%=post?.sectionFooter?.[lang]?.buttonTitle || '' %>"
+                                    placeholder="Enter Button Title in <%= lang.toUpperCase() %>"
+                                  />
+                                </div>
+
+                                <% if(i === 0 ) { %>
+                                  <div class="mb-5">
+                                    <label class="form-label fw-bold"
+                                      >Button Link </label
+                                    >
+                                    <input
+                                      type="text"
+                                      name="sectionFooterButtonLink"
+                                      class="form-control"
+                                      value="<%=post?.sectionFooter?.buttonLink || '' %>"
+                                      placeholder="Enter Button Link in <%= lang.toUpperCase() %>"
+                                    />
+                                  </div>
+                                <div class="mb-5">
+                                  <div class="row mb-10">
+                                    <label
+                                      class="col-lg-2 col-form-label fw-semibold fs-6 required"
+                                      >Section Footer Image </label
+                                    >
+                                    <div class="col-lg-10">
+                                      <div
+                                        class="image-input image-input-outline mb-3"
+                                        data-kt-image-input="true"
+                                        style="
+                                          background-image: url('assets/media/svg/files/blank-image.svg');
+                                        "
+                                      >
+                                        <div
+                                          class="image-input-wrapper w-150px h-150px"
+                                          style="
+                                            background-image: url('<%= post?.sectionFooter?.image %>');
+                                          "
+                                        ></div>
+                                        
+                                        <label
+                                          class="btn btn-icon btn-circle btn-active-color-primary w-25px h-25px bg-body shadow"
+                                          data-kt-image-input-action="change"
+                                        >
+                                          <i class="ki-duotone ki-pencil fs-7"
+                                            ><span class="path1"></span
+                                            ><span class="path2"></span
+                                          ></i>
+                                          <input
+                                            type="file"
+                                            name="sectionFooterImage"
+                                            accept=".png, .jpg, .jpeg, .svg, .webp"
+                                          />
+                                          <input
+                                            type="hidden"
+                                            name="sectionFooterImage_remove"
+                                          />
+                                        </label>
+                                        <span
+                                          class="btn btn-icon btn-circle btn-active-color-primary w-25px h-25px bg-body shadow"
+                                          data-kt-image-input-action="cancel"
+                                        >
+                                          <i class="ki-duotone ki-cross fs-2"
+                                            ><span class="path1"></span
+                                            ><span class="path2"></span
+                                          ></i>
+                                        </span>
+                                        <span
+                                          class="btn btn-icon btn-circle btn-active-color-primary w-25px h-25px bg-body shadow"
+                                          data-kt-image-input-action="remove"
+                                        >
+                                          <i class="ki-duotone ki-cross fs-2"
+                                            ><span class="path1"></span
+                                            ><span class="path2"></span
+                                          ></i>
+                                        </span>
+                                      </div>
+                                    </div>
+                                  </div>
+                                </div>
+                                <% } %>
+                                <div class="mb-10">
+                                  <h4
+                                    class="text-dark fw-bold border-bottom pb-2 mb-4">
+                                    Seo Section
+                                  </h4>
+                                     <div class="mb-5">
+                                      <label class="form-label fw-bold"
+                                      >Meta Title</label >
+                                     <input
+                                      type="text"
+                                      name="sectionSeo[<%= lang %>][metaTitle]"
+                                      id="metaTitle"
+                                      value="<%=post?.sectionSeo?.[lang]?.metaTitle || '' %>"
+                                      class="form-control"
+                                      placeholder="Enter Meta Title"
+                                    />
+                                    </div>
+                                     <div class="mb-5">
+                                       <label class="form-label fw-bold"
+                                      >Meta Description</label >
+                                    <input
+                                      type="text"
+                                      name="sectionSeo[<%= lang %>][metaDescription]"
+                                      id="metaDescription"
+                                      value="<%=post?.sectionSeo?.[lang]?.metaDescription || '' %>"
+                                      class="form-control"
+                                      placeholder="Enter Meta Description"
+                                    />
+                                     </div>
+                                   <% if(i === 0) { %> 
+                                     <div class="mb-5">
+                                       <label class="form-label fw-bold"
+                                      >Link Canonical</label >
+                                    <input
+                                      type="text"
+                                      name="linkCanonical"
+                                      id="linkCanonical"
+                                      value="<%=post?.linkCanonical || '' %>"
+                                      class="form-control"
+                                      placeholder="Enter link Canonical"
+                                    />
+                                     </div> 
+                                     <% } %>                                       
+                                </div>
+                              
+                                
+                              </div>
+                              <% }) %>
+                            </div>
+                          </div>
+                        </div>
+                      
+                        <div class="card-footer">
+                          <div class="col-12 d-flex justify-content-end">
+                            <button
+                              type="submit"
+                              class="btn btn-primary me-3 mb-1"
+                              onclick="submitAllQuillData()"
+                            >
+                              Save Post
+                            </button>
+                          </div>
+                        </div>
+                      </form>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div
+              id="kt_app_footer"
+              class="app-footer align-items-center justify-content-center justify-content-md-between flex-column flex-md-row py-3"
+            ></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+<script>
+    var flashSuccess = "<%= flash.success.length > 0 ? flash.success : '' %>";
+    var flashError = "<%= flash.error.length > 0 ? flash.error : '' %>";
+  </script>
+  <%- include('../layout/footer.ejs') %>
+  <script>
+    $(document).ready(function () {
+      $.validator.setDefaults({
+        ignore: [], // Important to validate hidden inputs (like those from Quill)
+      });
+      const validator = $("#validateForm").validate({
+        rules: {
+          "postTitle[en][postTitle]": {
+            required: true,
+          },
+          postSlug: {
+            required: true,
+          },
+          type: {
+            required: true,
+          },
+          author: {
+            required: true,
+          },
+          "sectionOne[en][shortDescription]": {
+            required: true,
+          },
+          "sectionOne[en][description]": {
+            required: true,
+          },
+          "sectionFooterSmallHeading[en]": {
+            required: true,
+          },
+          "sectionFooterBigHeading[en]": {
+            required: true,
+          },
+          "sectionFooterDescription[en]": {
+            required: true,
+          },
+          "sectionFooterButtonTitle[en]": {
+            required: true,
+          },
+          sectionFooterButtonLink: {
+            required: true,
+          },
+        },
+        submitHandler: function (form) {
+          updateHiddenInputs(); // Your function if needed
+          form.submit();
+        },
+      });
+      // ✅ Submit button click handler
+      $("#submitBtn").click(function () {
+        // ✅ Force validate all fields
+        if ($("#validateForm").valid()) {
+          $("#validateForm").submit();
+        }
+      });
+    });
+    document.addEventListener("DOMContentLoaded", function () {
+      const toolbarOptions = [
+          ["bold", "italic", "underline", "strike"], // toggled buttons
+          ["blockquote", "code-block"],
+          ['link', 'formula'],
+          [{ header: 1 }, { header: 2 }], // custom button values
+          [{ list: "ordered" }, { list: "bullet" }, { list: "check" }],
+          [{ script: "sub" }, { script: "super" }], // superscript/subscript
+
+          [{ direction: "rtl" }], // text direction
+
+          [{ size: ["small", false, "large", "huge"] }], // custom dropdown
+          [{ header: [1, 2, 3, 4, 5, 6, false] }],
+
+          [{ color: [] }, { background: [] }], // dropdown with defaults from theme
+
+          [{ align: [] }],
+
+          ["clean"], // remove formatting button
+        ];
+       const toolbarOptionsmain = [
+          ["bold", "italic", "underline", "strike"], // toggled buttons
+          ["blockquote", "code-block"],
+          ['link', 'image', 'formula'],
+          [{ header: 1 }, { header: 2 }], // custom button values
+          [{ list: "ordered" }, { list: "bullet" }, { list: "check" }],
+          [{ script: "sub" }, { script: "super" }], // superscript/subscript
+
+          [{ direction: "rtl" }], // text direction
+
+          [{ size: ["small", false, "large", "huge"] }], // custom dropdown
+          [{ header: [1, 2, 3, 4, 5, 6, false] }],
+
+          [{ color: [] }, { background: [] }], // dropdown with defaults from theme
+
+          [{ align: [] }],
+
+          ["clean"], // remove formatting button
+        ];
+      
+        const languages = ["en", "it", "zh", "ru", "ar"];
+      const editors = [];
+
+   function imageHandler() {
+      const input = document.createElement('input');
+      input.setAttribute('type', 'file');
+      input.setAttribute('accept', 'image/*');
+      input.click();
+
+      input.onchange = async () => {
+    const file = input.files[0];
+    if (file) {
+      // Step 2: Insert Placeholder
+      const range = this.quill.getSelection(true);
+      const loaderUrl = '/assets/images/dualring.gif'; // 👈 apni loader image ka path
+      this.quill.insertEmbed(range.index, 'image', loaderUrl, 'user');
+      const loaderImage = this.quill.root.querySelector(`img[src="${loaderUrl}"]`);
+      if (loaderImage) {
+        loaderImage.style.display = 'block';
+        loaderImage.style.margin = '0 auto';
+        loaderImage.style.maxWidth = '40px';
+        loaderImage.style.maxHeight = '40px';
+      }
+      // Step 3: Upload to server
+      try {
+        const formData = new FormData();
+        formData.append('image', file);
+        
+        const response = await fetch('/api/upload-image', {
+          method: 'POST',
+          body: formData,
+        });
+        const data = await response.json();
+        if (data && data.url) {
+          // Step 4: Replace placeholder with uploaded image
+          this.quill.deleteText(range.index, 1); // remove placeholder
+          this.quill.insertEmbed(range.index, 'image', data.url, 'user');
+        }
+      } catch (err) {
+        console.error('Image upload failed:', err);
+      }
+    }
+  };
+}
+      // Initialize all Quill editors
+      function initializeEditors() {
+       
+        // Section One Editor
+        languages.forEach((lang) => {
+          const editorId = `sectionOneShortEditor_${lang}`;
+          const inputId = `sectionOneShortDescription_${lang}`;
+          const quill = new Quill(`#${editorId}`, {
+            theme: "snow",
+            modules: {
+              toolbar: toolbarOptions,
+            },
+          });
+          editors.push({ quill, inputId });
+        });
+        
+           // Section One Editors
+       languages.forEach((lang) => {
+          const editorId = `sectionFooterEditor_${lang}`;
+          const inputId = `sectionFooterDescription_${lang}`;
+          const quill = new Quill(`#${editorId}`, {
+            theme: "snow",
+            modules: {
+              toolbar: toolbarOptions,
+            },
+          });
+          editors.push({ quill, inputId });
+        });
+
+        languages.forEach((lang) => {
+          const editorId = `sectionOneEditor_${lang}`;
+          const inputId = `sectionOneDescription_${lang}`;
+          const container = document.getElementById(editorId);
+          if (container) {
+            const quill = new Quill(`#${editorId}`, {
+              theme: "snow",
+              modules: {
+                toolbar: {
+                  container: toolbarOptionsmain,
+                  handlers: {
+                    image: imageHandler
+                  }
+                }
+              }
+            });
+            editors.push({ quill, inputId });
+          } else {
+            console.warn(`Container not found: #${editorId}`);
+          }
+             //     editors.push({ quill, inputId });
+        });
+    
+    
+      }
+    
+       // Update hidden inputs before form submission
+      function updateHiddenInputs() {
+        editors.forEach((editor) => {
+          let html = editor.quill.root.innerHTML.trim();
+          // Normalize empty value
+          if (html === "<p><br></p>" || html === "<p><br></p>\n") {
+            html = ""; // Treat as empty
+          }
+          document.getElementById(editor.inputId).value = html;
+        });
+        return true; // Continue with form submission
+      }
+
+      // Initialize editors
+      initializeEditors();
+
+      // Handle form submission
+      document.querySelector("form").addEventListener("submit", function (e) {
+        if (!updateHiddenInputs()) {
+          e.preventDefault();
+        }
+      });
+
+      // Also update on button click (as fallback)
+      // window.submitAllQuillData = function () {
+      //   updateHiddenInputs();
+      //   document.querySelector("form").submit();
+      // };
+
+    document.getElementById("postTitle_en").addEventListener("keyup", function () {
+    const title = this.value;
+    const slug = title
+      .toLowerCase()
+      .trim()
+      .replace(/[^a-z0-9\s-]/g, "")  // remove invalid chars
+      .replace(/\s+/g, "-")          // collapse whitespace and replace by -
+      .replace(/-+/g, "-");          // collapse dashes
+
+    document.getElementById("postSlug").value = slug;
+  });
+
+
+    });
+    </script>
+</body>
